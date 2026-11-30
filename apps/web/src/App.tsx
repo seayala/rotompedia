@@ -55,6 +55,7 @@ const SPRITE_SPECIAL_SLUGS: Record<string, string> = {
   "alolan-muk": "muk-alola",
   "alolan-ninetales": "ninetales-alola",
   "alolan-persian": "persian-alola",
+  "alolan-raichu": "raichu-alola",
   "galarian-weezing": "weezing-galar",
   "galarian-slowking": "slowking-galar",
   "hisuian-arcanine": "arcanine-hisui",
@@ -78,6 +79,8 @@ const SPRITE_SPECIAL_SLUGS: Record<string, string> = {
   "heat-rotom": "rotom-heat",
   "wash-rotom": "rotom-wash",
   "mow-rotom": "rotom-mow",
+  "frost-rotom": "rotom-frost",
+  "rotom-frost": "rotom-frost",
   "ice-rider-calyrex": "calyrex-ice",
   "shadow-rider-calyrex": "calyrex-shadow",
   "rapid-strike-urshifu": "urshifu-rapid-strike",
@@ -112,9 +115,17 @@ const SPRITE_SPECIAL_SLUGS: Record<string, string> = {
   "basculegion-f": "basculegion-f",
   "meowstic": "meowstic-m",
   "meowstic-f": "meowstic-f",
+  "low-key-toxtricity": "toxtricity-lowkey",
+  "toxtricity-low-key": "toxtricity-lowkey",
+  "toxtricity-lowkey": "toxtricity-lowkey",
+  "amped-toxtricity": "toxtricity",
+  "toxtricity-amped": "toxtricity",
 };
 
 const BASE_SPECIES_FALLBACKS: Record<string, string> = {
+  "low-key-toxtricity": "toxtricity",
+  "toxtricity-low-key": "toxtricity",
+  "toxtricity-lowkey": "toxtricity",
   "alolan-muk": "muk",
   "alolan-ninetales": "ninetales",
   "alolan-persian": "persian",
@@ -161,12 +172,106 @@ function canonicalSpeciesDedupeKey(name: string): string {
 }
 
 function canonicalDisplayName(name: string): string {
-  const trimmed = name.trim();
-  const femalePrefix = trimmed.match(/^female\s+(.+)$/i);
-  if (femalePrefix) {
-    return `${femalePrefix[1].trim()} ♀`;
+  let base = name.trim();
+  if (!base) return "";
+
+  let genderSymbol: "♀" | "♂" | "" = "";
+
+  if (/♀|\bfemale\b/i.test(base) || /-f$/i.test(base)) {
+    genderSymbol = "♀";
+  } else if (/♂|\bmale\b/i.test(base) || /-m$/i.test(base)) {
+    genderSymbol = "♂";
   }
-  return trimmed;
+
+  base = base
+    .replace(/^female\s+/i, "")
+    .replace(/^male\s+/i, "")
+    .replace(/\s*[♀♂]\s*/g, " ")
+    .replace(/-(?:f|m)$/i, "")
+    .trim();
+
+  const regionPrefixMap: Record<string, string> = {
+    hisuian: "Hisuian",
+    hisui: "Hisuian",
+    alolan: "Alolan",
+    alola: "Alolan",
+    paldean: "Paldean",
+    paldea: "Paldean",
+    galarian: "Galarian",
+    galar: "Galarian",
+  };
+
+  let detectedRegion: string | null = null;
+
+  const parenMatch = base.match(/^(.*?)\s*\((hisuian|hisui|alolan|alola|paldean|paldea|galarian|galar)\)\s*(.*)$/i);
+  if (parenMatch) {
+    detectedRegion = regionPrefixMap[parenMatch[2].toLowerCase()] ?? null;
+    base = `${parenMatch[1]} ${parenMatch[3]}`.trim();
+  }
+
+  if (!detectedRegion) {
+    const prefixMatch = base.match(/^(hisuian|hisui|alolan|alola|paldean|paldea|galarian|galar)[\s-]+(.+)$/i);
+    if (prefixMatch) {
+      detectedRegion = regionPrefixMap[prefixMatch[1].toLowerCase()] ?? null;
+      base = prefixMatch[2].trim();
+    }
+  }
+
+  if (!detectedRegion) {
+    const suffixMatch = base.match(/^(.+?)[\s-]+(hisuian|hisui|alolan|alola|paldean|paldea|galarian|galar)$/i);
+    if (suffixMatch) {
+      detectedRegion = regionPrefixMap[suffixMatch[2].toLowerCase()] ?? null;
+      base = suffixMatch[1].trim();
+    }
+  }
+
+  const cleanWords = base
+    .replace(/[-_]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  const slugKey = cleanWords
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+
+  const genderDimorphicSpecies = new Set(["basculegion", "meowstic", "indeedee"]);
+  if (!genderSymbol && genderDimorphicSpecies.has(slugKey)) {
+    genderSymbol = "♂";
+  }
+
+  let formatted = cleanWords;
+
+  if (
+    slugKey === "floette-eternal" ||
+    slugKey === "eternal-floette" ||
+    slugKey === "eternal-flower-floette"
+  ) {
+    formatted = "Eternal Floette";
+  } else if (
+    slugKey === "low-key-toxtricity" ||
+    slugKey === "toxtricity-low-key" ||
+    slugKey === "toxtricity-lowkey" ||
+    (/\blow[-\s]?key\b/i.test(cleanWords) && /toxtricity/i.test(cleanWords))
+  ) {
+    formatted = "Low Key Toxtricity";
+  } else if (
+    slugKey === "toxtricity" ||
+    slugKey === "amped-toxtricity" ||
+    slugKey === "toxtricity-amped" ||
+    (/\bamped\b/i.test(cleanWords) && /toxtricity/i.test(cleanWords))
+  ) {
+    formatted = "Amped Toxtricity";
+  } else if (detectedRegion) {
+    const titleBase = cleanWords
+      .split(" ")
+      .filter(Boolean)
+      .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+      .join(" ");
+    formatted = `${detectedRegion} ${titleBase}`;
+  }
+
+  return genderSymbol ? `${formatted} ${genderSymbol}` : formatted;
 }
 
 function normalizePokemonKey(name: string): string {
@@ -211,6 +316,16 @@ function getPokemonSpriteCandidates(name: string): string[] {
     clean.endsWith("-f") ||
     mapped.endsWith("-f") ||
     mapped.endsWith("-m") ||
+    mapped.endsWith("-lowkey") ||
+    clean.startsWith("alolan-") ||
+    clean.startsWith("galarian-") ||
+    clean.startsWith("hisuian-") ||
+    clean.startsWith("paldean-") ||
+    mapped.endsWith("-alola") ||
+    mapped.endsWith("-galar") ||
+    mapped.endsWith("-hisui") ||
+    clean === "low-key-toxtricity" ||
+    clean === "toxtricity-low-key" ||
     clean === "basculegion";
 
   const explicitMegaMap: Record<string, string[]> = {
@@ -770,6 +885,22 @@ export default function App() {
     if (!selectedTournamentId) return [];
     return matchingTeams
       .filter((tm) => String(tm.tournamentId || tm.tournamentName) === selectedTournamentId)
+      .sort((a, b) => {
+        const rankA =
+          typeof a.placing === "number" && a.placing > 0
+            ? a.placing
+            : Number.POSITIVE_INFINITY;
+        const rankB =
+          typeof b.placing === "number" && b.placing > 0
+            ? b.placing
+            : Number.POSITIVE_INFINITY;
+        if (rankA !== rankB) return rankA - rankB;
+
+        const winsDiff = (b.record?.wins ?? 0) - (a.record?.wins ?? 0);
+        if (winsDiff !== 0) return winsDiff;
+
+        return (a.record?.losses ?? 0) - (b.record?.losses ?? 0);
+      })
       .slice(0, 60);
   }, [matchingTeams, selectedTournamentId]);
 
