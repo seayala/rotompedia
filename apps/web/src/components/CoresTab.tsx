@@ -1,15 +1,10 @@
+import { type TeamCore } from "@rotompedia/core";
 import { useI18n } from "../i18n.tsx";
 import { winRateColorClass } from "../lib/tournamentHelpers";
 import { PokemonSprite } from "./PokemonSprite";
 
-export interface CoreEntry {
-  pokemon: string[];
-  uses: number;
-  winRate?: number | null;
-}
-
 interface CoresTabProps {
-  filteredCores: CoreEntry[];
+  filteredCores: TeamCore[];
 }
 
 export function CoresTab({ filteredCores }: CoresTabProps) {

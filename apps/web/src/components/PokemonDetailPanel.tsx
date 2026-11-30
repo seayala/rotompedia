@@ -31,6 +31,10 @@ export function PokemonDetailPanel({
 }: PokemonDetailPanelProps) {
   const { lang, t } = useI18n();
 
+  const weakSorted = selectedMon?.matchups ? sortByMultDesc(selectedMon.matchups.weakTo ?? []) : [];
+  const resistSorted = selectedMon?.matchups ? sortByMultDesc(selectedMon.matchups.resists ?? []) : [];
+  const immuneSorted = selectedMon?.matchups ? [...(selectedMon.matchups.immuneTo ?? [])] : [];
+
   return (
     <div className="order-first lg:order-none lg:col-span-5 lg:sticky lg:top-6 rounded-xl border border-slate-800 bg-slate-900/60 p-4 space-y-3">
       {selectedMon ? (
@@ -62,75 +66,67 @@ export function PokemonDetailPanel({
               <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                 {lang === "es" ? "Matchups defensivos" : "Defensive matchups"}
               </h3>
-              {(() => {
-                const weakSorted = sortByMultDesc(selectedMon.matchups.weakTo ?? []);
-                const resistSorted = sortByMultDesc(selectedMon.matchups.resists ?? []);
-                const immuneSorted = [...(selectedMon.matchups.immuneTo ?? [])];
-
-                return (
-                  <div className="space-y-2.5 text-xs">
-                    <div className="flex items-start justify-between gap-3">
-                      <span className="text-red-300/90 font-medium shrink-0 pt-1">
-                        {lang === "es" ? "Débil ante" : "Weak to"}
-                        {weakSorted.length > 0 && (
-                          <span className="ml-1.5 text-[10px] font-mono text-red-300/60">
-                            ({weakSorted.length})
-                          </span>
-                        )}
+              <div className="space-y-2.5 text-xs">
+                <div className="flex items-start justify-between gap-3">
+                  <span className="text-red-300/90 font-medium shrink-0 pt-1">
+                    {lang === "es" ? "Débil ante" : "Weak to"}
+                    {weakSorted.length > 0 && (
+                      <span className="ml-1.5 text-[10px] font-mono text-red-300/60">
+                        ({weakSorted.length})
                       </span>
-                      <div className="flex flex-wrap justify-start gap-1.5 max-w-[72%]">
-                        {weakSorted.length > 0 ? (
-                          weakSorted.map((tp: string) => (
-                            <TypeIconBadge key={`w-${tp}`} label={tp} />
-                          ))
-                        ) : (
-                          <span className="text-slate-400 pt-1">—</span>
-                        )}
-                      </div>
-                    </div>
-
-                    <div className="flex items-start justify-between gap-3 border-t border-slate-800/70 pt-2.5">
-                      <span className="text-emerald-300/90 font-medium shrink-0 pt-1">
-                        {lang === "es" ? "Resiste" : "Resists"}
-                        {resistSorted.length > 0 && (
-                          <span className="ml-1.5 text-[10px] font-mono text-emerald-300/60">
-                            ({resistSorted.length})
-                          </span>
-                        )}
-                      </span>
-                      <div className="flex flex-wrap justify-start gap-1.5 max-w-[72%]">
-                        {resistSorted.length > 0 ? (
-                          resistSorted.map((tp: string) => (
-                            <TypeIconBadge key={`r-${tp}`} label={tp} />
-                          ))
-                        ) : (
-                          <span className="text-slate-400 pt-1">—</span>
-                        )}
-                      </div>
-                    </div>
-
-                    <div className="flex items-start justify-between gap-3 border-t border-slate-800/70 pt-2.5">
-                      <span className="text-sky-300/90 font-medium shrink-0 pt-1">
-                        {lang === "es" ? "Inmune a" : "Immune to"}
-                        {immuneSorted.length > 0 && (
-                          <span className="ml-1.5 text-[10px] font-mono text-sky-300/60">
-                            ({immuneSorted.length})
-                          </span>
-                        )}
-                      </span>
-                      <div className="flex flex-wrap justify-start gap-1.5 max-w-[72%]">
-                        {immuneSorted.length > 0 ? (
-                          immuneSorted.map((tp: string) => (
-                            <TypeIconBadge key={`i-${tp}`} label={tp} />
-                          ))
-                        ) : (
-                          <span className="text-slate-400 pt-1">—</span>
-                        )}
-                      </div>
-                    </div>
+                    )}
+                  </span>
+                  <div className="flex flex-wrap justify-start gap-1.5 max-w-[72%]">
+                    {weakSorted.length > 0 ? (
+                      weakSorted.map((tp: string) => (
+                        <TypeIconBadge key={`w-${tp}`} label={tp} />
+                      ))
+                    ) : (
+                      <span className="text-slate-400 pt-1">—</span>
+                    )}
                   </div>
-                );
-              })()}
+                </div>
+
+                <div className="flex items-start justify-between gap-3 border-t border-slate-800/70 pt-2.5">
+                  <span className="text-emerald-300/90 font-medium shrink-0 pt-1">
+                    {lang === "es" ? "Resiste" : "Resists"}
+                    {resistSorted.length > 0 && (
+                      <span className="ml-1.5 text-[10px] font-mono text-emerald-300/60">
+                        ({resistSorted.length})
+                      </span>
+                    )}
+                  </span>
+                  <div className="flex flex-wrap justify-start gap-1.5 max-w-[72%]">
+                    {resistSorted.length > 0 ? (
+                      resistSorted.map((tp: string) => (
+                        <TypeIconBadge key={`r-${tp}`} label={tp} />
+                      ))
+                    ) : (
+                      <span className="text-slate-400 pt-1">—</span>
+                    )}
+                  </div>
+                </div>
+
+                <div className="flex items-start justify-between gap-3 border-t border-slate-800/70 pt-2.5">
+                  <span className="text-sky-300/90 font-medium shrink-0 pt-1">
+                    {lang === "es" ? "Inmune a" : "Immune to"}
+                    {immuneSorted.length > 0 && (
+                      <span className="ml-1.5 text-[10px] font-mono text-sky-300/60">
+                        ({immuneSorted.length})
+                      </span>
+                    )}
+                  </span>
+                  <div className="flex flex-wrap justify-start gap-1.5 max-w-[72%]">
+                    {immuneSorted.length > 0 ? (
+                      immuneSorted.map((tp: string) => (
+                        <TypeIconBadge key={`i-${tp}`} label={tp} />
+                      ))
+                    ) : (
+                      <span className="text-slate-400 pt-1">—</span>
+                    )}
+                  </div>
+                </div>
+              </div>
             </div>
           )}
 
