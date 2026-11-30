@@ -12,21 +12,23 @@ import {
   canonicalSpeciesDedupeKey,
 } from "./lib/pokemonNames";
 import {
-  getPokemonSpriteCandidates,
-  preloadSpriteUrl,
-} from "./lib/sprites";
-import {
   countUniqueTournaments,
   formatLastUpdatedDate,
   inferTeamCategory,
 } from "./lib/tournamentHelpers";
+import {
+  buildAvailableTournaments,
+  filterMatchingTeams,
+  filterTournamentTeams,
+  type TournamentFilter,
+} from "./lib/tournamentFilters";
+import { usePreloadCoreSprites } from "./hooks/usePreloadCoreSprites";
 import { TeamsTab } from "./components/TeamsTab";
 import { UsageTab } from "./components/UsageTab";
 import { CoresTab } from "./components/CoresTab";
 import { RotomNetworkBackground } from "./components/RotomNetworkBackground";
 
 type Tab = "usage" | "cores" | "teams";
-type TournamentFilter = "all" | TournamentCategory;
 
 
 
@@ -124,27 +126,7 @@ export default function App() {
     });
   }, [snapshot, normalizedQuery]);
 
-  useEffect(() => {
-    if (!snapshot?.cores?.length) return;
-    const mons: string[] = [];
-    for (const core of snapshot.cores) {
-      for (const mon of core.pokemon.slice(0, 6)) {
-        mons.push(mon);
-      }
-    }
-    const ordered = [
-      ...mons.filter((m) => /mega/i.test(m)),
-      ...mons.filter((m) => !/mega/i.test(m)),
-    ];
-    const uniqueMons = Array.from(new Set(ordered));
-    const timer = window.setTimeout(() => {
-      for (const mon of uniqueMons) {
-        const cands = getPokemonSpriteCandidates(mon);
-        if (cands[0]) preloadSpriteUrl(cands[0]);
-      }
-    }, tab === "cores" ? 0 : 180);
-    return () => window.clearTimeout(timer);
-  }, [snapshot, tab]);
+  usePreloadCoreSprites(snapshot, tab === "cores");
 
   const filteredCores = useMemo(() => {
     if (!snapshot) return [];
@@ -156,74 +138,18 @@ export default function App() {
 
   const matchingTeams = useMemo(() => {
     if (!snapshot) return [];
-    return snapshot.teams.filter((tm) => {
-      if (tournamentFilter !== "all" && inferTeamCategory(tm) !== tournamentFilter) {
-        return false;
-      }
-      if (!normalizedQuery) return true;
-      return (
-        tm.playerDisplayName.toLowerCase().includes(normalizedQuery) ||
-        tm.tournamentName.toLowerCase().includes(normalizedQuery) ||
-        tm.pokemon.some(
-          (m) =>
-            m.name.toLowerCase().includes(normalizedQuery) ||
-            (m.item ?? "").toLowerCase().includes(normalizedQuery)
-        )
-      );
-    });
+    return filterMatchingTeams(snapshot.teams, tournamentFilter, normalizedQuery);
   }, [snapshot, tournamentFilter, normalizedQuery]);
 
-  const availableTournaments = useMemo(() => {
-    const map = new Map<
-      string,
-      {
-        id: string;
-        name: string;
-        date: string;
-        category: TournamentCategory;
-        teamCount: number;
-      }
-    >();
-    for (const tm of matchingTeams) {
-      const id = String(tm.tournamentId || tm.tournamentName);
-      const prev = map.get(id);
-      if (prev) {
-        prev.teamCount += 1;
-      } else {
-        map.set(id, {
-          id,
-          name: tm.tournamentName,
-          date: tm.date,
-          category: inferTeamCategory(tm),
-          teamCount: 1,
-        });
-      }
-    }
-    return Array.from(map.values());
-  }, [matchingTeams]);
+  const availableTournaments = useMemo(
+    () => buildAvailableTournaments(matchingTeams),
+    [matchingTeams]
+  );
 
-  const filteredTeams = useMemo(() => {
-    if (!selectedTournamentId) return [];
-    return matchingTeams
-      .filter((tm) => String(tm.tournamentId || tm.tournamentName) === selectedTournamentId)
-      .sort((a, b) => {
-        const rankA =
-          typeof a.placing === "number" && a.placing > 0
-            ? a.placing
-            : Number.POSITIVE_INFINITY;
-        const rankB =
-          typeof b.placing === "number" && b.placing > 0
-            ? b.placing
-            : Number.POSITIVE_INFINITY;
-        if (rankA !== rankB) return rankA - rankB;
-
-        const winsDiff = (b.record?.wins ?? 0) - (a.record?.wins ?? 0);
-        if (winsDiff !== 0) return winsDiff;
-
-        return (a.record?.losses ?? 0) - (b.record?.losses ?? 0);
-      })
-      .slice(0, 60);
-  }, [matchingTeams, selectedTournamentId]);
+  const filteredTeams = useMemo(
+    () => filterTournamentTeams(matchingTeams, selectedTournamentId),
+    [matchingTeams, selectedTournamentId]
+  );
 
   const selectedMon: PokemonMetaStats | undefined = useMemo(() => {
     if (!snapshot || !selectedId) return undefined;
