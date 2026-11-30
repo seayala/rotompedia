@@ -1,7 +1,7 @@
 import { type TeamCore } from "@rotompedia/core";
-import { useI18n } from "../i18n.tsx";
-import { winRateColorClass } from "../lib/tournamentHelpers";
-import { PokemonSprite } from "./PokemonSprite";
+import { useI18n } from "../../i18n.tsx";
+import { winRateColorClass } from "../../lib/tournamentHelpers";
+import { PokemonSprite } from "../ui/PokemonSprite";
 
 interface CoresTabProps {
   filteredCores: TeamCore[];

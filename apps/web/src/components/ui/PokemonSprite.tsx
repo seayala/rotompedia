@@ -1,7 +1,7 @@
 // Componente visual de sprite de Pokémon con fallback automático de candidatos
 
 import { useEffect, useMemo, useState } from "react";
-import { getPokemonSpriteCandidates } from "../lib/sprites";
+import { getPokemonSpriteCandidates } from "../../lib/sprites";
 
 export function PokemonSprite({
   name,

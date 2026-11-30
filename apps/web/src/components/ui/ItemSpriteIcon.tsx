@@ -1,7 +1,7 @@
 // Componente visual de icono de objeto con fallback automático de candidatos
 
 import { useState } from "react";
-import { getItemSpriteCandidates } from "../lib/sprites";
+import { getItemSpriteCandidates } from "../../lib/sprites";
 
 export function ItemSpriteIcon({
   name,

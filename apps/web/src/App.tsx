@@ -23,10 +23,10 @@ import {
   type TournamentFilter,
 } from "./lib/tournamentFilters";
 import { usePreloadCoreSprites } from "./hooks/usePreloadCoreSprites";
-import { TeamsTab } from "./components/TeamsTab";
-import { UsageTab } from "./components/UsageTab";
-import { CoresTab } from "./components/CoresTab";
-import { RotomNetworkBackground } from "./components/RotomNetworkBackground";
+import { TeamsTab } from "./components/meta/TeamsTab";
+import { UsageTab } from "./components/meta/UsageTab";
+import { CoresTab } from "./components/meta/CoresTab";
+import { RotomNetworkBackground } from "./components/ui/RotomNetworkBackground";
 
 type Tab = "usage" | "cores" | "teams";
 

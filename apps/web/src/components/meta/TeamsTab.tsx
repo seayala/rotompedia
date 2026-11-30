@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import type { RegulationSnapshot, TournamentCategory, TournamentTeam } from "@rotompedia/core";
-import { TournamentTeamCard } from "./TournamentTeamCard";
+import { TournamentTeamCard } from "../meta/TournamentTeamCard";
 
 export type TournamentFilter = "all" | TournamentCategory;
 

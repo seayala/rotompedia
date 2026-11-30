@@ -1,8 +1,8 @@
 import { type PokemonMetaStats } from "@rotompedia/core";
-import { useI18n } from "../i18n.tsx";
-import { winRateColorClass } from "../lib/tournamentHelpers";
-import { PokemonDetailPanel } from "./PokemonDetailPanel";
-import { PokemonSprite } from "./PokemonSprite";
+import { useI18n } from "../../i18n.tsx";
+import { winRateColorClass } from "../../lib/tournamentHelpers";
+import { PokemonDetailPanel } from "../meta/PokemonDetailPanel";
+import { PokemonSprite } from "../ui/PokemonSprite";
 
 interface UsageTabProps {
   filteredPokemon: PokemonMetaStats[];

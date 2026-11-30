@@ -1,9 +1,9 @@
 import { filterLegalAbilities, type PokemonMetaStats } from "@rotompedia/core";
-import { useI18n } from "../i18n.tsx";
-import { winRateColorClass } from "../lib/tournamentHelpers";
-import { DetailList } from "./DetailList";
-import { PokemonSprite } from "./PokemonSprite";
-import { TypeIconBadge } from "./TypeIconBadge";
+import { useI18n } from "../../i18n.tsx";
+import { winRateColorClass } from "../../lib/tournamentHelpers";
+import { DetailList } from "../ui/DetailList";
+import { PokemonSprite } from "../ui/PokemonSprite";
+import { TypeIconBadge } from "../ui/TypeIconBadge";
 
 interface PokemonDetailPanelProps {
   selectedMon: PokemonMetaStats | undefined;

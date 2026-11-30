@@ -1,5 +1,5 @@
-import { ItemSpriteIcon } from "./ItemSpriteIcon";
-import { PokemonSprite } from "./PokemonSprite";
+import { ItemSpriteIcon } from "../ui/ItemSpriteIcon";
+import { PokemonSprite } from "../ui/PokemonSprite";
 
 export function DetailList({
   title,

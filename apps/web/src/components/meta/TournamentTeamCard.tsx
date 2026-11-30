@@ -1,7 +1,7 @@
 import type { TournamentCategory, TournamentTeam } from "@rotompedia/core";
-import { formatTeamPokePaste } from "../lib/pokePaste";
-import { ItemSpriteIcon } from "./ItemSpriteIcon";
-import { PokemonSprite } from "./PokemonSprite";
+import { formatTeamPokePaste } from "../../lib/pokePaste";
+import { ItemSpriteIcon } from "../ui/ItemSpriteIcon";
+import { PokemonSprite } from "../ui/PokemonSprite";
 
 export interface TournamentTeamCardProps {
   team: TournamentTeam;
