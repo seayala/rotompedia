@@ -30,14 +30,6 @@ import { RotomNetworkBackground } from "./components/RotomNetworkBackground";
 
 type Tab = "usage" | "cores" | "teams";
 
-
-
-
-
-
-
-
-
 export default function App() {
   const { lang, setLang, t } = useI18n();
   const [regulationCode, setRegulationCode] = useState<RegulationCode>(DEFAULT_REGULATION_CODE);
@@ -304,7 +296,7 @@ export default function App() {
               </aside>
 
               <div className="flex-1 min-w-0 w-full space-y-6">
-{/* Pestañas + Buscador */}
+                {/* Pestañas + Buscador */}
             <section className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div className="inline-flex rounded-xl border border-slate-800 bg-slate-900/80 p-1">
                 <button
@@ -395,6 +387,4 @@ export default function App() {
     </div>
   );
 }
-
-
 

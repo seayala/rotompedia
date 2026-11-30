@@ -3,7 +3,7 @@ name: Weekly Data Update
 on:
   schedule:
     # Cada lunes a las 09:00 UTC (10:00 CET / 11:00 CEST)
-    - cron: "50 14 * * 1"
+    - cron: "0 9 * * 1"
   workflow_dispatch:
     inputs:
       as_of_date:
