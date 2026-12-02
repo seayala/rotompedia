@@ -20,8 +20,8 @@ export const REGULATIONS: RegulationDefinition[] = [
     code: "M-D",
     name: "Pokémon Champions VGC 2026 — Regulation M-D",
     shortLabel: {
-      es: "Reg. M-D",
-      en: "Reg. M-D",
+      es: "M-D",
+      en: "M-D",
     },
     limitlessFormat: "M-D",
     pikalyticsFormat: "gen9championsvgc2026regmd",
@@ -33,8 +33,8 @@ export const REGULATIONS: RegulationDefinition[] = [
     code: "M-C",
     name: "Pokémon Champions VGC 2026 — Regulation M-C",
     shortLabel: {
-      es: "Reg. M-C",
-      en: "Reg. M-C",
+      es: "M-C",
+      en: "M-C",
     },
     limitlessFormat: "M-C",
     pikalyticsFormat: "gen9championsvgc2026regmc",
@@ -47,8 +47,8 @@ export const REGULATIONS: RegulationDefinition[] = [
     code: "M-B",
     name: "Pokémon Champions VGC 2026 — Regulation M-B",
     shortLabel: {
-      es: "Reg. M-B",
-      en: "Reg. M-B",
+      es: "M-B",
+      en: "M-B",
     },
     limitlessFormat: "M-B",
     pikalyticsFormat: "gen9championsvgc2026regmb",
@@ -61,8 +61,8 @@ export const REGULATIONS: RegulationDefinition[] = [
     code: "M-A",
     name: "Pokémon Champions VGC 2026 — Regulation M-A",
     shortLabel: {
-      es: "Reg. M-A",
-      en: "Reg. M-A",
+      es: "M-A",
+      en: "M-A",
     },
     limitlessFormat: "M-A",
     pikalyticsFormat: "gen9championsvgc2026regma",
