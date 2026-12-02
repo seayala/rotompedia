@@ -20,13 +20,14 @@ export const REGULATIONS: RegulationDefinition[] = [
     code: "M-D",
     name: "Pokémon Champions VGC 2026 — Regulation M-D",
     shortLabel: {
-      es: "Reg. M-D (Próx.)",
-      en: "Reg. M-D (Soon)",
+      es: "Reg. M-D",
+      en: "Reg. M-D",
     },
     limitlessFormat: "M-D",
     pikalyticsFormat: "gen9championsvgc2026regmd",
     snapshotDir: "M-D",
-    status: "upcoming",
+    startDate: "2026-12-02",
+    status: "active",
   },
   {
     code: "M-C",
@@ -40,7 +41,7 @@ export const REGULATIONS: RegulationDefinition[] = [
     snapshotDir: "M-C",
     startDate: "2026-09-09",
     endDate: "2026-12-02",
-    status: "active",
+    status: "archived",
   },
   {
     code: "M-B",

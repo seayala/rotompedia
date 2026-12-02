@@ -52,7 +52,12 @@ export function buildAvailableTournaments(
       });
     }
   }
-  return Array.from(map.values());
+  return Array.from(map.values()).sort((a, b) => {
+    const da = a.date ?? "";
+    const db = b.date ?? "";
+    if (da !== db) return db.localeCompare(da);
+    return a.name.localeCompare(b.name);
+  });
 }
 
 export function filterTournamentTeams(

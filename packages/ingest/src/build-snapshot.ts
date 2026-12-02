@@ -53,6 +53,41 @@ function isWithinRegulationDates(
   return true;
 }
 
+function computeFallbackCoresFromTeams(
+  teams: readonly { pokemon?: readonly { name?: string | null; id?: string | null }[] }[],
+  maxCores = 30
+): TeamCore[] {
+  if (!teams.length) return [];
+  const rosterCounts = new Map<string, { pokemon: string[]; uses: number }>();
+
+  for (const team of teams) {
+    const mons = (team.pokemon ?? [])
+      .map((p) => (p.name ?? p.id ?? "").trim())
+      .filter(Boolean);
+    const uniqueMons = Array.from(new Set(mons)).slice(0, 6);
+    if (uniqueMons.length < 6) continue;
+
+    const sortedKey = [...uniqueMons].sort((a, b) => a.localeCompare(b)).join("||");
+    const prev = rosterCounts.get(sortedKey);
+    if (prev) {
+      prev.uses += 1;
+    } else {
+      rosterCounts.set(sortedKey, { pokemon: uniqueMons, uses: 1 });
+    }
+  }
+
+  const totalTeams = teams.length || 1;
+  return Array.from(rosterCounts.values())
+    .sort((a, b) => b.uses - a.uses || a.pokemon.join(" ").localeCompare(b.pokemon.join(" ")))
+    .slice(0, maxCores)
+    .map((c) => ({
+      pokemon: c.pokemon,
+      uses: c.uses,
+      usage: Number(((c.uses / totalTeams) * 100).toFixed(2)),
+      winRate: null,
+    }));
+}
+
 async function writeRegulationSnapshotFiles(
   regDir: string,
   snapshot: RegulationSnapshot
@@ -286,12 +321,14 @@ async function main() {
       },
     },
     pokemon,
-    cores: teamUsage.cores,
+    cores: (reg.code === "M-D" && teamUsage.sampleTeams === 0)
+      ? []
+      : (teamUsage.cores.length > 0 ? teamUsage.cores : computeFallbackCoresFromTeams(finalTeams ?? filteredTeams)),
     teams: filteredTeams,
   };
 
   const regDir = path.join(REPO_ROOT, "apps/web/public/data/regulations", reg.snapshotDir);
-  await writeRegulationSnapshotFiles(regDir, snapshot);
+    await writeRegulationSnapshotFiles(regDir, snapshot);
 
   const byCat = filteredTeams.reduce<Record<string, number>>((acc, t) => {
     const k = t.tournamentCategory ?? "circuit";
@@ -300,7 +337,7 @@ async function main() {
   }, {});
 
   console.log(`\nSnapshot guardado en ${regDir}`);
-  console.log(`  Pokémon: ${pokemon.length} | Cores: ${teamUsage.cores.length} | Equipos: ${filteredTeams.length}`);
+  console.log(`  Pokémon: ${pokemon.length} | Cores: ${snapshot.cores.length} | Equipos: ${filteredTeams.length}`);
   console.log("  Equipos por categoría:", byCat);
 }
 
