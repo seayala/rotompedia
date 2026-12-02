@@ -1,14 +1,14 @@
-# RotomPedia (v1.2.0)
+# RotomPedia (v1.3.0)
 
-Static VGC meta and tournament team analyzer for **Pokémon Champions**, built with Vite, React, TypeScript, and Tailwind CSS, and deployed on GitHub Pages. Modularized in `v1.2.0` ahead of v2 team analysis features.
+Static VGC meta and tournament team analyzer for **Pokémon Champions**, built with Vite, React, TypeScript, and Tailwind CSS, and deployed on GitHub Pages. Modularized in `v1.2.0` and updated in `v1.3.0` for the transition to **Regulation M-D**.
 
 ## Overview
 
-RotomPedia (`v1.2.0`) helps competitive VGC players explore regulation snapshots without a backend database:
+RotomPedia (`v1.3.0`) helps competitive VGC players explore regulation snapshots without a backend database:
 
 - **Usage & Stats:** Pokémon usage rankings, static sprites with fallback resolution (including special forms such as **Eternal Floette**), and detailed side panels (`DetailList` with BST, defensive matchups, common items with local `ItemSpriteIcon` sprites, moves, abilities, natures, and teammates).
-- **Team Cores & Tournament Teams:** Highlighted cores (`CoresTab` with `TeamCore` types and core sprite preloading) and tournament rosters (`TeamsTab` and `TournamentTeamCard`) with tournament category filters and copyable PokéPaste support (`formatTeamPokePaste`).
-- **Regulation & Language Controls:** Switch between regulations (`M-C`, `M-A`, `M-B`, with `M-D` structure ready) and toggle UI language (`EN` default / `ES`).
+- **Team Cores & Tournament Teams:** Six-Pokémon roster cores (`CoresTab` with `TeamCore` types and core sprite preloading), prioritizing Pikalytics when valid regulation data is available and falling back to full 6-Pokémon rosters from `teams.json` ordered by usage, plus tournament rosters (`TeamsTab` and `TournamentTeamCard`) sorted by descending tournament date with category filters and copyable PokéPaste support (`formatTeamPokePaste`).
+- **Regulation & Language Controls:** Switch between regulations (`Reg. M-D` active since `2026-12-02`, archived `M-C`, `M-B`, and `M-A`) and toggle UI language (`EN` default / `ES`).
 
 ## Architecture & Data
 

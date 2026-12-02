@@ -1,6 +1,6 @@
 # RotomPedia: contexto, estado actual y alcance del proyecto
 
-Documento de contexto y seguimiento para continuar el desarrollo o mantener el registro en `docs/alcance.md`. Última actualización: 30 de noviembre de 2026 (`v1.2.0` — refactorización modular de `apps/web`).
+Documento de contexto y seguimiento para continuar el desarrollo o mantener el registro en `docs/alcance.md`. Última actualización: 2 de diciembre de 2026 (`v1.3.0` — transición a regulación M-D, cores de 6 Pokémon y orden descendente de torneos).
 
 ## 1. Qué es
 
@@ -10,13 +10,13 @@ Idea diferenciadora: **"pega tu equipo, elige un rival del meta y te digo qué c
 
 **Aviso de terminología:** el juego es VGC, no TCG. Donde la documentación de Limitless habla de "decklists" y "mazos" (porque su API es compartida por varios juegos), aquí son **equipos / teamlists** de seis Pokémon, exportables como pokepaste.
 
-## 2. Estado actual del proyecto (30 de noviembre de 2026 — v1.2.0)
+## 2. Estado actual del proyecto (2 de diciembre de 2026 — v1.3.0)
 
 * **Monorepo y frontend (`apps/web`):** construido con **Vite + React + TypeScript + Tailwind**, configurado con `base: '/rotompedia/'` para **GitHub Pages** y validado con `pnpm --filter web run typecheck` y `pnpm --filter web run build`.
 
 * **Arquitectura modular y tipado estricto (`v1.2.0`):** `App.tsx` reducido de ~1.700 líneas a ~400 líneas de orquestación; vistas y tarjetas segmentadas en `apps/web/src/components/` (`TeamsTab.tsx`, `TournamentTeamCard.tsx`, `CoresTab.tsx` tipado sobre `TeamCore` de `@rotompedia/core`, `PokemonDetailPanel.tsx`, `UsageTab.tsx`, `DetailList.tsx`, `ItemSpriteIcon.tsx`, `PokemonSprite.tsx`, `TypeIconBadge.tsx`, `RotomNetworkBackground.tsx`); lógica pura aislada en `apps/web/src/lib/` (`pokePaste.ts`, `tournamentFilters.ts`, `tournamentHelpers.ts`, `pokemonNames.ts`, `sprites.ts`) y efectos en `apps/web/src/hooks/usePreloadCoreSprites.ts`.
 
-* **Identidad visual, idioma y objetos (`v1.2.0`):** logo de **RotomDex** integrado en la cabecera, distintivo traducido (`v1.2.0 Meta Viewer · En construcción` en español / `v1.2.0 Meta Viewer · In progress` en inglés), estética oscura VGC, selector `ES` / `EN` con inglés por defecto, `DetailList` unificado para objetos y compañeros con barras de porcentaje e `ItemSpriteIcon` sirviendo **152 iconos de objetos en local** desde `apps/web/public/items/` resueltos con `import.meta.env.BASE_URL` y mapa de *aliases*.
+* **Identidad visual, idioma y objetos (`v1.2.0`):** logo de **RotomDex** integrado en la cabecera, distintivo traducido (`v1.3.0 Meta Viewer · En construcción` en español / `v1.3.0 Meta Viewer · In progress` en inglés), estética oscura VGC, selector `ES` / `EN` con inglés por defecto, `DetailList` unificado para objetos y compañeros con barras de porcentaje e `ItemSpriteIcon` sirviendo **152 iconos de objetos en local** desde `apps/web/public/items/` resueltos con `import.meta.env.BASE_URL` y mapa de *aliases*.
 
 * **Sprites de Pokémon:** `getPokemonSpriteCandidates` en `apps/web/src/lib/sprites.ts` resuelve formas regionales, Paradox, Ruinas, variantes de género/forma y formas especiales como **Eternal Floette** (`floette-eternal`) con *fallbacks* encadenados hacia *sprites* externos, manteniendo los *sprites* de Pokémon fuera del repositorio para no engordar Git ni el paquete estático.
 
@@ -76,8 +76,8 @@ Se ejecuta mediante **GitHub Actions**, manteniendo la web como aplicación pura
 | ----- | ----- | ----- |
 | M-A | 8 abr a 17 jun 2026 | Primera regulación (histórico) |
 | M-B | 17 jun a 2 sep 2026 | +22 Pokémon respecto a M-A (histórico) |
-| **M-C** | 9 sep a **2 dic 2026** | Vigente. 32 Pokémon nuevos, 18 objetos, 15 movimientos y 15 habilidades nuevas |
-| M-D | Sin confirmar | Estructura preparada; mostrar aviso de "datos insuficientes" cuando la muestra sea pequeña |
+| M-C | 9 sep a 2 dic 2026 | Histórica / archivada. 32 Pokémon nuevos, 18 objetos, 15 movimientos y 15 habilidades nuevas |
+| **M-D** | Desde **2 dic 2026** | **Activa**. Primer snapshot generado el 2026-12-02; caída limpia si aún no hay muestra propia |
 
 ## 7. Alcance por versiones
 
@@ -92,6 +92,14 @@ Se ejecuta mediante **GitHub Actions**, manteniendo la web como aplicación pura
 * Selector de regulación (`M-C`, `M-A`, `M-B`, estructura para `M-D`), selector de idioma (`EN` por defecto / `ES`), distintivo traducido (`v1.2.0 Meta Viewer · En construcción` / `v1.2.0 Meta Viewer · In progress`) y estética VGC con logo de RotomDex
 
 * Actualización semanal automatizada vía GitHub Actions (`weekly-update.yml`), aviso legal de proyecto de fans en la web/`README.md` y despliegue público en GitHub Pages
+
+**v1.3.0: Transición a M-D y cores de 6 Pokémon**
+
+* Regulación **M-D** activa desde el `2026-12-02` con etiqueta `Reg. M-D` en el selector y **M-C** archivada
+
+* Generación de *cores* con prioridad a datos válidos de Pikalytics y respaldo de **equipos completos de 6 Pokémon** desde `teams.json` ordenados de mayor a menor uso (bloqueando datos cruzados de `M-C` en `M-D` cuando `sampleTeams === 0`)
+
+* Listado de torneos ordenado por fecha descendente en `buildAvailableTournaments`
 
 **v2: Analiza tu equipo (sin IA)**
 
@@ -118,7 +126,7 @@ Se ejecuta mediante **GitHub Actions**, manteniendo la web como aplicación pura
 **Fuera de alcance**
 Aprendizaje por refuerzo o simulación masiva con bots, entrenar un LLM propio, app móvil nativa, cuentas de usuario con backend, monetización o publicidad, scraping de RK9, ni almacenar todos los *sprites* de Pokémon en el repositorio.
 
-## 8. Próximos pasos tras v1.2.0
+## 8. Próximos pasos tras v1.3.0
 
 1. **Verificar la ejecución semanal del lunes:** comprobar que `weekly-update.yml` actualiza los *snapshots* de `M-C` sin incidencias y añadir *aliases* locales si aparecen objetos nuevos en los datos.
 
