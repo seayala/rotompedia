@@ -8,7 +8,7 @@ const translations = {
   es: {
     appName: "RotomPedia · Analizador Meta VGC",
     subtitle: "Estadísticas de uso, cores y equipos competitivos de Pokémon Champions VGC",
-    wipBadge: "v1.3.0 Meta Viewer · En construcción",
+    wipBadge: "v1.3.1 Meta Viewer · En construcción",
     loading: "Cargando snapshot de la regulación {reg}...",
     errorTitle: "No se pudo cargar el snapshot de datos",
     errorHint: "Comprueba que existan los archivos en public/data/regulations/{dir}/ tras ejecutar la ingesta.",
@@ -38,7 +38,7 @@ const translations = {
   en: {
     appName: "RotomPedia · VGC Meta Analyzer",
     subtitle: "Usage stats, team cores, and competitive rosters for Pokémon Champions VGC",
-    wipBadge: "v1.3.0 Meta Viewer · In progress",
+    wipBadge: "v1.3.1 Meta Viewer · In progress",
     loading: "Loading Regulation {reg} snapshot...",
     errorTitle: "Could not load data snapshot",
     errorHint: "Make sure files exist in public/data/regulations/{dir}/ after running ingestion.",
