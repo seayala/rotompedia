@@ -137,3 +137,13 @@ Aprendizaje por refuerzo o simulación masiva con bots, entrenar un LLM propio, 
 ## 9. Por qué sirve como portfolio
 
 Cubre el ciclo completo (ingesta de datos, frontend estático, CI/CD, análisis competitivo y documentación técnica) con decisiones claras, coste cero de infraestructura y foco real en VGC.
+
+## 10. Convención de ramas
+
+Para mantener el historial ordenado y facilitar la limpieza tras cada *merge*, todas las ramas siguen los prefijos `feat/`, `fix/`, `chore/`, `docs/` y `release/`:
+
+* `feat/`: funcionalidades nuevas o fases de producto (ejemplo: `feat/v2-team-analyzer`).
+* `fix/`: correcciones de errores o *bugs*.
+* `chore/`: mantenimiento, configuración, actualización de datos o *snapshots*.
+* `docs/`: cambios centrados en documentación.
+* `release/`: preparación de una versión o *tag* (ejemplo: `release/v1.3.0`).
