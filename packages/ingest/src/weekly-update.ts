@@ -78,15 +78,38 @@ function isDateInRange(
   return true;
 }
 
-async function readExistingSnapshot(filePath: string): Promise<RegulationSnapshot | null> {
+async function readExistingSnapshot(regDir: string): Promise<RegulationSnapshot | null> {
   try {
-    const raw = await fs.readFile(filePath, "utf8");
-    return JSON.parse(raw) as RegulationSnapshot;
+    const [metaRaw, pokemonRaw, coresRaw, teamsRaw] = await Promise.all([
+      fs.readFile(path.join(regDir, "meta.json"), "utf8"),
+      fs.readFile(path.join(regDir, "pokemon.json"), "utf8"),
+      fs.readFile(path.join(regDir, "cores.json"), "utf8"),
+      fs.readFile(path.join(regDir, "teams.json"), "utf8"),
+    ]);
+    return {
+      meta: JSON.parse(metaRaw) as RegulationSnapshot["meta"],
+      pokemon: JSON.parse(pokemonRaw) as RegulationSnapshot["pokemon"],
+      cores: JSON.parse(coresRaw) as RegulationSnapshot["cores"],
+      teams: JSON.parse(teamsRaw) as RegulationSnapshot["teams"],
+    };
   } catch (err) {
     const code = (err as NodeJS.ErrnoException).code;
     if (code === "ENOENT") return null;
     throw err;
   }
+}
+
+async function writeRegulationSnapshotFiles(
+  regDir: string,
+  snapshot: RegulationSnapshot
+): Promise<void> {
+  await fs.mkdir(regDir, { recursive: true });
+  await Promise.all([
+    fs.writeFile(path.join(regDir, "meta.json"), JSON.stringify(snapshot.meta, null, 2) + "\n", "utf8"),
+    fs.writeFile(path.join(regDir, "pokemon.json"), JSON.stringify(snapshot.pokemon, null, 2) + "\n", "utf8"),
+    fs.writeFile(path.join(regDir, "cores.json"), JSON.stringify(snapshot.cores, null, 2) + "\n", "utf8"),
+    fs.writeFile(path.join(regDir, "teams.json"), JSON.stringify(snapshot.teams, null, 2) + "\n", "utf8"),
+  ]);
 }
 
 function buildPokemonStats(
@@ -229,12 +252,12 @@ async function main() {
   const effectiveNonMajorMax =
     reg.endDate && reg.endDate < asOfDate ? reg.endDate : asOfDate;
 
-  const outPath = path.join(
+  const regDir = path.join(
     REPO_ROOT,
     "apps/web/public/data/regulations",
-    reg.snapshotFile
+    reg.snapshotDir
   );
-  const existingSnapshot = await readExistingSnapshot(outPath);
+  const existingSnapshot = await readExistingSnapshot(regDir);
 
   console.log(`Actualización semanal para regulación activa ${reg.code} (${reg.name})`);
   console.log(`  Fecha de referencia (UTC): ${asOfDate}`);
@@ -367,10 +390,9 @@ async function main() {
     teams: finalTeams,
   };
 
-  await fs.mkdir(path.dirname(outPath), { recursive: true });
-  await fs.writeFile(outPath, JSON.stringify(snapshot, null, 2) + "\n", "utf8");
+  await writeRegulationSnapshotFiles(regDir, snapshot);
 
-  console.log(`\nSnapshot semanal guardado en ${outPath}`);
+  console.log(`\nSnapshot semanal guardado en ${regDir}`);
   console.log(`  Majors conservados/añadidos: ${mergedMajors.length} (${newlyExtractedMajorTeams.length} equipos nuevos)`);
   console.log(`  Equipos no-major (última semana): ${recentNonMajorTeams.length}`);
   console.log(`  Total equipos en snapshot: ${finalTeams.length} | Pokémon: ${pokemon.length} | Cores: ${teamUsage.cores.length}`);

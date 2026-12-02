@@ -53,6 +53,19 @@ function isWithinRegulationDates(
   return true;
 }
 
+async function writeRegulationSnapshotFiles(
+  regDir: string,
+  snapshot: RegulationSnapshot
+): Promise<void> {
+  await fs.mkdir(regDir, { recursive: true });
+  await Promise.all([
+    fs.writeFile(path.join(regDir, "meta.json"), JSON.stringify(snapshot.meta, null, 2) + "\n", "utf8"),
+    fs.writeFile(path.join(regDir, "pokemon.json"), JSON.stringify(snapshot.pokemon, null, 2) + "\n", "utf8"),
+    fs.writeFile(path.join(regDir, "cores.json"), JSON.stringify(snapshot.cores, null, 2) + "\n", "utf8"),
+    fs.writeFile(path.join(regDir, "teams.json"), JSON.stringify(snapshot.teams, null, 2) + "\n", "utf8"),
+  ]);
+}
+
 async function main() {
   const reg = getRegulationDefinition(resolveRegulationCode());
   console.log(`Generando snapshot para ${reg.code} (${reg.name})...`);
@@ -277,9 +290,8 @@ async function main() {
     teams: filteredTeams,
   };
 
-  const outPath = path.join(REPO_ROOT, "apps/web/public/data/regulations", reg.snapshotFile);
-  await fs.mkdir(path.dirname(outPath), { recursive: true });
-  await fs.writeFile(outPath, JSON.stringify(snapshot, null, 2), "utf8");
+  const regDir = path.join(REPO_ROOT, "apps/web/public/data/regulations", reg.snapshotDir);
+  await writeRegulationSnapshotFiles(regDir, snapshot);
 
   const byCat = filteredTeams.reduce<Record<string, number>>((acc, t) => {
     const k = t.tournamentCategory ?? "circuit";
@@ -287,7 +299,7 @@ async function main() {
     return acc;
   }, {});
 
-  console.log(`\nSnapshot guardado en ${outPath}`);
+  console.log(`\nSnapshot guardado en ${regDir}`);
   console.log(`  Pokémon: ${pokemon.length} | Cores: ${teamUsage.cores.length} | Equipos: ${filteredTeams.length}`);
   console.log("  Equipos por categoría:", byCat);
 }

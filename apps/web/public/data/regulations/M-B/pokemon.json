@@ -1,0 +1,5922 @@
+[
+  {
+    "id": "kingambit",
+    "name": "Kingambit",
+    "usage": 0,
+    "winRate": 51.467,
+    "tournamentAppearances": 37,
+    "moves": [
+      {
+        "name": "Sucker Punch",
+        "usage": 99.5
+      },
+      {
+        "name": "Kowtow Cleave",
+        "usage": 97.9
+      },
+      {
+        "name": "Iron Head",
+        "usage": 73.5
+      },
+      {
+        "name": "Protect",
+        "usage": 68.6
+      },
+      {
+        "name": "Low Kick",
+        "usage": 43.7
+      },
+      {
+        "name": "Swords Dance",
+        "usage": 15
+      },
+      {
+        "name": "Brick Break",
+        "usage": 1.1
+      },
+      {
+        "name": "Quick Guard",
+        "usage": 0.2
+      },
+      {
+        "name": "Low Sweep",
+        "usage": 0.1
+      },
+      {
+        "name": "Assurance",
+        "usage": 0.1
+      }
+    ],
+    "items": [
+      {
+        "name": "Chople Berry",
+        "usage": 42.9
+      },
+      {
+        "name": "Black Glasses",
+        "usage": 31.8
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 12.8
+      },
+      {
+        "name": "Life Orb",
+        "usage": 5.7
+      },
+      {
+        "name": "Occa Berry",
+        "usage": 4.8
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.4
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 0.3
+      },
+      {
+        "name": "Muscle Band",
+        "usage": 0.3
+      },
+      {
+        "name": "Leftovers",
+        "usage": 0.3
+      },
+      {
+        "name": "Shuca Berry",
+        "usage": 0.2
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Defiant",
+        "usage": 96.1
+      },
+      {
+        "name": "Supreme Overlord",
+        "usage": 3.9
+      },
+      {
+        "name": "Pressure",
+        "usage": 0
+      }
+    ],
+    "natures": [
+      {
+        "name": "Adamant",
+        "count": 7,
+        "usage": 100
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50,
+      "bst": 550
+    },
+    "matchups": {
+      "weakTo": [
+        "Fighting (4x)",
+        "Fire (2x)",
+        "Ground (2x)"
+      ],
+      "resists": [
+        "Normal (1/2x)",
+        "Grass (1/2x)",
+        "Ice (1/2x)",
+        "Flying (1/2x)",
+        "Rock (1/2x)",
+        "Ghost (1/2x)",
+        "Dragon (1/2x)",
+        "Dark (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": [
+        "Poison (0x)",
+        "Psychic (0x)"
+      ]
+    }
+  },
+  {
+    "id": "charizard",
+    "name": "Charizard",
+    "usage": 0,
+    "winRate": 50.583,
+    "tournamentAppearances": 24,
+    "moves": [
+      {
+        "name": "Protect",
+        "usage": 98.4
+      },
+      {
+        "name": "Heat Wave",
+        "usage": 95.4
+      },
+      {
+        "name": "Solar Beam",
+        "usage": 92.2
+      },
+      {
+        "name": "Weather Ball",
+        "usage": 83.9
+      },
+      {
+        "name": "Air Slash",
+        "usage": 6
+      },
+      {
+        "name": "Dragon Dance",
+        "usage": 4.2
+      },
+      {
+        "name": "Flare Blitz",
+        "usage": 3.4
+      },
+      {
+        "name": "Dragon Claw",
+        "usage": 3.2
+      },
+      {
+        "name": "Ancient Power",
+        "usage": 2.8
+      },
+      {
+        "name": "Overheat",
+        "usage": 2.2
+      }
+    ],
+    "items": [
+      {
+        "name": "Charizardite Y",
+        "usage": 95.4
+      },
+      {
+        "name": "Charizardite X",
+        "usage": 3.9
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 0.2
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.1
+      },
+      {
+        "name": "Charcoal",
+        "usage": 0
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Blaze",
+        "usage": 80.5
+      },
+      {
+        "name": "Solar Power",
+        "usage": 19.5
+      }
+    ],
+    "natures": [
+      {
+        "name": "Timid",
+        "count": 2,
+        "usage": 50
+      },
+      {
+        "name": "Modest",
+        "count": 2,
+        "usage": 50
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100,
+      "bst": 534
+    },
+    "matchups": {
+      "weakTo": [
+        "Rock (4x)",
+        "Water (2x)",
+        "Electric (2x)"
+      ],
+      "resists": [
+        "Grass (1/4x)",
+        "Bug (1/4x)",
+        "Fire (1/2x)",
+        "Fighting (1/2x)",
+        "Steel (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": [
+        "Ground (0x)"
+      ]
+    }
+  },
+  {
+    "id": "basculegion",
+    "name": "Basculegion",
+    "usage": 0,
+    "winRate": 51.141,
+    "tournamentAppearances": 23,
+    "moves": [
+      {
+        "name": "Last Respects",
+        "usage": 100
+      },
+      {
+        "name": "Aqua Jet",
+        "usage": 94.9
+      },
+      {
+        "name": "Wave Crash",
+        "usage": 82.3
+      },
+      {
+        "name": "Protect",
+        "usage": 53.8
+      },
+      {
+        "name": "Flip Turn",
+        "usage": 43.1
+      },
+      {
+        "name": "Liquidation",
+        "usage": 17
+      },
+      {
+        "name": "Psychic Fangs",
+        "usage": 4.7
+      },
+      {
+        "name": "Head Smash",
+        "usage": 0.6
+      },
+      {
+        "name": "Soak",
+        "usage": 0.6
+      },
+      {
+        "name": "Waterfall",
+        "usage": 0.6
+      }
+    ],
+    "items": [
+      {
+        "name": "Choice Scarf",
+        "usage": 44.7
+      },
+      {
+        "name": "Mystic Water",
+        "usage": 19.6
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 17.6
+      },
+      {
+        "name": "Life Orb",
+        "usage": 11.8
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 4.7
+      },
+      {
+        "name": "Colbur Berry",
+        "usage": 0.6
+      },
+      {
+        "name": "Kasib Berry",
+        "usage": 0.3
+      },
+      {
+        "name": "Spell Tag",
+        "usage": 0.3
+      },
+      {
+        "name": "Muscle Band",
+        "usage": 0.2
+      },
+      {
+        "name": "Iron Ball",
+        "usage": 0.1
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Adaptability",
+        "usage": 93.2
+      },
+      {
+        "name": "Swift Swim",
+        "usage": 6.8
+      },
+      {
+        "name": "Mold Breaker",
+        "usage": 0
+      }
+    ],
+    "natures": [
+      {
+        "name": "Adamant",
+        "count": 5,
+        "usage": 83.3
+      },
+      {
+        "name": "Jolly",
+        "count": 1,
+        "usage": 16.7
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 120,
+      "atk": 112,
+      "def": 65,
+      "spa": 80,
+      "spd": 75,
+      "spe": 78,
+      "bst": 530
+    },
+    "matchups": {
+      "weakTo": [
+        "Electric (2x)",
+        "Grass (2x)",
+        "Ghost (2x)",
+        "Dark (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Ice (1/2x)",
+        "Poison (1/2x)",
+        "Bug (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": [
+        "Normal (0x)",
+        "Fighting (0x)"
+      ]
+    }
+  },
+  {
+    "id": "sylveon",
+    "name": "Sylveon",
+    "usage": 0,
+    "winRate": 47.701,
+    "tournamentAppearances": 20,
+    "moves": [
+      {
+        "name": "Hyper Voice",
+        "usage": 99.9
+      },
+      {
+        "name": "Quick Attack",
+        "usage": 81.6
+      },
+      {
+        "name": "Hyper Beam",
+        "usage": 71.2
+      },
+      {
+        "name": "Detect",
+        "usage": 61.1
+      },
+      {
+        "name": "Protect",
+        "usage": 35
+      },
+      {
+        "name": "Moonblast",
+        "usage": 13.1
+      },
+      {
+        "name": "Calm Mind",
+        "usage": 10.5
+      },
+      {
+        "name": "Yawn",
+        "usage": 8.9
+      },
+      {
+        "name": "Mystical Fire",
+        "usage": 3.7
+      },
+      {
+        "name": "Shadow Ball",
+        "usage": 3.6
+      }
+    ],
+    "items": [
+      {
+        "name": "Fairy Feather",
+        "usage": 89.6
+      },
+      {
+        "name": "Life Orb",
+        "usage": 5.1
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 1.5
+      },
+      {
+        "name": "Leftovers",
+        "usage": 1.5
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 1.2
+      },
+      {
+        "name": "Quick Claw",
+        "usage": 0.6
+      },
+      {
+        "name": "Babiri Berry",
+        "usage": 0.5
+      },
+      {
+        "name": "Metronome",
+        "usage": 0.1
+      },
+      {
+        "name": "Bright Powder",
+        "usage": 0
+      },
+      {
+        "name": "Wise Glasses",
+        "usage": 0
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Pixilate",
+        "usage": 99.9
+      },
+      {
+        "name": "Cute Charm",
+        "usage": 0.1
+      }
+    ],
+    "natures": [
+      {
+        "name": "Quiet",
+        "count": 1,
+        "usage": 50
+      },
+      {
+        "name": "Modest",
+        "count": 1,
+        "usage": 50
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 65,
+      "spa": 110,
+      "spd": 130,
+      "spe": 60,
+      "bst": 525
+    },
+    "matchups": {
+      "weakTo": [
+        "Poison (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Fighting (1/2x)",
+        "Bug (1/2x)",
+        "Dark (1/2x)"
+      ],
+      "immuneTo": [
+        "Dragon (0x)"
+      ]
+    }
+  },
+  {
+    "id": "garchomp",
+    "name": "Garchomp",
+    "usage": 0,
+    "winRate": 48.897,
+    "tournamentAppearances": 19,
+    "moves": [
+      {
+        "name": "Dragon Claw",
+        "usage": 89.4
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 82
+      },
+      {
+        "name": "Earthquake",
+        "usage": 80.7
+      },
+      {
+        "name": "Protect",
+        "usage": 70.2
+      },
+      {
+        "name": "Stomping Tantrum",
+        "usage": 40.3
+      },
+      {
+        "name": "Poison Jab",
+        "usage": 18.3
+      },
+      {
+        "name": "Rock Tomb",
+        "usage": 8
+      },
+      {
+        "name": "Scale Shot",
+        "usage": 3.1
+      },
+      {
+        "name": "Swords Dance",
+        "usage": 2.5
+      },
+      {
+        "name": "Dragon Tail",
+        "usage": 2
+      }
+    ],
+    "items": [
+      {
+        "name": "Life Orb",
+        "usage": 51.5
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 13.6
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 12.7
+      },
+      {
+        "name": "Roseli Berry",
+        "usage": 10.8
+      },
+      {
+        "name": "Soft Sand",
+        "usage": 3.6
+      },
+      {
+        "name": "White Herb",
+        "usage": 1.3
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 1.1
+      },
+      {
+        "name": "Haban Berry",
+        "usage": 1.1
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 0.9
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 0.9
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Rough Skin",
+        "usage": 98.5
+      },
+      {
+        "name": "Sand Veil",
+        "usage": 1.5
+      }
+    ],
+    "natures": [
+      {
+        "name": "Jolly",
+        "count": 3,
+        "usage": 60
+      },
+      {
+        "name": "Adamant",
+        "count": 2,
+        "usage": 40
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102,
+      "bst": 600
+    },
+    "matchups": {
+      "weakTo": [
+        "Ice (4x)",
+        "Dragon (2x)",
+        "Fairy (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Poison (1/2x)",
+        "Rock (1/2x)"
+      ],
+      "immuneTo": [
+        "Electric (0x)"
+      ]
+    }
+  },
+  {
+    "id": "incineroar",
+    "name": "Incineroar",
+    "usage": 0,
+    "winRate": 48.22,
+    "tournamentAppearances": 18,
+    "moves": [
+      {
+        "name": "Fake Out",
+        "usage": 99.9
+      },
+      {
+        "name": "Parting Shot",
+        "usage": 96.8
+      },
+      {
+        "name": "Flare Blitz",
+        "usage": 92.6
+      },
+      {
+        "name": "Throat Chop",
+        "usage": 53.7
+      },
+      {
+        "name": "Darkest Lariat",
+        "usage": 29.4
+      },
+      {
+        "name": "Protect",
+        "usage": 9.5
+      },
+      {
+        "name": "Will-O-Wisp",
+        "usage": 3.5
+      },
+      {
+        "name": "Taunt",
+        "usage": 3.4
+      },
+      {
+        "name": "Helping Hand",
+        "usage": 3.2
+      },
+      {
+        "name": "Snarl",
+        "usage": 2.4
+      }
+    ],
+    "items": [
+      {
+        "name": "Sitrus Berry",
+        "usage": 59.8
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 15
+      },
+      {
+        "name": "Passho Berry",
+        "usage": 12
+      },
+      {
+        "name": "Leftovers",
+        "usage": 4
+      },
+      {
+        "name": "Charcoal",
+        "usage": 3.7
+      },
+      {
+        "name": "Shuca Berry",
+        "usage": 2.6
+      },
+      {
+        "name": "White Herb",
+        "usage": 1
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.7
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 0.5
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 0.2
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Intimidate",
+        "usage": 99.8
+      },
+      {
+        "name": "Blaze",
+        "usage": 0.2
+      }
+    ],
+    "natures": [
+      {
+        "name": "Impish",
+        "count": 1,
+        "usage": 100
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60,
+      "bst": 530
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (2x)",
+        "Fighting (2x)",
+        "Ground (2x)",
+        "Rock (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Grass (1/2x)",
+        "Ice (1/2x)",
+        "Ghost (1/2x)",
+        "Dark (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": [
+        "Psychic (0x)"
+      ]
+    }
+  },
+  {
+    "id": "floette-eternal",
+    "name": "Eternal Flower Floette",
+    "usage": 0,
+    "winRate": 52.528,
+    "tournamentAppearances": 16,
+    "moves": [
+      {
+        "name": "Protect",
+        "usage": 99.8
+      },
+      {
+        "name": "Dazzling Gleam",
+        "usage": 97.1
+      },
+      {
+        "name": "Moonblast",
+        "usage": 79
+      },
+      {
+        "name": "Light of Ruin",
+        "usage": 58
+      },
+      {
+        "name": "Calm Mind",
+        "usage": 42.7
+      },
+      {
+        "name": "Draining Kiss",
+        "usage": 19.3
+      },
+      {
+        "name": "Psychic",
+        "usage": 2.6
+      },
+      {
+        "name": "Grass Knot",
+        "usage": 0.3
+      },
+      {
+        "name": "Giga Drain",
+        "usage": 0.3
+      },
+      {
+        "name": "Energy Ball",
+        "usage": 0.2
+      }
+    ],
+    "items": [
+      {
+        "name": "Floettite",
+        "usage": 99.4
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.4
+      },
+      {
+        "name": "Fairy Feather",
+        "usage": 0.1
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.1
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Flower Veil",
+        "usage": 98.9
+      }
+    ],
+    "natures": [
+      {
+        "name": "Timid",
+        "count": 2,
+        "usage": 50
+      },
+      {
+        "name": "Modest",
+        "count": 2,
+        "usage": 50
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 74,
+      "atk": 65,
+      "def": 67,
+      "spa": 125,
+      "spd": 128,
+      "spe": 92,
+      "bst": 551
+    },
+    "matchups": {
+      "weakTo": [
+        "Poison (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Fighting (1/2x)",
+        "Bug (1/2x)",
+        "Dark (1/2x)"
+      ],
+      "immuneTo": [
+        "Dragon (0x)"
+      ]
+    }
+  },
+  {
+    "id": "sneasler",
+    "name": "Sneasler",
+    "usage": 0,
+    "winRate": 50.164,
+    "tournamentAppearances": 15,
+    "moves": [
+      {
+        "name": "Close Combat",
+        "usage": 99.3
+      },
+      {
+        "name": "Fake Out",
+        "usage": 94.4
+      },
+      {
+        "name": "Dire Claw",
+        "usage": 93.6
+      },
+      {
+        "name": "Protect",
+        "usage": 59.3
+      },
+      {
+        "name": "Coaching",
+        "usage": 21.7
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 7.8
+      },
+      {
+        "name": "Gunk Shot",
+        "usage": 3.6
+      },
+      {
+        "name": "Feint",
+        "usage": 3.5
+      },
+      {
+        "name": "Throat Chop",
+        "usage": 3.2
+      },
+      {
+        "name": "Rock Tomb",
+        "usage": 2.4
+      }
+    ],
+    "items": [
+      {
+        "name": "White Herb",
+        "usage": 71.1
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 26
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.6
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 0.5
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.4
+      },
+      {
+        "name": "Black Belt",
+        "usage": 0.4
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 0.2
+      },
+      {
+        "name": "Mental Herb",
+        "usage": 0.2
+      },
+      {
+        "name": "King's Rock",
+        "usage": 0.2
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.2
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Unburden",
+        "usage": 88.7
+      },
+      {
+        "name": "Poison Touch",
+        "usage": 11.2
+      },
+      {
+        "name": "Pickpocket",
+        "usage": 0
+      }
+    ],
+    "natures": [
+      {
+        "name": "Jolly",
+        "count": 2,
+        "usage": 50
+      },
+      {
+        "name": "Adamant",
+        "count": 2,
+        "usage": 50
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120,
+      "bst": 510
+    },
+    "matchups": {
+      "weakTo": [
+        "Psychic (4x)",
+        "Ground (2x)",
+        "Flying (2x)"
+      ],
+      "resists": [
+        "Bug (1/4x)",
+        "Grass (1/2x)",
+        "Fighting (1/2x)",
+        "Poison (1/2x)",
+        "Rock (1/2x)",
+        "Dark (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "whimsicott",
+    "name": "Whimsicott",
+    "usage": 0,
+    "winRate": 49.598,
+    "tournamentAppearances": 15,
+    "moves": [
+      {
+        "name": "Tailwind",
+        "usage": 98.5
+      },
+      {
+        "name": "Moonblast",
+        "usage": 92
+      },
+      {
+        "name": "Encore",
+        "usage": 74.1
+      },
+      {
+        "name": "Protect",
+        "usage": 56.5
+      },
+      {
+        "name": "Charm",
+        "usage": 28
+      },
+      {
+        "name": "Sunny Day",
+        "usage": 11.9
+      },
+      {
+        "name": "Fake Tears",
+        "usage": 8.6
+      },
+      {
+        "name": "Tickle",
+        "usage": 5.6
+      },
+      {
+        "name": "Energy Ball",
+        "usage": 4.6
+      },
+      {
+        "name": "Taunt",
+        "usage": 3.8
+      }
+    ],
+    "items": [
+      {
+        "name": "Focus Sash",
+        "usage": 75.5
+      },
+      {
+        "name": "Fairy Feather",
+        "usage": 11.4
+      },
+      {
+        "name": "Mental Herb",
+        "usage": 3.6
+      },
+      {
+        "name": "Coba Berry",
+        "usage": 2.7
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 1.9
+      },
+      {
+        "name": "Occa Berry",
+        "usage": 1.4
+      },
+      {
+        "name": "Kebia Berry",
+        "usage": 1.3
+      },
+      {
+        "name": "Babiri Berry",
+        "usage": 0.8
+      },
+      {
+        "name": "Light Clay",
+        "usage": 0.4
+      },
+      {
+        "name": "Heat Rock",
+        "usage": 0.3
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Prankster",
+        "usage": 99.4
+      },
+      {
+        "name": "Chlorophyll",
+        "usage": 0.5
+      },
+      {
+        "name": "Infiltrator",
+        "usage": 0
+      }
+    ],
+    "natures": [
+      {
+        "name": "Timid",
+        "count": 3,
+        "usage": 100
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 60,
+      "atk": 67,
+      "def": 85,
+      "spa": 77,
+      "spd": 75,
+      "spe": 116,
+      "bst": 480
+    },
+    "matchups": {
+      "weakTo": [
+        "Poison (4x)",
+        "Fire (2x)",
+        "Ice (2x)",
+        "Flying (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Grass (1/2x)",
+        "Fighting (1/2x)",
+        "Ground (1/2x)",
+        "Dark (1/2x)"
+      ],
+      "immuneTo": [
+        "Dragon (0x)"
+      ]
+    }
+  },
+  {
+    "id": "venusaur",
+    "name": "Venusaur",
+    "usage": 0,
+    "winRate": 50.011,
+    "tournamentAppearances": 15,
+    "moves": [
+      {
+        "name": "Sludge Bomb",
+        "usage": 95.4
+      },
+      {
+        "name": "Protect",
+        "usage": 83
+      },
+      {
+        "name": "Earth Power",
+        "usage": 73.5
+      },
+      {
+        "name": "Giga Drain",
+        "usage": 57.3
+      },
+      {
+        "name": "Sleep Powder",
+        "usage": 46.3
+      },
+      {
+        "name": "Energy Ball",
+        "usage": 22.5
+      },
+      {
+        "name": "Leaf Storm",
+        "usage": 6.1
+      },
+      {
+        "name": "Leech Seed",
+        "usage": 3.9
+      },
+      {
+        "name": "Weather Ball",
+        "usage": 3
+      },
+      {
+        "name": "Solar Beam",
+        "usage": 2.7
+      }
+    ],
+    "items": [
+      {
+        "name": "Venusaurite",
+        "usage": 47.3
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 18.7
+      },
+      {
+        "name": "Life Orb",
+        "usage": 10
+      },
+      {
+        "name": "Wide Lens",
+        "usage": 9.6
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 3.7
+      },
+      {
+        "name": "Leftovers",
+        "usage": 2.4
+      },
+      {
+        "name": "Miracle Seed",
+        "usage": 2.4
+      },
+      {
+        "name": "Occa Berry",
+        "usage": 2
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 1.7
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 0.8
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Chlorophyll",
+        "usage": 98.6
+      },
+      {
+        "name": "Overgrow",
+        "usage": 1.4
+      }
+    ],
+    "natures": [
+      {
+        "name": "Modest",
+        "count": 1,
+        "usage": 100
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80,
+      "bst": 525
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Ice (2x)",
+        "Flying (2x)",
+        "Psychic (2x)"
+      ],
+      "resists": [
+        "Grass (1/4x)",
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Fighting (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "staraptor",
+    "name": "Staraptor",
+    "usage": 0,
+    "winRate": 49.191,
+    "tournamentAppearances": 15,
+    "moves": [
+      {
+        "name": "Close Combat",
+        "usage": 98.2
+      },
+      {
+        "name": "Protect",
+        "usage": 90.2
+      },
+      {
+        "name": "Brave Bird",
+        "usage": 81.2
+      },
+      {
+        "name": "Roost",
+        "usage": 71.5
+      },
+      {
+        "name": "Dual Wingbeat",
+        "usage": 19.4
+      },
+      {
+        "name": "Tailwind",
+        "usage": 11.4
+      },
+      {
+        "name": "U-turn",
+        "usage": 6.2
+      },
+      {
+        "name": "Final Gambit",
+        "usage": 6.2
+      },
+      {
+        "name": "Blaze Kick",
+        "usage": 5
+      },
+      {
+        "name": "Quick Attack",
+        "usage": 4.1
+      }
+    ],
+    "items": [
+      {
+        "name": "Staraptite",
+        "usage": 94.5
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 5.4
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.1
+      },
+      {
+        "name": "Skarmorite",
+        "usage": 0
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0
+      },
+      {
+        "name": "White Herb",
+        "usage": 0
+      },
+      {
+        "name": "Lopunnite",
+        "usage": 0
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Intimidate",
+        "usage": 97.1
+      },
+      {
+        "name": "Reckless",
+        "usage": 2.9
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 85,
+      "atk": 120,
+      "def": 70,
+      "spa": 50,
+      "spd": 60,
+      "spe": 100,
+      "bst": 485
+    },
+    "matchups": {
+      "weakTo": [
+        "Electric (2x)",
+        "Ice (2x)",
+        "Rock (2x)"
+      ],
+      "resists": [
+        "Grass (1/2x)",
+        "Bug (1/2x)"
+      ],
+      "immuneTo": [
+        "Ground (0x)",
+        "Ghost (0x)"
+      ]
+    }
+  },
+  {
+    "id": "farigiraf",
+    "name": "Farigiraf",
+    "usage": 0,
+    "winRate": 48.874,
+    "tournamentAppearances": 12,
+    "moves": [
+      {
+        "name": "Trick Room",
+        "usage": 95.7
+      },
+      {
+        "name": "Psychic",
+        "usage": 60.7
+      },
+      {
+        "name": "Helping Hand",
+        "usage": 48.9
+      },
+      {
+        "name": "Protect",
+        "usage": 39.1
+      },
+      {
+        "name": "Thunderbolt",
+        "usage": 30.3
+      },
+      {
+        "name": "Hyper Voice",
+        "usage": 30.2
+      },
+      {
+        "name": "Twin Beam",
+        "usage": 24.7
+      },
+      {
+        "name": "Imprison",
+        "usage": 13.9
+      },
+      {
+        "name": "Roar",
+        "usage": 11.6
+      },
+      {
+        "name": "Foul Play",
+        "usage": 6.4
+      }
+    ],
+    "items": [
+      {
+        "name": "Sitrus Berry",
+        "usage": 62
+      },
+      {
+        "name": "Colbur Berry",
+        "usage": 24.9
+      },
+      {
+        "name": "Mental Herb",
+        "usage": 4.4
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 2.9
+      },
+      {
+        "name": "Leftovers",
+        "usage": 2.2
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.8
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 0.5
+      },
+      {
+        "name": "Silk Scarf",
+        "usage": 0.5
+      },
+      {
+        "name": "Twisted Spoon",
+        "usage": 0.4
+      },
+      {
+        "name": "Bright Powder",
+        "usage": 0.3
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Armor Tail",
+        "usage": 99.9
+      },
+      {
+        "name": "Cud Chew",
+        "usage": 0
+      },
+      {
+        "name": "Sap Sipper",
+        "usage": 0
+      }
+    ],
+    "natures": [
+      {
+        "name": "Bold",
+        "count": 1,
+        "usage": 100
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 120,
+      "atk": 90,
+      "def": 70,
+      "spa": 110,
+      "spd": 70,
+      "spe": 60,
+      "bst": 520
+    },
+    "matchups": {
+      "weakTo": [
+        "Bug (2x)",
+        "Dark (2x)"
+      ],
+      "resists": [
+        "Psychic (1/2x)"
+      ],
+      "immuneTo": [
+        "Ghost (0x)"
+      ]
+    }
+  },
+  {
+    "id": "raichu",
+    "name": "Raichu",
+    "usage": 0,
+    "winRate": 48.674,
+    "tournamentAppearances": 10,
+    "moves": [
+      {
+        "name": "Fake Out",
+        "usage": 71.6
+      },
+      {
+        "name": "Protect",
+        "usage": 66.4
+      },
+      {
+        "name": "Zap Cannon",
+        "usage": 60.4
+      },
+      {
+        "name": "Focus Blast",
+        "usage": 56.3
+      },
+      {
+        "name": "Volt Switch",
+        "usage": 30.3
+      },
+      {
+        "name": "Charm",
+        "usage": 14.8
+      },
+      {
+        "name": "Encore",
+        "usage": 14.4
+      },
+      {
+        "name": "Grass Knot",
+        "usage": 12.1
+      },
+      {
+        "name": "Volt Tackle",
+        "usage": 10.6
+      },
+      {
+        "name": "Nuzzle",
+        "usage": 10.4
+      }
+    ],
+    "items": [
+      {
+        "name": "Raichunite Y",
+        "usage": 60.5
+      },
+      {
+        "name": "Raichunite X",
+        "usage": 18.2
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 14.7
+      },
+      {
+        "name": "Shuca Berry",
+        "usage": 3.8
+      },
+      {
+        "name": "Magnet",
+        "usage": 0.7
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.5
+      },
+      {
+        "name": "Light Clay",
+        "usage": 0.4
+      },
+      {
+        "name": "Focus Band",
+        "usage": 0.3
+      },
+      {
+        "name": "King's Rock",
+        "usage": 0.3
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.2
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Lightning Rod",
+        "usage": 98.3
+      },
+      {
+        "name": "Static",
+        "usage": 1.7
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spa": 90,
+      "spd": 80,
+      "spe": 110,
+      "bst": 485
+    },
+    "matchups": {
+      "weakTo": [
+        "Ground (2x)"
+      ],
+      "resists": [
+        "Electric (1/2x)",
+        "Flying (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "sinistcha",
+    "name": "Sinistcha",
+    "usage": 0,
+    "winRate": 51.545,
+    "tournamentAppearances": 9,
+    "moves": [
+      {
+        "name": "Rage Powder",
+        "usage": 99.2
+      },
+      {
+        "name": "Matcha Gotcha",
+        "usage": 98.8
+      },
+      {
+        "name": "Life Dew",
+        "usage": 58.7
+      },
+      {
+        "name": "Trick Room",
+        "usage": 58.6
+      },
+      {
+        "name": "Protect",
+        "usage": 54.5
+      },
+      {
+        "name": "Strength Sap",
+        "usage": 15.1
+      },
+      {
+        "name": "Shadow Ball",
+        "usage": 8.8
+      },
+      {
+        "name": "Imprison",
+        "usage": 2.2
+      },
+      {
+        "name": "Psych Up",
+        "usage": 1.1
+      },
+      {
+        "name": "Leaf Storm",
+        "usage": 0.8
+      }
+    ],
+    "items": [
+      {
+        "name": "Sitrus Berry",
+        "usage": 35.2
+      },
+      {
+        "name": "Kasib Berry",
+        "usage": 30.4
+      },
+      {
+        "name": "Colbur Berry",
+        "usage": 14.3
+      },
+      {
+        "name": "Leftovers",
+        "usage": 6.7
+      },
+      {
+        "name": "Coba Berry",
+        "usage": 5.1
+      },
+      {
+        "name": "Occa Berry",
+        "usage": 4
+      },
+      {
+        "name": "Big Root",
+        "usage": 1.4
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 0.9
+      },
+      {
+        "name": "Bright Powder",
+        "usage": 0.8
+      },
+      {
+        "name": "Mental Herb",
+        "usage": 0.4
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Hospitality",
+        "usage": 99.5
+      },
+      {
+        "name": "Heatproof",
+        "usage": 0.5
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 71,
+      "atk": 60,
+      "def": 106,
+      "spa": 121,
+      "spd": 80,
+      "spe": 70,
+      "bst": 508
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Ice (2x)",
+        "Flying (2x)",
+        "Ghost (2x)",
+        "Dark (2x)"
+      ],
+      "resists": [
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Grass (1/2x)",
+        "Ground (1/2x)"
+      ],
+      "immuneTo": [
+        "Normal (0x)",
+        "Fighting (0x)"
+      ]
+    }
+  },
+  {
+    "id": "arcanine-hisui",
+    "name": "Hisuian Arcanine",
+    "usage": 0,
+    "winRate": 49.33,
+    "tournamentAppearances": 8,
+    "moves": [
+      {
+        "name": "Flare Blitz",
+        "usage": 99.2
+      },
+      {
+        "name": "Extreme Speed",
+        "usage": 81.3
+      },
+      {
+        "name": "Protect",
+        "usage": 79.3
+      },
+      {
+        "name": "Head Smash",
+        "usage": 62.5
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 45.9
+      },
+      {
+        "name": "Wild Charge",
+        "usage": 6.7
+      },
+      {
+        "name": "Close Combat",
+        "usage": 6.5
+      },
+      {
+        "name": "Will-O-Wisp",
+        "usage": 5.4
+      },
+      {
+        "name": "Psychic Fangs",
+        "usage": 3.3
+      },
+      {
+        "name": "Snarl",
+        "usage": 2.7
+      }
+    ],
+    "items": [
+      {
+        "name": "Focus Sash",
+        "usage": 56
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 16.1
+      },
+      {
+        "name": "Life Orb",
+        "usage": 7.8
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 7.1
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 5.2
+      },
+      {
+        "name": "Charcoal",
+        "usage": 3.3
+      },
+      {
+        "name": "White Herb",
+        "usage": 2.3
+      },
+      {
+        "name": "Shuca Berry",
+        "usage": 1.9
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 0.4
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Rock Head",
+        "usage": 72.5
+      },
+      {
+        "name": "Intimidate",
+        "usage": 27.5
+      },
+      {
+        "name": "Flash Fire",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 80,
+      "spa": 95,
+      "spd": 80,
+      "spe": 90,
+      "bst": 555
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (4x)",
+        "Ground (4x)",
+        "Fighting (2x)",
+        "Rock (2x)"
+      ],
+      "resists": [
+        "Fire (1/4x)",
+        "Normal (1/2x)",
+        "Ice (1/2x)",
+        "Poison (1/2x)",
+        "Flying (1/2x)",
+        "Bug (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "aerodactyl",
+    "name": "Aerodactyl",
+    "usage": 0,
+    "winRate": 48.507,
+    "tournamentAppearances": 7,
+    "moves": [
+      {
+        "name": "Rock Slide",
+        "usage": 99.9
+      },
+      {
+        "name": "Tailwind",
+        "usage": 92.7
+      },
+      {
+        "name": "Dual Wingbeat",
+        "usage": 86.9
+      },
+      {
+        "name": "Protect",
+        "usage": 56.8
+      },
+      {
+        "name": "Wide Guard",
+        "usage": 33.6
+      },
+      {
+        "name": "Ice Fang",
+        "usage": 26
+      },
+      {
+        "name": "Taunt",
+        "usage": 1
+      },
+      {
+        "name": "Sunny Day",
+        "usage": 0.8
+      },
+      {
+        "name": "Earthquake",
+        "usage": 0.7
+      },
+      {
+        "name": "Rain Dance",
+        "usage": 0.5
+      }
+    ],
+    "items": [
+      {
+        "name": "Aerodactylite",
+        "usage": 61.2
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 34.7
+      },
+      {
+        "name": "Passho Berry",
+        "usage": 1.3
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.6
+      },
+      {
+        "name": "Wide Lens",
+        "usage": 0.5
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.3
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 0.3
+      },
+      {
+        "name": "Quick Claw",
+        "usage": 0.2
+      },
+      {
+        "name": "Mental Herb",
+        "usage": 0.2
+      },
+      {
+        "name": "Never-Melt Ice",
+        "usage": 0.2
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Unnerve",
+        "usage": 95.7
+      },
+      {
+        "name": "Pressure",
+        "usage": 2.2
+      },
+      {
+        "name": "Rock Head",
+        "usage": 2.1
+      }
+    ],
+    "natures": [
+      {
+        "name": "Jolly",
+        "count": 1,
+        "usage": 100
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 80,
+      "atk": 105,
+      "def": 65,
+      "spa": 60,
+      "spd": 75,
+      "spe": 130,
+      "bst": 515
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (2x)",
+        "Electric (2x)",
+        "Ice (2x)",
+        "Rock (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Normal (1/2x)",
+        "Fire (1/2x)",
+        "Poison (1/2x)",
+        "Flying (1/2x)",
+        "Bug (1/2x)"
+      ],
+      "immuneTo": [
+        "Ground (0x)"
+      ]
+    }
+  },
+  {
+    "id": "pelipper",
+    "name": "Pelipper",
+    "usage": 0,
+    "winRate": 49.02,
+    "tournamentAppearances": 6,
+    "moves": [
+      {
+        "name": "Hurricane",
+        "usage": 98.9
+      },
+      {
+        "name": "Weather Ball",
+        "usage": 87.7
+      },
+      {
+        "name": "Tailwind",
+        "usage": 86.5
+      },
+      {
+        "name": "Wide Guard",
+        "usage": 51.2
+      },
+      {
+        "name": "Protect",
+        "usage": 42.5
+      },
+      {
+        "name": "Muddy Water",
+        "usage": 6.6
+      },
+      {
+        "name": "Rain Dance",
+        "usage": 6.1
+      },
+      {
+        "name": "Helping Hand",
+        "usage": 5.2
+      },
+      {
+        "name": "U-turn",
+        "usage": 4.2
+      },
+      {
+        "name": "Ice Beam",
+        "usage": 3.4
+      }
+    ],
+    "items": [
+      {
+        "name": "Focus Sash",
+        "usage": 45.3
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 31.4
+      },
+      {
+        "name": "Damp Rock",
+        "usage": 13.1
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 4.1
+      },
+      {
+        "name": "Life Orb",
+        "usage": 2.4
+      },
+      {
+        "name": "Mystic Water",
+        "usage": 0.6
+      },
+      {
+        "name": "Wacan Berry",
+        "usage": 0.6
+      },
+      {
+        "name": "Leftovers",
+        "usage": 0.5
+      },
+      {
+        "name": "Sharp Beak",
+        "usage": 0.5
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 0.4
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Drizzle",
+        "usage": 100
+      },
+      {
+        "name": "Keen Eye",
+        "usage": 0
+      },
+      {
+        "name": "Rain Dish",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 100,
+      "spa": 95,
+      "spd": 70,
+      "spe": 65,
+      "bst": 440
+    },
+    "matchups": {
+      "weakTo": [
+        "Electric (4x)",
+        "Rock (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Fighting (1/2x)",
+        "Bug (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": [
+        "Ground (0x)"
+      ]
+    }
+  },
+  {
+    "id": "archaludon",
+    "name": "Archaludon",
+    "usage": 0,
+    "winRate": 48.714,
+    "tournamentAppearances": 6,
+    "moves": [
+      {
+        "name": "Electro Shot",
+        "usage": 96.7
+      },
+      {
+        "name": "Flash Cannon",
+        "usage": 95.2
+      },
+      {
+        "name": "Protect",
+        "usage": 94.3
+      },
+      {
+        "name": "Dragon Pulse",
+        "usage": 73.5
+      },
+      {
+        "name": "Draco Meteor",
+        "usage": 21.2
+      },
+      {
+        "name": "Aura Sphere",
+        "usage": 12.7
+      },
+      {
+        "name": "Snarl",
+        "usage": 2.4
+      },
+      {
+        "name": "Thunderbolt",
+        "usage": 2.3
+      },
+      {
+        "name": "Steel Beam",
+        "usage": 0.3
+      },
+      {
+        "name": "Substitute",
+        "usage": 0.3
+      }
+    ],
+    "items": [
+      {
+        "name": "Leftovers",
+        "usage": 88.6
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 2.4
+      },
+      {
+        "name": "White Herb",
+        "usage": 2
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 1.8
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 1.7
+      },
+      {
+        "name": "Life Orb",
+        "usage": 1.4
+      },
+      {
+        "name": "Magnet",
+        "usage": 0.4
+      },
+      {
+        "name": "Wise Glasses",
+        "usage": 0.3
+      },
+      {
+        "name": "Scope Lens",
+        "usage": 0.3
+      },
+      {
+        "name": "Dragon Fang",
+        "usage": 0.3
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Stamina",
+        "usage": 93.4
+      },
+      {
+        "name": "Sturdy",
+        "usage": 5.3
+      },
+      {
+        "name": "Inner Focus",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 90,
+      "atk": 105,
+      "def": 130,
+      "spa": 125,
+      "spd": 65,
+      "spe": 85,
+      "bst": 600
+    },
+    "matchups": {
+      "weakTo": [
+        "Fighting (2x)",
+        "Ground (2x)"
+      ],
+      "resists": [
+        "Grass (1/4x)",
+        "Normal (1/2x)",
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Flying (1/2x)",
+        "Psychic (1/2x)",
+        "Bug (1/2x)",
+        "Rock (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": [
+        "Poison (0x)"
+      ]
+    }
+  },
+  {
+    "id": "swampert",
+    "name": "Swampert",
+    "usage": 0,
+    "winRate": 44.848,
+    "tournamentAppearances": 6,
+    "moves": [
+      {
+        "name": "Protect",
+        "usage": 94.2
+      },
+      {
+        "name": "Wave Crash",
+        "usage": 88.2
+      },
+      {
+        "name": "Earthquake",
+        "usage": 66.2
+      },
+      {
+        "name": "Ice Punch",
+        "usage": 57
+      },
+      {
+        "name": "High Horsepower",
+        "usage": 37.2
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 12.2
+      },
+      {
+        "name": "Flip Turn",
+        "usage": 8.7
+      },
+      {
+        "name": "Liquidation",
+        "usage": 7.7
+      },
+      {
+        "name": "Knock Off",
+        "usage": 7.2
+      },
+      {
+        "name": "Bulk Up",
+        "usage": 4.9
+      }
+    ],
+    "items": [
+      {
+        "name": "Swampertite",
+        "usage": 98.5
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.7
+      },
+      {
+        "name": "Rindo Berry",
+        "usage": 0.3
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.2
+      },
+      {
+        "name": "Leftovers",
+        "usage": 0.2
+      },
+      {
+        "name": "Mystic Water",
+        "usage": 0
+      },
+      {
+        "name": "White Herb",
+        "usage": 0
+      },
+      {
+        "name": "Black Belt",
+        "usage": 0
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 0
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Torrent",
+        "usage": 53.6
+      },
+      {
+        "name": "Damp",
+        "usage": 46.4
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 100,
+      "atk": 110,
+      "def": 90,
+      "spa": 85,
+      "spd": 90,
+      "spe": 60,
+      "bst": 535
+    },
+    "matchups": {
+      "weakTo": [
+        "Grass (4x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Poison (1/2x)",
+        "Rock (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": [
+        "Electric (0x)"
+      ]
+    }
+  },
+  {
+    "id": "delphox",
+    "name": "Delphox",
+    "usage": 0,
+    "winRate": 51.76,
+    "tournamentAppearances": 5,
+    "moves": [
+      {
+        "name": "Protect",
+        "usage": 98.6
+      },
+      {
+        "name": "Heat Wave",
+        "usage": 98.6
+      },
+      {
+        "name": "Nasty Plot",
+        "usage": 74
+      },
+      {
+        "name": "Psychic",
+        "usage": 52.5
+      },
+      {
+        "name": "Psyshock",
+        "usage": 46.1
+      },
+      {
+        "name": "Encore",
+        "usage": 12.5
+      },
+      {
+        "name": "Substitute",
+        "usage": 6.2
+      },
+      {
+        "name": "Dazzling Gleam",
+        "usage": 3.1
+      },
+      {
+        "name": "Calm Mind",
+        "usage": 1.5
+      },
+      {
+        "name": "Flamethrower",
+        "usage": 1.1
+      }
+    ],
+    "items": [
+      {
+        "name": "Delphoxite",
+        "usage": 99.9
+      },
+      {
+        "name": "Pyroarite",
+        "usage": 0.1
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.1
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Blaze",
+        "usage": 93.2
+      },
+      {
+        "name": "Magician",
+        "usage": 6.8
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 75,
+      "atk": 69,
+      "def": 72,
+      "spa": 114,
+      "spd": 100,
+      "spe": 104,
+      "bst": 534
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (2x)",
+        "Ground (2x)",
+        "Rock (2x)",
+        "Ghost (2x)",
+        "Dark (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Grass (1/2x)",
+        "Ice (1/2x)",
+        "Fighting (1/2x)",
+        "Psychic (1/2x)",
+        "Steel (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "grimmsnarl",
+    "name": "Grimmsnarl",
+    "usage": 0,
+    "winRate": 48.689,
+    "tournamentAppearances": 5,
+    "moves": [
+      {
+        "name": "Light Screen",
+        "usage": 87
+      },
+      {
+        "name": "Parting Shot",
+        "usage": 82.8
+      },
+      {
+        "name": "Reflect",
+        "usage": 81.8
+      },
+      {
+        "name": "Spirit Break",
+        "usage": 61.9
+      },
+      {
+        "name": "Fake Out",
+        "usage": 27.1
+      },
+      {
+        "name": "Scary Face",
+        "usage": 22
+      },
+      {
+        "name": "Foul Play",
+        "usage": 12.9
+      },
+      {
+        "name": "Fake Tears",
+        "usage": 7.8
+      },
+      {
+        "name": "Sucker Punch",
+        "usage": 4.9
+      },
+      {
+        "name": "Taunt",
+        "usage": 2.8
+      }
+    ],
+    "items": [
+      {
+        "name": "Light Clay",
+        "usage": 83
+      },
+      {
+        "name": "Roseli Berry",
+        "usage": 9.3
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 3
+      },
+      {
+        "name": "Leftovers",
+        "usage": 2
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 0.7
+      },
+      {
+        "name": "Black Glasses",
+        "usage": 0.5
+      },
+      {
+        "name": "Mental Herb",
+        "usage": 0.4
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.3
+      },
+      {
+        "name": "Babiri Berry",
+        "usage": 0.2
+      },
+      {
+        "name": "Iron Ball",
+        "usage": 0.2
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Prankster",
+        "usage": 99.6
+      },
+      {
+        "name": "Frisk",
+        "usage": 0.3
+      },
+      {
+        "name": "Pickpocket",
+        "usage": 0.1
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 95,
+      "atk": 120,
+      "def": 65,
+      "spa": 95,
+      "spd": 75,
+      "spe": 60,
+      "bst": 510
+    },
+    "matchups": {
+      "weakTo": [
+        "Poison (2x)",
+        "Steel (2x)",
+        "Fairy (2x)"
+      ],
+      "resists": [
+        "Dark (1/4x)",
+        "Ghost (1/2x)"
+      ],
+      "immuneTo": [
+        "Psychic (0x)",
+        "Dragon (0x)"
+      ]
+    }
+  },
+  {
+    "id": "dragonite",
+    "name": "Dragonite",
+    "usage": 0,
+    "winRate": 51.847,
+    "tournamentAppearances": 4,
+    "moves": [
+      {
+        "name": "Protect",
+        "usage": 67.6
+      },
+      {
+        "name": "Dragon Pulse",
+        "usage": 46.6
+      },
+      {
+        "name": "Hurricane",
+        "usage": 45.5
+      },
+      {
+        "name": "Extreme Speed",
+        "usage": 39.1
+      },
+      {
+        "name": "Tailwind",
+        "usage": 36.5
+      },
+      {
+        "name": "Draco Meteor",
+        "usage": 27.3
+      },
+      {
+        "name": "Thunderbolt",
+        "usage": 20.7
+      },
+      {
+        "name": "Dragon Claw",
+        "usage": 17.9
+      },
+      {
+        "name": "Thunder",
+        "usage": 14.4
+      },
+      {
+        "name": "Heat Wave",
+        "usage": 13.8
+      }
+    ],
+    "items": [
+      {
+        "name": "Dragoninite",
+        "usage": 67.7
+      },
+      {
+        "name": "Dragon Fang",
+        "usage": 13.6
+      },
+      {
+        "name": "Life Orb",
+        "usage": 4.7
+      },
+      {
+        "name": "Leftovers",
+        "usage": 2.3
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 1.9
+      },
+      {
+        "name": "Muscle Band",
+        "usage": 1.8
+      },
+      {
+        "name": "Sharp Beak",
+        "usage": 1.4
+      },
+      {
+        "name": "Yache Berry",
+        "usage": 1.4
+      },
+      {
+        "name": "Roseli Berry",
+        "usage": 1.2
+      },
+      {
+        "name": "Silk Scarf",
+        "usage": 1
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Multiscale",
+        "usage": 72.8
+      },
+      {
+        "name": "Inner Focus",
+        "usage": 27.2
+      }
+    ],
+    "natures": [
+      {
+        "name": "Modest",
+        "count": 2,
+        "usage": 100
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 91,
+      "atk": 134,
+      "def": 95,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80,
+      "bst": 600
+    },
+    "matchups": {
+      "weakTo": [
+        "Ice (4x)",
+        "Rock (2x)",
+        "Dragon (2x)",
+        "Fairy (2x)"
+      ],
+      "resists": [
+        "Grass (1/4x)",
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Fighting (1/2x)",
+        "Bug (1/2x)"
+      ],
+      "immuneTo": [
+        "Ground (0x)"
+      ]
+    }
+  },
+  {
+    "id": "milotic",
+    "name": "Milotic",
+    "usage": 0,
+    "winRate": 47.682,
+    "tournamentAppearances": 4,
+    "moves": [
+      {
+        "name": "Scald",
+        "usage": 58.6
+      },
+      {
+        "name": "Protect",
+        "usage": 54.1
+      },
+      {
+        "name": "Recover",
+        "usage": 45
+      },
+      {
+        "name": "Muddy Water",
+        "usage": 42
+      },
+      {
+        "name": "Coil",
+        "usage": 39.4
+      },
+      {
+        "name": "Icy Wind",
+        "usage": 38.7
+      },
+      {
+        "name": "Hypnosis",
+        "usage": 38.2
+      },
+      {
+        "name": "Life Dew",
+        "usage": 33.5
+      },
+      {
+        "name": "Ice Beam",
+        "usage": 32.5
+      },
+      {
+        "name": "Psych Up",
+        "usage": 4.8
+      }
+    ],
+    "items": [
+      {
+        "name": "Leftovers",
+        "usage": 74.5
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 18.2
+      },
+      {
+        "name": "Mystic Water",
+        "usage": 2
+      },
+      {
+        "name": "Life Orb",
+        "usage": 1.5
+      },
+      {
+        "name": "Shell Bell",
+        "usage": 1.3
+      },
+      {
+        "name": "Wacan Berry",
+        "usage": 0.7
+      },
+      {
+        "name": "Mental Herb",
+        "usage": 0.7
+      },
+      {
+        "name": "Rindo Berry",
+        "usage": 0.5
+      },
+      {
+        "name": "Bright Powder",
+        "usage": 0.2
+      },
+      {
+        "name": "Wise Glasses",
+        "usage": 0.2
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Competitive",
+        "usage": 99.1
+      },
+      {
+        "name": "Cute Charm",
+        "usage": 0.7
+      },
+      {
+        "name": "Marvel Scale",
+        "usage": 0.3
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 95,
+      "atk": 60,
+      "def": 79,
+      "spa": 100,
+      "spd": 125,
+      "spe": 81,
+      "bst": 540
+    },
+    "matchups": {
+      "weakTo": [
+        "Electric (2x)",
+        "Grass (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Ice (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "tyranitar",
+    "name": "Tyranitar",
+    "usage": 0,
+    "winRate": 48.074,
+    "tournamentAppearances": 4,
+    "moves": [
+      {
+        "name": "Rock Slide",
+        "usage": 98.8
+      },
+      {
+        "name": "Knock Off",
+        "usage": 92.9
+      },
+      {
+        "name": "Protect",
+        "usage": 91.9
+      },
+      {
+        "name": "Low Kick",
+        "usage": 43.5
+      },
+      {
+        "name": "Dragon Dance",
+        "usage": 31
+      },
+      {
+        "name": "Ice Punch",
+        "usage": 17
+      },
+      {
+        "name": "High Horsepower",
+        "usage": 6.3
+      },
+      {
+        "name": "Crunch",
+        "usage": 6
+      },
+      {
+        "name": "Brick Break",
+        "usage": 2.5
+      },
+      {
+        "name": "Earthquake",
+        "usage": 1.8
+      }
+    ],
+    "items": [
+      {
+        "name": "Tyranitarite",
+        "usage": 69.9
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 7.2
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 5.8
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 4.7
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 4
+      },
+      {
+        "name": "Life Orb",
+        "usage": 2.6
+      },
+      {
+        "name": "Quick Claw",
+        "usage": 1.4
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 0.9
+      },
+      {
+        "name": "White Herb",
+        "usage": 0.6
+      },
+      {
+        "name": "Smooth Rock",
+        "usage": 0.6
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Sand Stream",
+        "usage": 99.7
+      },
+      {
+        "name": "Unnerve",
+        "usage": 0.3
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 100,
+      "atk": 134,
+      "def": 110,
+      "spa": 95,
+      "spd": 100,
+      "spe": 61,
+      "bst": 600
+    },
+    "matchups": {
+      "weakTo": [
+        "Fighting (4x)",
+        "Water (2x)",
+        "Grass (2x)",
+        "Ground (2x)",
+        "Bug (2x)",
+        "Steel (2x)",
+        "Fairy (2x)"
+      ],
+      "resists": [
+        "Normal (1/2x)",
+        "Fire (1/2x)",
+        "Poison (1/2x)",
+        "Flying (1/2x)",
+        "Ghost (1/2x)",
+        "Dark (1/2x)"
+      ],
+      "immuneTo": [
+        "Psychic (0x)"
+      ]
+    }
+  },
+  {
+    "id": "excadrill",
+    "name": "Excadrill",
+    "usage": 0,
+    "winRate": 49.038,
+    "tournamentAppearances": 3,
+    "moves": [
+      {
+        "name": "Iron Head",
+        "usage": 96.8
+      },
+      {
+        "name": "Protect",
+        "usage": 93.7
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 82.4
+      },
+      {
+        "name": "Earthquake",
+        "usage": 63.7
+      },
+      {
+        "name": "High Horsepower",
+        "usage": 52.2
+      },
+      {
+        "name": "Swords Dance",
+        "usage": 6.6
+      },
+      {
+        "name": "Rock Tomb",
+        "usage": 3.1
+      },
+      {
+        "name": "Drill Run",
+        "usage": 1
+      },
+      {
+        "name": "Megahorn",
+        "usage": 0.2
+      },
+      {
+        "name": "Brick Break",
+        "usage": 0.2
+      }
+    ],
+    "items": [
+      {
+        "name": "Focus Sash",
+        "usage": 74.4
+      },
+      {
+        "name": "Life Orb",
+        "usage": 10.5
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 4.9
+      },
+      {
+        "name": "Excadrite",
+        "usage": 4.1
+      },
+      {
+        "name": "Soft Sand",
+        "usage": 2.5
+      },
+      {
+        "name": "King's Rock",
+        "usage": 2.2
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 0.5
+      },
+      {
+        "name": "Shuca Berry",
+        "usage": 0.5
+      },
+      {
+        "name": "White Herb",
+        "usage": 0.2
+      },
+      {
+        "name": "Metal Coat",
+        "usage": 0.2
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Sand Rush",
+        "usage": 84.4
+      },
+      {
+        "name": "Mold Breaker",
+        "usage": 15.1
+      },
+      {
+        "name": "Sand Force",
+        "usage": 0.5
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 110,
+      "atk": 135,
+      "def": 60,
+      "spa": 50,
+      "spd": 65,
+      "spe": 88,
+      "bst": 508
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Water (2x)",
+        "Fighting (2x)",
+        "Ground (2x)"
+      ],
+      "resists": [
+        "Rock (1/4x)",
+        "Normal (1/2x)",
+        "Flying (1/2x)",
+        "Psychic (1/2x)",
+        "Bug (1/2x)",
+        "Dragon (1/2x)",
+        "Steel (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": [
+        "Electric (0x)",
+        "Poison (0x)"
+      ]
+    }
+  },
+  {
+    "id": "gholdengo",
+    "name": "Gholdengo",
+    "usage": 0,
+    "winRate": 46.362,
+    "tournamentAppearances": 3,
+    "moves": [
+      {
+        "name": "Make It Rain",
+        "usage": 99
+      },
+      {
+        "name": "Shadow Ball",
+        "usage": 99
+      },
+      {
+        "name": "Protect",
+        "usage": 70.9
+      },
+      {
+        "name": "Nasty Plot",
+        "usage": 58.5
+      },
+      {
+        "name": "Power Gem",
+        "usage": 27.1
+      },
+      {
+        "name": "Trick",
+        "usage": 17.3
+      },
+      {
+        "name": "Thunderbolt",
+        "usage": 11.4
+      },
+      {
+        "name": "Dazzling Gleam",
+        "usage": 5.8
+      },
+      {
+        "name": "Flash Cannon",
+        "usage": 3.5
+      },
+      {
+        "name": "Thunder",
+        "usage": 1.7
+      }
+    ],
+    "items": [
+      {
+        "name": "Life Orb",
+        "usage": 37.9
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 27.1
+      },
+      {
+        "name": "Metal Coat",
+        "usage": 11.3
+      },
+      {
+        "name": "Leftovers",
+        "usage": 7.3
+      },
+      {
+        "name": "White Herb",
+        "usage": 6.5
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 2.8
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 2.6
+      },
+      {
+        "name": "Shuca Berry",
+        "usage": 1.4
+      },
+      {
+        "name": "Wise Glasses",
+        "usage": 0.8
+      },
+      {
+        "name": "Kasib Berry",
+        "usage": 0.5
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Good as Gold",
+        "usage": 100
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 87,
+      "atk": 60,
+      "def": 95,
+      "spa": 133,
+      "spd": 91,
+      "spe": 84,
+      "bst": 550
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Ground (2x)",
+        "Ghost (2x)",
+        "Dark (2x)"
+      ],
+      "resists": [
+        "Bug (1/4x)",
+        "Grass (1/2x)",
+        "Ice (1/2x)",
+        "Flying (1/2x)",
+        "Psychic (1/2x)",
+        "Rock (1/2x)",
+        "Dragon (1/2x)",
+        "Steel (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": [
+        "Normal (0x)",
+        "Fighting (0x)",
+        "Poison (0x)"
+      ]
+    }
+  },
+  {
+    "id": "froslass",
+    "name": "Froslass",
+    "usage": 0,
+    "winRate": 48.635,
+    "tournamentAppearances": 2,
+    "moves": [
+      {
+        "name": "Blizzard",
+        "usage": 98.9
+      },
+      {
+        "name": "Protect",
+        "usage": 96.3
+      },
+      {
+        "name": "Shadow Ball",
+        "usage": 86
+      },
+      {
+        "name": "Aurora Veil",
+        "usage": 80.2
+      },
+      {
+        "name": "Rain Dance",
+        "usage": 10.6
+      },
+      {
+        "name": "Nasty Plot",
+        "usage": 4.1
+      },
+      {
+        "name": "Taunt",
+        "usage": 3.7
+      },
+      {
+        "name": "Weather Ball",
+        "usage": 3.7
+      },
+      {
+        "name": "Thunderbolt",
+        "usage": 2.8
+      },
+      {
+        "name": "Substitute",
+        "usage": 2.6
+      }
+    ],
+    "items": [
+      {
+        "name": "Froslassite",
+        "usage": 99.6
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 0.2
+      },
+      {
+        "name": "Never-Melt Ice",
+        "usage": 0.1
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.1
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Cursed Body",
+        "usage": 79
+      },
+      {
+        "name": "Snow Cloak",
+        "usage": 21
+      }
+    ],
+    "natures": [
+      {
+        "name": "Timid",
+        "count": 2,
+        "usage": 100
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 70,
+      "atk": 80,
+      "def": 70,
+      "spa": 80,
+      "spd": 70,
+      "spe": 110,
+      "bst": 480
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Rock (2x)",
+        "Ghost (2x)",
+        "Dark (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Ice (1/2x)",
+        "Poison (1/2x)",
+        "Bug (1/2x)"
+      ],
+      "immuneTo": [
+        "Normal (0x)",
+        "Fighting (0x)"
+      ]
+    }
+  },
+  {
+    "id": "lycanroc-dusk",
+    "name": "Lycanroc Dusk",
+    "usage": 0,
+    "winRate": 46.657,
+    "tournamentAppearances": 2,
+    "moves": [
+      {
+        "name": "Accelerock",
+        "usage": 100
+      },
+      {
+        "name": "Protect",
+        "usage": 94.6
+      },
+      {
+        "name": "Close Combat",
+        "usage": 94.6
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 93.7
+      },
+      {
+        "name": "Drill Run",
+        "usage": 4.8
+      },
+      {
+        "name": "Iron Head",
+        "usage": 3.9
+      },
+      {
+        "name": "Sucker Punch",
+        "usage": 3
+      },
+      {
+        "name": "Roar",
+        "usage": 1.5
+      },
+      {
+        "name": "Throat Chop",
+        "usage": 1.5
+      },
+      {
+        "name": "Psychic Fangs",
+        "usage": 1.5
+      }
+    ],
+    "items": [
+      {
+        "name": "Focus Sash",
+        "usage": 84.5
+      },
+      {
+        "name": "Hard Stone",
+        "usage": 7.5
+      },
+      {
+        "name": "Life Orb",
+        "usage": 5.1
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 3
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Tough Claws",
+        "usage": 100
+      }
+    ],
+    "natures": [
+      {
+        "name": "Adamant",
+        "count": 2,
+        "usage": 100
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 75,
+      "atk": 117,
+      "def": 65,
+      "spa": 55,
+      "spd": 65,
+      "spe": 110,
+      "bst": 487
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (2x)",
+        "Grass (2x)",
+        "Fighting (2x)",
+        "Ground (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Normal (1/2x)",
+        "Fire (1/2x)",
+        "Poison (1/2x)",
+        "Flying (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "scovillain",
+    "name": "Scovillain",
+    "usage": 0,
+    "winRate": 50.139,
+    "record": {
+      "wins": 362,
+      "losses": 360
+    },
+    "tournamentAppearances": 2,
+    "moves": [
+      {
+        "name": "Protect",
+        "usage": 98.9
+      },
+      {
+        "name": "Rage Powder",
+        "usage": 96.5
+      },
+      {
+        "name": "Overheat",
+        "usage": 77.7
+      },
+      {
+        "name": "Leech Seed",
+        "usage": 53.6
+      },
+      {
+        "name": "Giga Drain",
+        "usage": 36
+      },
+      {
+        "name": "Flamethrower",
+        "usage": 14.4
+      },
+      {
+        "name": "Leaf Storm",
+        "usage": 9.5
+      },
+      {
+        "name": "Temper Flare",
+        "usage": 3.4
+      },
+      {
+        "name": "Super Fang",
+        "usage": 3
+      },
+      {
+        "name": "Fire Blast",
+        "usage": 2.8
+      }
+    ],
+    "items": [
+      {
+        "name": "Scovillainite",
+        "usage": 99.3
+      },
+      {
+        "name": "Kebia Berry",
+        "usage": 0.3
+      },
+      {
+        "name": "Sceptilite",
+        "usage": 0.3
+      },
+      {
+        "name": "Focus Band",
+        "usage": 0.1
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Moody",
+        "usage": 88.2
+      },
+      {
+        "name": "Chlorophyll",
+        "usage": 9.6
+      },
+      {
+        "name": "Insomnia",
+        "usage": 2.2
+      }
+    ],
+    "natures": [
+      {
+        "name": "Bold",
+        "count": 2,
+        "usage": 100
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 65,
+      "atk": 108,
+      "def": 65,
+      "spa": 108,
+      "spd": 65,
+      "spe": 75,
+      "bst": 486
+    },
+    "matchups": {
+      "weakTo": [
+        "Poison (2x)",
+        "Flying (2x)",
+        "Rock (2x)"
+      ],
+      "resists": [
+        "Grass (1/4x)",
+        "Electric (1/2x)",
+        "Steel (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "toxapex",
+    "name": "Toxapex",
+    "usage": 0,
+    "winRate": 47.099,
+    "tournamentAppearances": 2,
+    "moves": [
+      {
+        "name": "Infestation",
+        "usage": 95.3
+      },
+      {
+        "name": "Toxic",
+        "usage": 92.2
+      },
+      {
+        "name": "Baneful Bunker",
+        "usage": 87.5
+      },
+      {
+        "name": "Wide Guard",
+        "usage": 68
+      },
+      {
+        "name": "Recover",
+        "usage": 28.9
+      },
+      {
+        "name": "Haze",
+        "usage": 18.4
+      },
+      {
+        "name": "Protect",
+        "usage": 4.7
+      },
+      {
+        "name": "Stockpile",
+        "usage": 4.3
+      },
+      {
+        "name": "Ice Beam",
+        "usage": 0.8
+      }
+    ],
+    "items": [
+      {
+        "name": "Leftovers",
+        "usage": 92.2
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 3.1
+      },
+      {
+        "name": "Bright Powder",
+        "usage": 2
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.8
+      },
+      {
+        "name": "Quick Claw",
+        "usage": 0.8
+      },
+      {
+        "name": "Mental Herb",
+        "usage": 0.8
+      },
+      {
+        "name": "Payapa Berry",
+        "usage": 0.4
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Regenerator",
+        "usage": 100
+      },
+      {
+        "name": "Merciless",
+        "usage": 0
+      },
+      {
+        "name": "Limber",
+        "usage": 0
+      }
+    ],
+    "natures": [
+      {
+        "name": "Relaxed",
+        "count": 1,
+        "usage": 100
+      }
+    ],
+    "teammates": [],
+    "baseStats": {
+      "hp": 50,
+      "atk": 63,
+      "def": 152,
+      "spa": 53,
+      "spd": 142,
+      "spe": 35,
+      "bst": 495
+    },
+    "matchups": {
+      "weakTo": [
+        "Electric (2x)",
+        "Ground (2x)",
+        "Psychic (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Ice (1/2x)",
+        "Fighting (1/2x)",
+        "Poison (1/2x)",
+        "Bug (1/2x)",
+        "Steel (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "blastoise",
+    "name": "Blastoise",
+    "usage": 0,
+    "winRate": 48.058,
+    "tournamentAppearances": 2,
+    "moves": [
+      {
+        "name": "Water Spout",
+        "usage": 93.4
+      },
+      {
+        "name": "Dark Pulse",
+        "usage": 83.4
+      },
+      {
+        "name": "Aura Sphere",
+        "usage": 60
+      },
+      {
+        "name": "Fake Out",
+        "usage": 57.6
+      },
+      {
+        "name": "Shell Smash",
+        "usage": 46.8
+      },
+      {
+        "name": "Protect",
+        "usage": 33.6
+      },
+      {
+        "name": "Ice Beam",
+        "usage": 9.4
+      },
+      {
+        "name": "Water Pulse",
+        "usage": 5
+      },
+      {
+        "name": "Dragon Pulse",
+        "usage": 3.4
+      },
+      {
+        "name": "Muddy Water",
+        "usage": 3.1
+      }
+    ],
+    "items": [
+      {
+        "name": "Blastoisinite",
+        "usage": 96.2
+      },
+      {
+        "name": "Mystic Water",
+        "usage": 2.4
+      },
+      {
+        "name": "Leftovers",
+        "usage": 1
+      },
+      {
+        "name": "White Herb",
+        "usage": 0.3
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.1
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Rain Dish",
+        "usage": 71.6
+      },
+      {
+        "name": "Torrent",
+        "usage": 28.4
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 79,
+      "atk": 83,
+      "def": 100,
+      "spa": 85,
+      "spd": 105,
+      "spe": 78,
+      "bst": 530
+    },
+    "matchups": {
+      "weakTo": [
+        "Electric (2x)",
+        "Grass (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Ice (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "torkoal",
+    "name": "Torkoal",
+    "usage": 0,
+    "winRate": 44.103,
+    "tournamentAppearances": 2,
+    "moves": [
+      {
+        "name": "Eruption",
+        "usage": 97.2
+      },
+      {
+        "name": "Protect",
+        "usage": 86.2
+      },
+      {
+        "name": "Weather Ball",
+        "usage": 62.8
+      },
+      {
+        "name": "Heat Wave",
+        "usage": 52.7
+      },
+      {
+        "name": "Earth Power",
+        "usage": 34
+      },
+      {
+        "name": "Solar Beam",
+        "usage": 32.9
+      },
+      {
+        "name": "Helping Hand",
+        "usage": 8.7
+      },
+      {
+        "name": "Sunny Day",
+        "usage": 5.8
+      },
+      {
+        "name": "Flamethrower",
+        "usage": 4.2
+      },
+      {
+        "name": "Ancient Power",
+        "usage": 3.6
+      }
+    ],
+    "items": [
+      {
+        "name": "Charcoal",
+        "usage": 88.8
+      },
+      {
+        "name": "Life Orb",
+        "usage": 4.6
+      },
+      {
+        "name": "Heat Rock",
+        "usage": 2.6
+      },
+      {
+        "name": "Leftovers",
+        "usage": 2.2
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.7
+      },
+      {
+        "name": "Wise Glasses",
+        "usage": 0.7
+      },
+      {
+        "name": "Quick Claw",
+        "usage": 0.3
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 0.1
+      },
+      {
+        "name": "Metronome",
+        "usage": 0
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Drought",
+        "usage": 99.8
+      },
+      {
+        "name": "White Smoke",
+        "usage": 0.1
+      },
+      {
+        "name": "Shell Armor",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 70,
+      "atk": 85,
+      "def": 140,
+      "spa": 85,
+      "spd": 70,
+      "spe": 20,
+      "bst": 470
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (2x)",
+        "Ground (2x)",
+        "Rock (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Grass (1/2x)",
+        "Ice (1/2x)",
+        "Bug (1/2x)",
+        "Steel (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "kleavor",
+    "name": "Kleavor",
+    "usage": 0,
+    "winRate": 49.233,
+    "tournamentAppearances": 2,
+    "moves": [
+      {
+        "name": "Stone Axe",
+        "usage": 97.9
+      },
+      {
+        "name": "X-Scissor",
+        "usage": 66.5
+      },
+      {
+        "name": "Close Combat",
+        "usage": 58.9
+      },
+      {
+        "name": "Protect",
+        "usage": 37.5
+      },
+      {
+        "name": "Night Slash",
+        "usage": 31.1
+      },
+      {
+        "name": "U-turn",
+        "usage": 30.8
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 28.4
+      },
+      {
+        "name": "Tailwind",
+        "usage": 24.2
+      },
+      {
+        "name": "Feint",
+        "usage": 9.1
+      },
+      {
+        "name": "Rock Tomb",
+        "usage": 6.3
+      }
+    ],
+    "items": [
+      {
+        "name": "Choice Scarf",
+        "usage": 45
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 33.5
+      },
+      {
+        "name": "White Herb",
+        "usage": 16.9
+      },
+      {
+        "name": "Life Orb",
+        "usage": 2.7
+      },
+      {
+        "name": "Silver Powder",
+        "usage": 1.2
+      },
+      {
+        "name": "Quick Claw",
+        "usage": 0.3
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Sharpness",
+        "usage": 97.9
+      },
+      {
+        "name": "Sheer Force",
+        "usage": 2.1
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 70,
+      "atk": 135,
+      "def": 95,
+      "spa": 45,
+      "spd": 70,
+      "spe": 85,
+      "bst": 500
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (2x)",
+        "Rock (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Normal (1/2x)",
+        "Poison (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "camerupt",
+    "name": "Camerupt",
+    "usage": 0,
+    "winRate": 48.352,
+    "tournamentAppearances": 2,
+    "moves": [
+      {
+        "name": "Earth Power",
+        "usage": 99.1
+      },
+      {
+        "name": "Protect",
+        "usage": 86.8
+      },
+      {
+        "name": "Heat Wave",
+        "usage": 68
+      },
+      {
+        "name": "Ancient Power",
+        "usage": 66
+      },
+      {
+        "name": "Eruption",
+        "usage": 65.1
+      },
+      {
+        "name": "Flamethrower",
+        "usage": 5.4
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 2.9
+      },
+      {
+        "name": "Flash Cannon",
+        "usage": 2.5
+      },
+      {
+        "name": "Flare Blitz",
+        "usage": 0.9
+      },
+      {
+        "name": "Stomping Tantrum",
+        "usage": 0.9
+      }
+    ],
+    "items": [
+      {
+        "name": "Cameruptite",
+        "usage": 97.5
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 2.3
+      },
+      {
+        "name": "Wise Glasses",
+        "usage": 0.2
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Solid Rock",
+        "usage": 96.6
+      },
+      {
+        "name": "Magma Armor",
+        "usage": 2.3
+      },
+      {
+        "name": "Anger Point",
+        "usage": 1.1
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 70,
+      "atk": 100,
+      "def": 70,
+      "spa": 105,
+      "spd": 75,
+      "spe": 40,
+      "bst": 460
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (4x)",
+        "Ground (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Poison (1/2x)",
+        "Bug (1/2x)",
+        "Steel (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": [
+        "Electric (0x)"
+      ]
+    }
+  },
+  {
+    "id": "maushold",
+    "name": "Maushold",
+    "usage": 0,
+    "winRate": 45.364,
+    "tournamentAppearances": 2,
+    "moves": [
+      {
+        "name": "Follow Me",
+        "usage": 95.4
+      },
+      {
+        "name": "Protect",
+        "usage": 89.4
+      },
+      {
+        "name": "Super Fang",
+        "usage": 40.2
+      },
+      {
+        "name": "Population Bomb",
+        "usage": 31.5
+      },
+      {
+        "name": "Beat Up",
+        "usage": 31
+      },
+      {
+        "name": "Encore",
+        "usage": 24.2
+      },
+      {
+        "name": "Taunt",
+        "usage": 21.8
+      },
+      {
+        "name": "Feint",
+        "usage": 20.8
+      },
+      {
+        "name": "Helping Hand",
+        "usage": 11.5
+      },
+      {
+        "name": "Charm",
+        "usage": 10.5
+      }
+    ],
+    "items": [
+      {
+        "name": "Chople Berry",
+        "usage": 38.7
+      },
+      {
+        "name": "Wide Lens",
+        "usage": 29.4
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 24.2
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 6
+      },
+      {
+        "name": "Mental Herb",
+        "usage": 0.6
+      },
+      {
+        "name": "Leftovers",
+        "usage": 0.4
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.3
+      },
+      {
+        "name": "Bright Powder",
+        "usage": 0.1
+      },
+      {
+        "name": "Silk Scarf",
+        "usage": 0.1
+      },
+      {
+        "name": "Zoom Lens",
+        "usage": 0.1
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Friend Guard",
+        "usage": 73.2
+      },
+      {
+        "name": "Technician",
+        "usage": 26.3
+      },
+      {
+        "name": "Cheek Pouch",
+        "usage": 0.5
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 74,
+      "atk": 75,
+      "def": 70,
+      "spa": 65,
+      "spd": 75,
+      "spe": 111,
+      "bst": 470
+    },
+    "matchups": {
+      "weakTo": [
+        "Fighting (2x)"
+      ],
+      "resists": [],
+      "immuneTo": [
+        "Ghost (0x)"
+      ]
+    }
+  },
+  {
+    "id": "glimmora",
+    "name": "Glimmora",
+    "usage": 0,
+    "winRate": 50.847,
+    "tournamentAppearances": 2,
+    "moves": [
+      {
+        "name": "Power Gem",
+        "usage": 99.7
+      },
+      {
+        "name": "Earth Power",
+        "usage": 94.3
+      },
+      {
+        "name": "Sludge Bomb",
+        "usage": 94.2
+      },
+      {
+        "name": "Spiky Shield",
+        "usage": 84.5
+      },
+      {
+        "name": "Energy Ball",
+        "usage": 15.3
+      },
+      {
+        "name": "Sludge Wave",
+        "usage": 4.4
+      },
+      {
+        "name": "Dazzling Gleam",
+        "usage": 1.4
+      },
+      {
+        "name": "Protect",
+        "usage": 1.3
+      },
+      {
+        "name": "Stealth Rock",
+        "usage": 1.3
+      },
+      {
+        "name": "Mortal Spin",
+        "usage": 1.3
+      }
+    ],
+    "items": [
+      {
+        "name": "Focus Sash",
+        "usage": 76.5
+      },
+      {
+        "name": "Glimmoranite",
+        "usage": 19
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 2.5
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.7
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.7
+      },
+      {
+        "name": "Quick Claw",
+        "usage": 0.2
+      },
+      {
+        "name": "Shuca Berry",
+        "usage": 0.2
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 0.1
+      },
+      {
+        "name": "Babiri Berry",
+        "usage": 0.1
+      },
+      {
+        "name": "Poison Barb",
+        "usage": 0.1
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Toxic Debris",
+        "usage": 99.9
+      },
+      {
+        "name": "Corrosion",
+        "usage": 0.1
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 83,
+      "atk": 55,
+      "def": 90,
+      "spa": 130,
+      "spd": 81,
+      "spe": 86,
+      "bst": 525
+    },
+    "matchups": {
+      "weakTo": [
+        "Ground (4x)",
+        "Water (2x)",
+        "Psychic (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Poison (1/4x)",
+        "Normal (1/2x)",
+        "Fire (1/2x)",
+        "Flying (1/2x)",
+        "Bug (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "ninetales-alola",
+    "name": "Alolan Ninetales",
+    "usage": 0,
+    "winRate": 49.206,
+    "tournamentAppearances": 2,
+    "moves": [
+      {
+        "name": "Blizzard",
+        "usage": 95.2
+      },
+      {
+        "name": "Protect",
+        "usage": 67.4
+      },
+      {
+        "name": "Freeze-Dry",
+        "usage": 63.3
+      },
+      {
+        "name": "Aurora Veil",
+        "usage": 63.1
+      },
+      {
+        "name": "Moonblast",
+        "usage": 43.7
+      },
+      {
+        "name": "Encore",
+        "usage": 26.3
+      },
+      {
+        "name": "Icy Wind",
+        "usage": 20.6
+      },
+      {
+        "name": "Dazzling Gleam",
+        "usage": 5.9
+      },
+      {
+        "name": "Disable",
+        "usage": 4.4
+      },
+      {
+        "name": "Icicle Spear",
+        "usage": 2
+      }
+    ],
+    "items": [
+      {
+        "name": "Light Clay",
+        "usage": 36.6
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 19.8
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 18.4
+      },
+      {
+        "name": "Never-Melt Ice",
+        "usage": 16.4
+      },
+      {
+        "name": "Life Orb",
+        "usage": 5.3
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 1.3
+      },
+      {
+        "name": "Icy Rock",
+        "usage": 1.1
+      },
+      {
+        "name": "Kebia Berry",
+        "usage": 0.4
+      },
+      {
+        "name": "Babiri Berry",
+        "usage": 0.3
+      },
+      {
+        "name": "Leftovers",
+        "usage": 0.2
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Snow Warning",
+        "usage": 99.9
+      },
+      {
+        "name": "Snow Cloak",
+        "usage": 0.1
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 73,
+      "atk": 67,
+      "def": 75,
+      "spa": 81,
+      "spd": 100,
+      "spe": 109,
+      "bst": 505
+    },
+    "matchups": {
+      "weakTo": [
+        "Steel (4x)",
+        "Fire (2x)",
+        "Poison (2x)",
+        "Rock (2x)"
+      ],
+      "resists": [
+        "Ice (1/2x)",
+        "Bug (1/2x)",
+        "Dark (1/2x)"
+      ],
+      "immuneTo": [
+        "Dragon (0x)"
+      ]
+    }
+  },
+  {
+    "id": "gengar",
+    "name": "Gengar",
+    "usage": 0,
+    "winRate": 47.788,
+    "tournamentAppearances": 2,
+    "moves": [
+      {
+        "name": "Shadow Ball",
+        "usage": 94.4
+      },
+      {
+        "name": "Protect",
+        "usage": 87.1
+      },
+      {
+        "name": "Perish Song",
+        "usage": 66
+      },
+      {
+        "name": "Sludge Bomb",
+        "usage": 55.4
+      },
+      {
+        "name": "Disable",
+        "usage": 46.9
+      },
+      {
+        "name": "Icy Wind",
+        "usage": 12
+      },
+      {
+        "name": "Psychic",
+        "usage": 10.9
+      },
+      {
+        "name": "Trick Room",
+        "usage": 6.3
+      },
+      {
+        "name": "Sludge Wave",
+        "usage": 4.5
+      },
+      {
+        "name": "Destiny Bond",
+        "usage": 2.3
+      }
+    ],
+    "items": [
+      {
+        "name": "Gengarite",
+        "usage": 84.4
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 10.5
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 2.1
+      },
+      {
+        "name": "Life Orb",
+        "usage": 1.9
+      },
+      {
+        "name": "Quick Claw",
+        "usage": 0.8
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 0.3
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Cursed Body",
+        "usage": 100
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 60,
+      "spa": 130,
+      "spd": 75,
+      "spe": 110,
+      "bst": 500
+    },
+    "matchups": {
+      "weakTo": [
+        "Ground (2x)",
+        "Psychic (2x)",
+        "Ghost (2x)",
+        "Dark (2x)"
+      ],
+      "resists": [
+        "Poison (1/4x)",
+        "Bug (1/4x)",
+        "Grass (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": [
+        "Normal (0x)",
+        "Fighting (0x)"
+      ]
+    }
+  },
+  {
+    "id": "tsareena",
+    "name": "Tsareena",
+    "usage": 0,
+    "winRate": 40.152,
+    "tournamentAppearances": 1,
+    "moves": [
+      {
+        "name": "Triple Axel",
+        "usage": 86.6
+      },
+      {
+        "name": "Trop Kick",
+        "usage": 62
+      },
+      {
+        "name": "Protect",
+        "usage": 52.5
+      },
+      {
+        "name": "Low Kick",
+        "usage": 48.2
+      },
+      {
+        "name": "Power Whip",
+        "usage": 35.4
+      },
+      {
+        "name": "Taunt",
+        "usage": 23.6
+      },
+      {
+        "name": "U-turn",
+        "usage": 22
+      },
+      {
+        "name": "High Jump Kick",
+        "usage": 17.1
+      },
+      {
+        "name": "Zen Headbutt",
+        "usage": 15.1
+      },
+      {
+        "name": "Helping Hand",
+        "usage": 11.1
+      }
+    ],
+    "items": [
+      {
+        "name": "Choice Scarf",
+        "usage": 27.6
+      },
+      {
+        "name": "Wide Lens",
+        "usage": 23.3
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 19.3
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 6.2
+      },
+      {
+        "name": "Miracle Seed",
+        "usage": 5.5
+      },
+      {
+        "name": "Life Orb",
+        "usage": 5.3
+      },
+      {
+        "name": "Leftovers",
+        "usage": 2.7
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 2.4
+      },
+      {
+        "name": "Occa Berry",
+        "usage": 2.2
+      },
+      {
+        "name": "White Herb",
+        "usage": 1
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Queenly Majesty",
+        "usage": 99.9
+      },
+      {
+        "name": "Leaf Guard",
+        "usage": 0.1
+      },
+      {
+        "name": "Sweet Veil",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 72,
+      "atk": 120,
+      "def": 98,
+      "spa": 50,
+      "spd": 98,
+      "spe": 72,
+      "bst": 510
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Ice (2x)",
+        "Poison (2x)",
+        "Flying (2x)",
+        "Bug (2x)"
+      ],
+      "resists": [
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Grass (1/2x)",
+        "Ground (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "primarina",
+    "name": "Primarina",
+    "usage": 0,
+    "winRate": 50.923,
+    "tournamentAppearances": 1,
+    "moves": [
+      {
+        "name": "Hyper Voice",
+        "usage": 97.1
+      },
+      {
+        "name": "Protect",
+        "usage": 89.5
+      },
+      {
+        "name": "Moonblast",
+        "usage": 83.9
+      },
+      {
+        "name": "Calm Mind",
+        "usage": 37.1
+      },
+      {
+        "name": "Ice Beam",
+        "usage": 14
+      },
+      {
+        "name": "Dazzling Gleam",
+        "usage": 10.1
+      },
+      {
+        "name": "Hydro Cannon",
+        "usage": 9.2
+      },
+      {
+        "name": "Energy Ball",
+        "usage": 6.9
+      },
+      {
+        "name": "Draining Kiss",
+        "usage": 6.2
+      },
+      {
+        "name": "Aqua Jet",
+        "usage": 5.6
+      }
+    ],
+    "items": [
+      {
+        "name": "Leftovers",
+        "usage": 32.7
+      },
+      {
+        "name": "Life Orb",
+        "usage": 18.9
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 15.8
+      },
+      {
+        "name": "Mystic Water",
+        "usage": 14.8
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 6.6
+      },
+      {
+        "name": "Quick Claw",
+        "usage": 3.8
+      },
+      {
+        "name": "Never-Melt Ice",
+        "usage": 2.4
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 2.2
+      },
+      {
+        "name": "Wise Glasses",
+        "usage": 1.7
+      },
+      {
+        "name": "Fairy Feather",
+        "usage": 0.4
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Liquid Voice",
+        "usage": 97.1
+      },
+      {
+        "name": "Torrent",
+        "usage": 2.9
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 80,
+      "atk": 74,
+      "def": 74,
+      "spa": 126,
+      "spd": 116,
+      "spe": 60,
+      "bst": 530
+    },
+    "matchups": {
+      "weakTo": [
+        "Electric (2x)",
+        "Grass (2x)",
+        "Poison (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Ice (1/2x)",
+        "Fighting (1/2x)",
+        "Bug (1/2x)",
+        "Dark (1/2x)"
+      ],
+      "immuneTo": [
+        "Dragon (0x)"
+      ]
+    }
+  },
+  {
+    "id": "blaziken",
+    "name": "Blaziken",
+    "usage": 0,
+    "winRate": 45.465,
+    "record": {
+      "wins": 386,
+      "losses": 463
+    },
+    "tournamentAppearances": 1,
+    "moves": [
+      {
+        "name": "Close Combat",
+        "usage": 72.5
+      },
+      {
+        "name": "Flare Blitz",
+        "usage": 69.8
+      },
+      {
+        "name": "Protect",
+        "usage": 50.7
+      },
+      {
+        "name": "Detect",
+        "usage": 48.6
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 27
+      },
+      {
+        "name": "Coaching",
+        "usage": 24.7
+      },
+      {
+        "name": "Aura Sphere",
+        "usage": 16.2
+      },
+      {
+        "name": "Swords Dance",
+        "usage": 15.5
+      },
+      {
+        "name": "Heat Wave",
+        "usage": 13.9
+      },
+      {
+        "name": "Blaze Kick",
+        "usage": 7.7
+      }
+    ],
+    "items": [
+      {
+        "name": "Blazikenite",
+        "usage": 61.2
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 22.9
+      },
+      {
+        "name": "Life Orb",
+        "usage": 7.6
+      },
+      {
+        "name": "Muscle Band",
+        "usage": 4.5
+      },
+      {
+        "name": "Wide Lens",
+        "usage": 1.2
+      },
+      {
+        "name": "Scope Lens",
+        "usage": 1
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.7
+      },
+      {
+        "name": "White Herb",
+        "usage": 0.5
+      },
+      {
+        "name": "Mental Herb",
+        "usage": 0.3
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 0.2
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Speed Boost",
+        "usage": 96.9
+      },
+      {
+        "name": "Blaze",
+        "usage": 3.1
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 80,
+      "atk": 120,
+      "def": 70,
+      "spa": 110,
+      "spd": 70,
+      "spe": 80,
+      "bst": 530
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (2x)",
+        "Ground (2x)",
+        "Flying (2x)",
+        "Psychic (2x)"
+      ],
+      "resists": [
+        "Bug (1/4x)",
+        "Fire (1/2x)",
+        "Grass (1/2x)",
+        "Ice (1/2x)",
+        "Dark (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "metagross",
+    "name": "Metagross",
+    "usage": 0,
+    "winRate": 46.447,
+    "tournamentAppearances": 1,
+    "moves": [
+      {
+        "name": "Protect",
+        "usage": 89.8
+      },
+      {
+        "name": "Psychic Fangs",
+        "usage": 86.7
+      },
+      {
+        "name": "Iron Head",
+        "usage": 58.7
+      },
+      {
+        "name": "Bullet Punch",
+        "usage": 38.5
+      },
+      {
+        "name": "Stomping Tantrum",
+        "usage": 31.8
+      },
+      {
+        "name": "Meteor Mash",
+        "usage": 28.8
+      },
+      {
+        "name": "Ice Punch",
+        "usage": 23.2
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 9
+      },
+      {
+        "name": "Body Press",
+        "usage": 8.8
+      },
+      {
+        "name": "Thunder Punch",
+        "usage": 5.9
+      }
+    ],
+    "items": [
+      {
+        "name": "Metagrossite",
+        "usage": 94.5
+      },
+      {
+        "name": "Life Orb",
+        "usage": 2.3
+      },
+      {
+        "name": "Metal Coat",
+        "usage": 0.8
+      },
+      {
+        "name": "Leftovers",
+        "usage": 0.5
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.4
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.4
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 0.4
+      },
+      {
+        "name": "Occa Berry",
+        "usage": 0.2
+      },
+      {
+        "name": "Shuca Berry",
+        "usage": 0.1
+      },
+      {
+        "name": "Shell Bell",
+        "usage": 0.1
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Clear Body",
+        "usage": 99.5
+      },
+      {
+        "name": "Light Metal",
+        "usage": 0.5
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 80,
+      "atk": 135,
+      "def": 130,
+      "spa": 95,
+      "spd": 90,
+      "spe": 70,
+      "bst": 600
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Ground (2x)",
+        "Ghost (2x)",
+        "Dark (2x)"
+      ],
+      "resists": [
+        "Psychic (1/4x)",
+        "Normal (1/2x)",
+        "Grass (1/2x)",
+        "Ice (1/2x)",
+        "Flying (1/2x)",
+        "Rock (1/2x)",
+        "Dragon (1/2x)",
+        "Steel (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": [
+        "Poison (0x)"
+      ]
+    }
+  },
+  {
+    "id": "kangaskhan",
+    "name": "Kangaskhan",
+    "usage": 0,
+    "winRate": 42,
+    "record": {
+      "wins": 189,
+      "losses": 261
+    },
+    "tournamentAppearances": 1,
+    "moves": [
+      {
+        "name": "Fake Out",
+        "usage": 99.8
+      },
+      {
+        "name": "Last Resort",
+        "usage": 49.6
+      },
+      {
+        "name": "Double-Edge",
+        "usage": 45.3
+      },
+      {
+        "name": "Ice Punch",
+        "usage": 32.4
+      },
+      {
+        "name": "Low Kick",
+        "usage": 24
+      },
+      {
+        "name": "Sucker Punch",
+        "usage": 15.3
+      },
+      {
+        "name": "Drain Punch",
+        "usage": 13.7
+      },
+      {
+        "name": "Hammer Arm",
+        "usage": 8.2
+      },
+      {
+        "name": "Protect",
+        "usage": 2.7
+      },
+      {
+        "name": "Facade",
+        "usage": 2.6
+      }
+    ],
+    "items": [
+      {
+        "name": "Kangaskhanite",
+        "usage": 52
+      },
+      {
+        "name": "Silk Scarf",
+        "usage": 37.6
+      },
+      {
+        "name": "Life Orb",
+        "usage": 2.8
+      },
+      {
+        "name": "Metronome",
+        "usage": 2.8
+      },
+      {
+        "name": "Iron Ball",
+        "usage": 1.4
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 1.1
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 0.9
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.6
+      },
+      {
+        "name": "King's Rock",
+        "usage": 0.4
+      },
+      {
+        "name": "Leftovers",
+        "usage": 0.3
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Scrappy",
+        "usage": 98.9
+      },
+      {
+        "name": "Inner Focus",
+        "usage": 1.1
+      },
+      {
+        "name": "Early Bird",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 105,
+      "atk": 95,
+      "def": 80,
+      "spa": 40,
+      "spd": 80,
+      "spe": 90,
+      "bst": 490
+    },
+    "matchups": {
+      "weakTo": [
+        "Fighting (2x)"
+      ],
+      "resists": [],
+      "immuneTo": [
+        "Ghost (0x)"
+      ]
+    }
+  },
+  {
+    "id": "vanilluxe",
+    "name": "Vanilluxe",
+    "usage": 0,
+    "winRate": 44.762,
+    "record": {
+      "wins": 47,
+      "losses": 58
+    },
+    "tournamentAppearances": 1,
+    "moves": [
+      {
+        "name": "Blizzard",
+        "usage": 95.8
+      },
+      {
+        "name": "Freeze-Dry",
+        "usage": 93.4
+      },
+      {
+        "name": "Icy Wind",
+        "usage": 42.7
+      },
+      {
+        "name": "Aurora Veil",
+        "usage": 36.4
+      },
+      {
+        "name": "Ice Shard",
+        "usage": 32.5
+      },
+      {
+        "name": "Protect",
+        "usage": 26.2
+      },
+      {
+        "name": "Sheer Cold",
+        "usage": 23.1
+      },
+      {
+        "name": "Flash Cannon",
+        "usage": 19.6
+      },
+      {
+        "name": "Explosion",
+        "usage": 6.6
+      },
+      {
+        "name": "Rain Dance",
+        "usage": 5.9
+      }
+    ],
+    "items": [
+      {
+        "name": "Choice Scarf",
+        "usage": 57
+      },
+      {
+        "name": "Never-Melt Ice",
+        "usage": 14.7
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 11.2
+      },
+      {
+        "name": "Light Clay",
+        "usage": 10.5
+      },
+      {
+        "name": "Silk Scarf",
+        "usage": 3.8
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 1.7
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 0.7
+      },
+      {
+        "name": "Occa Berry",
+        "usage": 0.3
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Snow Warning",
+        "usage": 99
+      },
+      {
+        "name": "Weak Armor",
+        "usage": 1
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 71,
+      "atk": 95,
+      "def": 85,
+      "spa": 110,
+      "spd": 95,
+      "spe": 79,
+      "bst": 535
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Fighting (2x)",
+        "Rock (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Ice (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "aegislash",
+    "name": "Aegislash",
+    "usage": 0,
+    "winRate": 46.543,
+    "tournamentAppearances": 1,
+    "moves": [
+      {
+        "name": "Poltergeist",
+        "usage": 82
+      },
+      {
+        "name": "King's Shield",
+        "usage": 80.6
+      },
+      {
+        "name": "Shadow Sneak",
+        "usage": 72.1
+      },
+      {
+        "name": "Iron Head",
+        "usage": 56
+      },
+      {
+        "name": "Wide Guard",
+        "usage": 36.8
+      },
+      {
+        "name": "Sacred Sword",
+        "usage": 28.5
+      },
+      {
+        "name": "Shadow Ball",
+        "usage": 14.5
+      },
+      {
+        "name": "Flash Cannon",
+        "usage": 12.4
+      },
+      {
+        "name": "Close Combat",
+        "usage": 9.5
+      },
+      {
+        "name": "Protect",
+        "usage": 4.5
+      }
+    ],
+    "items": [
+      {
+        "name": "Spell Tag",
+        "usage": 25.4
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 18.2
+      },
+      {
+        "name": "Life Orb",
+        "usage": 15.9
+      },
+      {
+        "name": "Leftovers",
+        "usage": 12
+      },
+      {
+        "name": "Expert Belt",
+        "usage": 6.6
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 5.6
+      },
+      {
+        "name": "Kasib Berry",
+        "usage": 4.8
+      },
+      {
+        "name": "Metal Coat",
+        "usage": 4.3
+      },
+      {
+        "name": "Occa Berry",
+        "usage": 2.1
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 1.7
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Stance Change",
+        "usage": 100
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 140,
+      "spa": 50,
+      "spd": 140,
+      "spe": 60,
+      "bst": 500
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Ground (2x)",
+        "Ghost (2x)",
+        "Dark (2x)"
+      ],
+      "resists": [
+        "Bug (1/4x)",
+        "Grass (1/2x)",
+        "Ice (1/2x)",
+        "Flying (1/2x)",
+        "Psychic (1/2x)",
+        "Rock (1/2x)",
+        "Dragon (1/2x)",
+        "Steel (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": [
+        "Normal (0x)",
+        "Fighting (0x)",
+        "Poison (0x)"
+      ]
+    }
+  },
+  {
+    "id": "abomasnow",
+    "name": "Abomasnow",
+    "usage": 0,
+    "winRate": 42.105,
+    "record": {
+      "wins": 16,
+      "losses": 22
+    },
+    "tournamentAppearances": 1,
+    "moves": [
+      {
+        "name": "Blizzard",
+        "usage": 100
+      },
+      {
+        "name": "Protect",
+        "usage": 88.6
+      },
+      {
+        "name": "Energy Ball",
+        "usage": 82.9
+      },
+      {
+        "name": "Ice Shard",
+        "usage": 51.4
+      },
+      {
+        "name": "Earth Power",
+        "usage": 34.3
+      },
+      {
+        "name": "Aurora Veil",
+        "usage": 22.9
+      },
+      {
+        "name": "Giga Drain",
+        "usage": 17.1
+      },
+      {
+        "name": "Low Kick",
+        "usage": 2.9
+      }
+    ],
+    "items": [
+      {
+        "name": "Abomasite",
+        "usage": 97.1
+      },
+      {
+        "name": "Light Clay",
+        "usage": 2.9
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Snow Warning",
+        "usage": 100
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 90,
+      "atk": 92,
+      "def": 75,
+      "spa": 92,
+      "spd": 85,
+      "spe": 60,
+      "bst": 494
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (4x)",
+        "Fighting (2x)",
+        "Poison (2x)",
+        "Flying (2x)",
+        "Bug (2x)",
+        "Rock (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Grass (1/2x)",
+        "Ground (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "mudsdale",
+    "name": "Mudsdale",
+    "usage": 0,
+    "winRate": 52.174,
+    "tournamentAppearances": 1,
+    "moves": [
+      {
+        "name": "Protect",
+        "usage": 82.1
+      },
+      {
+        "name": "High Horsepower",
+        "usage": 77.8
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 59.3
+      },
+      {
+        "name": "Earthquake",
+        "usage": 55.6
+      },
+      {
+        "name": "Body Press",
+        "usage": 49.4
+      },
+      {
+        "name": "Stone Edge",
+        "usage": 24.7
+      },
+      {
+        "name": "Heavy Slam",
+        "usage": 22.8
+      },
+      {
+        "name": "Iron Head",
+        "usage": 17.9
+      },
+      {
+        "name": "Close Combat",
+        "usage": 10.5
+      }
+    ],
+    "items": [
+      {
+        "name": "Soft Sand",
+        "usage": 35.2
+      },
+      {
+        "name": "Leftovers",
+        "usage": 31.5
+      },
+      {
+        "name": "Quick Claw",
+        "usage": 17.9
+      },
+      {
+        "name": "Life Orb",
+        "usage": 15.4
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Stamina",
+        "usage": 49.4
+      },
+      {
+        "name": "Inner Focus",
+        "usage": 47.5
+      },
+      {
+        "name": "Own Tempo",
+        "usage": 3.1
+      }
+    ],
+    "natures": [],
+    "teammates": [],
+    "baseStats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 100,
+      "spa": 55,
+      "spd": 85,
+      "spe": 35,
+      "bst": 500
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (2x)",
+        "Grass (2x)",
+        "Ice (2x)"
+      ],
+      "resists": [
+        "Poison (1/2x)",
+        "Rock (1/2x)"
+      ],
+      "immuneTo": [
+        "Electric (0x)"
+      ]
+    }
+  }
+]
