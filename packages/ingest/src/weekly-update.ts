@@ -399,7 +399,9 @@ async function main() {
   }
 
   const pikaMap = await fetchPikalyticsRoster(reg.pikalyticsFormat, speciesForPika);
-  const resolvedCores = teamUsage.cores.length > 0 ? teamUsage.cores : computeFallbackCoresFromTeams(finalTeams);
+  const resolvedCores = (reg.code === "M-D" && teamUsage.sampleTeams === 0)
+    ? []
+    : (teamUsage.cores.length > 0 ? teamUsage.cores : computeFallbackCoresFromTeams(finalTeams));
   const effectiveTeamUsage = { ...teamUsage, cores: resolvedCores };
   const pokemon = buildPokemonStats(finalTeams, effectiveTeamUsage, pikaMap);
 
@@ -423,9 +425,7 @@ async function main() {
       },
     },
     pokemon,
-    cores: (reg.code === "M-D" && teamUsage.sampleTeams === 0)
-      ? []
-      : (teamUsage.cores.length > 0 ? teamUsage.cores : computeFallbackCoresFromTeams(finalTeams ?? filteredTeams)),
+    cores: resolvedCores,
     teams: finalTeams,
   };
 

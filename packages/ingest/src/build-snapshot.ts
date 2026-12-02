@@ -323,7 +323,7 @@ async function main() {
     pokemon,
     cores: (reg.code === "M-D" && teamUsage.sampleTeams === 0)
       ? []
-      : (teamUsage.cores.length > 0 ? teamUsage.cores : computeFallbackCoresFromTeams(finalTeams ?? filteredTeams)),
+      : (teamUsage.cores.length > 0 ? teamUsage.cores : computeFallbackCoresFromTeams(filteredTeams)),
     teams: filteredTeams,
   };
 
