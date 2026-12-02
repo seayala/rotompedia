@@ -61783,50 +61783,80 @@
       {
         "id": "sneasler",
         "name": "Sneasler",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Grassy Seed",
+        "ability": "Unburden",
+        "nature": "Adamant",
+        "moves": [
+          "Protect",
+          "Dire Claw",
+          "Close Combat",
+          "Acrobatics"
+        ]
       },
       {
         "id": "salamence",
         "name": "Salamence",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Salamencite",
+        "ability": "Intimidate",
+        "nature": "Timid",
+        "moves": [
+          "Protect",
+          "Hyper Voice",
+          "Draco Meteor",
+          "Tailwind"
+        ]
       },
       {
         "id": "raichu",
         "name": "Raichu",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Raichunite Y",
+        "ability": "Lightning Rod",
+        "nature": "Timid",
+        "moves": [
+          "Protect",
+          "Zap Cannon",
+          "Focus Blast",
+          "Fake Out"
+        ]
       },
       {
         "id": "rillaboom",
         "name": "Rillaboom",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Miracle Seed",
+        "ability": "Grassy Surge",
+        "nature": "Adamant",
+        "moves": [
+          "Wood Hammer",
+          "U-turn",
+          "Grassy Glide",
+          "Fake Out"
+        ]
       },
       {
         "id": "kingambit",
         "name": "Kingambit",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Life Orb",
+        "ability": "Defiant",
+        "nature": "Adamant",
+        "moves": [
+          "Protect",
+          "Kowtow Cleave",
+          "Sucker Punch",
+          "Swords Dance"
+        ]
       },
       {
         "id": "hisuian-arcanine",
         "name": "Hisuian Arcanine",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Focus Sash",
+        "ability": "Rock Head",
+        "nature": "Jolly",
+        "moves": [
+          "Protect",
+          "Flare Blitz",
+          "Head Smash",
+          "Extreme Speed"
+        ]
       }
     ]
   },
@@ -61849,50 +61879,80 @@
       {
         "id": "charizard",
         "name": "Charizard",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Charizardite Y",
+        "ability": "Blaze",
+        "nature": "Modest",
+        "moves": [
+          "Heat Wave",
+          "Ancient Power",
+          "Weather Ball",
+          "Protect"
+        ]
       },
       {
         "id": "incineroar",
         "name": "Incineroar",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Chople Berry",
+        "ability": "Intimidate",
+        "nature": "Sassy",
+        "moves": [
+          "Flare Blitz",
+          "Snarl",
+          "Parting Shot",
+          "Fake Out"
+        ]
       },
       {
         "id": "venusaur",
         "name": "Venusaur",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Focus Sash",
+        "ability": "Chlorophyll",
+        "nature": "Modest",
+        "moves": [
+          "Sleep Powder",
+          "Leaf Storm",
+          "Sludge Bomb",
+          "Protect"
+        ]
       },
       {
         "id": "annihilape",
         "name": "Annihilape",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Spell Tag",
+        "ability": "Defiant",
+        "nature": "Brave",
+        "moves": [
+          "Rage Fist",
+          "Drain Punch",
+          "Bulk Up",
+          "Protect"
+        ]
       },
       {
         "id": "primarina",
         "name": "Primarina",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Leftovers",
+        "ability": "Liquid Voice",
+        "nature": "Modest",
+        "moves": [
+          "Protect",
+          "Hyper Voice",
+          "Moonblast",
+          "Calm Mind"
+        ]
       },
       {
         "id": "farigiraf",
         "name": "Farigiraf",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Sitrus Berry",
+        "ability": "Armor Tail",
+        "nature": "Bold",
+        "moves": [
+          "Psychic",
+          "Thunderbolt",
+          "Trick Room",
+          "Beat Up"
+        ]
       }
     ]
   },
@@ -61915,50 +61975,80 @@
       {
         "id": "sneasler",
         "name": "Sneasler",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "White Herb",
+        "ability": "Unburden",
+        "nature": "Jolly",
+        "moves": [
+          "Close Combat",
+          "Dire Claw",
+          "Rock Tomb",
+          "Protect"
+        ]
       },
       {
         "id": "basculegion",
         "name": "Basculegion",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Choice Scarf",
+        "ability": "Adaptability",
+        "nature": "Jolly",
+        "moves": [
+          "Wave Crash",
+          "Aqua Jet",
+          "Flip Turn",
+          "Last Respects"
+        ]
       },
       {
         "id": "rillaboom",
         "name": "Rillaboom",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Miracle Seed",
+        "ability": "Grassy Surge",
+        "nature": "Adamant",
+        "moves": [
+          "Wood Hammer",
+          "Grassy Glide",
+          "Fake Out",
+          "High Horsepower"
+        ]
       },
       {
         "id": "dragonite",
         "name": "Dragonite",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Dragoninite",
+        "ability": "Multiscale",
+        "nature": "Modest",
+        "moves": [
+          "Dragon Pulse",
+          "Heat Wave",
+          "Tailwind",
+          "Protect"
+        ]
       },
       {
         "id": "eternal-flower-floette",
         "name": "Eternal Flower Floette",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Floettite",
+        "ability": "Flower Veil",
+        "nature": "Modest",
+        "moves": [
+          "Draining Kiss",
+          "Dazzling Gleam",
+          "Calm Mind",
+          "Protect"
+        ]
       },
       {
         "id": "incineroar",
         "name": "Incineroar",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Sitrus Berry",
+        "ability": "Intimidate",
+        "nature": "Careful",
+        "moves": [
+          "Flare Blitz",
+          "Taunt",
+          "Fake Out",
+          "Parting Shot"
+        ]
       }
     ]
   },
@@ -61981,50 +62071,80 @@
       {
         "id": "salamence",
         "name": "Salamence",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Salamencite",
+        "ability": "Intimidate",
+        "nature": "Timid",
+        "moves": [
+          "Draco Meteor",
+          "Hyper Voice",
+          "Tailwind",
+          "Protect"
+        ]
       },
       {
         "id": "froslass",
         "name": "Froslass",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Froslassite",
+        "ability": "Cursed Body",
+        "nature": "Modest",
+        "moves": [
+          "Blizzard",
+          "Shadow Ball",
+          "Aurora Veil",
+          "Protect"
+        ]
       },
       {
         "id": "basculegion",
         "name": "Basculegion",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Mystic Water",
+        "ability": "Adaptability",
+        "nature": "Adamant",
+        "moves": [
+          "Wave Crash",
+          "Aqua Jet",
+          "Last Respects",
+          "Protect"
+        ]
       },
       {
         "id": "sneasler",
         "name": "Sneasler",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "White Herb",
+        "ability": "Unburden",
+        "nature": "Adamant",
+        "moves": [
+          "Close Combat",
+          "Dire Claw",
+          "Fake Out",
+          "Protect"
+        ]
       },
       {
         "id": "rillaboom",
         "name": "Rillaboom",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Life Orb",
+        "ability": "Grassy Surge",
+        "nature": "Adamant",
+        "moves": [
+          "Wood Hammer",
+          "Grassy Glide",
+          "High Horsepower",
+          "Fake Out"
+        ]
       },
       {
         "id": "kingambit",
         "name": "Kingambit",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Black Glasses",
+        "ability": "Defiant",
+        "nature": "Adamant",
+        "moves": [
+          "Kowtow Cleave",
+          "Sucker Punch",
+          "Swords Dance",
+          "Protect"
+        ]
       }
     ]
   },
@@ -62047,50 +62167,80 @@
       {
         "id": "incineroar",
         "name": "Incineroar",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Chople Berry",
+        "ability": "Intimidate",
+        "nature": "Adamant",
+        "moves": [
+          "Flare Blitz",
+          "Darkest Lariat",
+          "Fake Out",
+          "Parting Shot"
+        ]
       },
       {
         "id": "rhyperior",
         "name": "Rhyperior",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Life Orb",
+        "ability": "Solid Rock",
+        "nature": "Brave",
+        "moves": [
+          "High Horsepower",
+          "Rock Slide",
+          "Rock Wrecker",
+          "Protect"
+        ]
       },
       {
         "id": "sylveon",
         "name": "Sylveon",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Fairy Feather",
+        "ability": "Pixilate",
+        "nature": "Quiet",
+        "moves": [
+          "Hyper Voice",
+          "Yawn",
+          "Moonblast",
+          "Protect"
+        ]
       },
       {
         "id": "farigiraf",
         "name": "Farigiraf",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Sitrus Berry",
+        "ability": "Armor Tail",
+        "nature": "Calm",
+        "moves": [
+          "Psychic",
+          "Helping Hand",
+          "Trick Room",
+          "Protect"
+        ]
       },
       {
         "id": "venusaur",
         "name": "Venusaur",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Focus Sash",
+        "ability": "Chlorophyll",
+        "nature": "Modest",
+        "moves": [
+          "Leaf Storm",
+          "Sludge Bomb",
+          "Sleep Powder",
+          "Protect"
+        ]
       },
       {
         "id": "charizard",
         "name": "Charizard",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Charizardite Y",
+        "ability": "Blaze",
+        "nature": "Timid",
+        "moves": [
+          "Heat Wave",
+          "Weather Ball",
+          "Ancient Power",
+          "Protect"
+        ]
       }
     ]
   },
@@ -62179,50 +62329,80 @@
       {
         "id": "froslass",
         "name": "Froslass",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Froslassite",
+        "ability": "Cursed Body",
+        "nature": "Timid",
+        "moves": [
+          "Blizzard",
+          "Shadow Ball",
+          "Aurora Veil",
+          "Protect"
+        ]
       },
       {
         "id": "toxapex",
         "name": "Toxapex",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Leftovers",
+        "ability": "Regenerator",
+        "nature": "Relaxed",
+        "moves": [
+          "Infestation",
+          "Toxic",
+          "Wide Guard",
+          "Baneful Bunker"
+        ]
       },
       {
         "id": "sneasler",
         "name": "Sneasler",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "White Herb",
+        "ability": "Unburden",
+        "nature": "Jolly",
+        "moves": [
+          "Dire Claw",
+          "Close Combat",
+          "Fake Out",
+          "Protect"
+        ]
       },
       {
         "id": "kingambit",
         "name": "Kingambit",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Life Orb",
+        "ability": "Defiant",
+        "nature": "Adamant",
+        "moves": [
+          "Kowtow Cleave",
+          "Sucker Punch",
+          "Swords Dance",
+          "Protect"
+        ]
       },
       {
         "id": "rillaboom",
         "name": "Rillaboom",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Miracle Seed",
+        "ability": "Grassy Surge",
+        "nature": "Adamant",
+        "moves": [
+          "Wood Hammer",
+          "Grassy Glide",
+          "High Horsepower",
+          "Fake Out"
+        ]
       },
       {
         "id": "garchomp",
         "name": "Garchomp",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Garchompite Z",
+        "ability": "Rough Skin",
+        "nature": "Modest",
+        "moves": [
+          "Draco Meteor",
+          "Power Gem",
+          "Earth Power",
+          "Protect"
+        ]
       }
     ]
   },
@@ -62245,50 +62425,80 @@
       {
         "id": "charizard",
         "name": "Charizard",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Charizardite Y",
+        "ability": "Blaze",
+        "nature": "Timid",
+        "moves": [
+          "Heat Wave",
+          "Weather Ball",
+          "Solar Beam",
+          "Protect"
+        ]
       },
       {
         "id": "mudsdale",
         "name": "Mudsdale",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Life Orb",
+        "ability": "Inner Focus",
+        "nature": "Adamant",
+        "moves": [
+          "High Horsepower",
+          "Heavy Slam",
+          "Rock Slide",
+          "Protect"
+        ]
       },
       {
         "id": "sneasler",
         "name": "Sneasler",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Focus Sash",
+        "ability": "Poison Touch",
+        "nature": "Jolly",
+        "moves": [
+          "Fake Out",
+          "Dire Claw",
+          "Close Combat",
+          "Protect"
+        ]
       },
       {
         "id": "basculegion",
         "name": "Basculegion",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Choice Scarf",
+        "ability": "Adaptability",
+        "nature": "Jolly",
+        "moves": [
+          "Wave Crash",
+          "Last Respects",
+          "Flip Turn",
+          "Aqua Jet"
+        ]
       },
       {
         "id": "salamence",
         "name": "Salamence",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Salamencite",
+        "ability": "Intimidate",
+        "nature": "Timid",
+        "moves": [
+          "Hyper Voice",
+          "Draco Meteor",
+          "Tailwind",
+          "Protect"
+        ]
       },
       {
         "id": "farigiraf",
         "name": "Farigiraf",
-        "item": null,
-        "ability": null,
-        "nature": null,
-        "moves": []
+        "item": "Sitrus Berry",
+        "ability": "Armor Tail",
+        "nature": "Calm",
+        "moves": [
+          "Psychic",
+          "Thunderbolt",
+          "Helping Hand",
+          "Trick Room"
+        ]
       }
     ]
   },
