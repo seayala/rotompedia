@@ -8,6 +8,7 @@ export function formatTeamPokePaste(tm: TournamentTeam): string {
     const header = m.item ? `${m.name} @ ${m.item}` : `${m.name}`;
     lines.push(header);
     if (m.ability) lines.push(`Ability: ${m.ability}`);
+    if (m.nature) lines.push(`Nature: ${m.nature}`);
     const teraType = (m as { teraType?: string }).teraType;
     if (teraType) lines.push(`Tera Type: ${teraType}`);
     if (Array.isArray(m.moves) && m.moves.length > 0) {
