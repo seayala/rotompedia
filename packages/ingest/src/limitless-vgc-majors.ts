@@ -94,7 +94,7 @@ export function parseTournamentDateToIso(raw: string | null | undefined): string
     if (mm) return `${mdy[3]}-${mm}-${mdy[2].padStart(2, "0")}`;
   }
 
-  const dmy = s.match(/\b(\d{1,2})\s+([A-Za-z]+),?\s+(20\d{2})\b/);
+  const dmy = s.match(/\b(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+),?\s+(20\d{2})\b/i);
   if (dmy) {
     const mm = MONTHS[dmy[2].toLowerCase()];
     if (mm) return `${dmy[3]}-${mm}-${dmy[1].padStart(2, "0")}`;
@@ -147,7 +147,7 @@ function extractPageTournamentDate(html: string): string | null {
   }
 
   const dmy = cleanText.match(
-    /\b\d{1,2}\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?),?\s+20\d{2}\b/i
+    /\b\d{1,2}(?:st|nd|rd|th)?\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?),?\s+20\d{2}\b/i
   );
   if (dmy) {
     const parsed = parseTournamentDateToIso(dmy[0]);

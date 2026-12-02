@@ -1,0 +1,15 @@
+{
+  "code": "M-C",
+  "name": "Pokémon Champions VGC 2026 — Regulation M-C",
+  "pikalyticsFormat": "gen9championsvgc2026regmc",
+  "generatedAt": "2026-12-02T10:54:26.117Z",
+  "sources": {
+    "limitlessTournaments": 47,
+    "limitlessTeams": 2369,
+    "pikalyticsSampleTeams": 0,
+    "pikalyticsDataDate": null
+  },
+  "updatedAt": "2026-12-02T10:55:47.447Z",
+  "tournamentCount": 10,
+  "totalTeams": 1058
+}

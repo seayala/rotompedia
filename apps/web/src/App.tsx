@@ -63,12 +63,28 @@ export default function App() {
       };
     }
 
-    fetch(`${import.meta.env.BASE_URL}data/regulations/${currentReg.snapshotFile}`)
-      .then((res) => {
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        return res.json() as Promise<RegulationSnapshot>;
-      })
-      .then((data) => {
+    const baseDir = `${import.meta.env.BASE_URL}data/regulations/${currentReg.snapshotDir}`;
+
+    Promise.all([
+      fetch(`${baseDir}/meta.json`).then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status} (meta.json)`);
+        return res.json() as Promise<RegulationSnapshot["meta"]>;
+      }),
+      fetch(`${baseDir}/pokemon.json`).then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status} (pokemon.json)`);
+        return res.json() as Promise<RegulationSnapshot["pokemon"]>;
+      }),
+      fetch(`${baseDir}/cores.json`).then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status} (cores.json)`);
+        return res.json() as Promise<RegulationSnapshot["cores"]>;
+      }),
+      fetch(`${baseDir}/teams.json`).then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status} (teams.json)`);
+        return res.json() as Promise<RegulationSnapshot["teams"]>;
+      }),
+    ])
+      .then(([meta, pokemon, cores, teams]) => {
+        const data: RegulationSnapshot = { meta, pokemon, cores, teams };
         if (!active) return;
         const dedupedMons = Array.isArray(data.pokemon)
           ? Array.from(
@@ -263,7 +279,7 @@ export default function App() {
           <div className="rounded-xl border border-red-900/60 bg-red-950/30 p-6 space-y-1">
             <p className="font-semibold text-red-300">{t.errorTitle}</p>
             <p className="text-sm text-red-200/80">
-              {t.errorHint.replace("{file}", currentReg.snapshotFile)}
+              {t.errorHint.replace("{dir}", currentReg.snapshotDir)}
             </p>
           </div>
         )}

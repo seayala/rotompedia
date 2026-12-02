@@ -9,7 +9,7 @@ export interface RegulationDefinition {
   };
   limitlessFormat: string;
   pikalyticsFormat: string;
-  snapshotFile: string;
+  snapshotDir: string;
   startDate?: string;
   endDate?: string;
   status: "active" | "archived" | "upcoming";
@@ -20,13 +20,14 @@ export const REGULATIONS: RegulationDefinition[] = [
     code: "M-D",
     name: "Pokémon Champions VGC 2026 — Regulation M-D",
     shortLabel: {
-      es: "Reg. M-D (Próx.)",
-      en: "Reg. M-D (Soon)",
+      es: "Reg. M-D",
+      en: "Reg. M-D",
     },
     limitlessFormat: "M-D",
     pikalyticsFormat: "gen9championsvgc2026regmd",
-    snapshotFile: "M-D.json",
-    status: "upcoming",
+    snapshotDir: "M-D",
+    startDate: "2026-12-02",
+    status: "active",
   },
   {
     code: "M-C",
@@ -37,10 +38,10 @@ export const REGULATIONS: RegulationDefinition[] = [
     },
     limitlessFormat: "M-C",
     pikalyticsFormat: "gen9championsvgc2026regmc",
-    snapshotFile: "M-C.json",
+    snapshotDir: "M-C",
     startDate: "2026-09-09",
     endDate: "2026-12-02",
-    status: "active",
+    status: "archived",
   },
   {
     code: "M-B",
@@ -51,7 +52,7 @@ export const REGULATIONS: RegulationDefinition[] = [
     },
     limitlessFormat: "M-B",
     pikalyticsFormat: "gen9championsvgc2026regmb",
-    snapshotFile: "M-B.json",
+    snapshotDir: "M-B",
     startDate: "2026-06-17",
     endDate: "2026-09-09",
     status: "archived",
@@ -65,7 +66,7 @@ export const REGULATIONS: RegulationDefinition[] = [
     },
     limitlessFormat: "M-A",
     pikalyticsFormat: "gen9championsvgc2026regma",
-    snapshotFile: "M-A.json",
+    snapshotDir: "M-A",
     startDate: "2026-04-08",
     endDate: "2026-06-17",
     status: "archived",

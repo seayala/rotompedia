@@ -1,0 +1,392 @@
+[
+  {
+    "pokemon": [
+      "Eternal Flower Floette",
+      "Whimsicott",
+      "Basculegion",
+      "Charizard",
+      "Kingambit",
+      "Garchomp"
+    ],
+    "uses": 27,
+    "usage": 8.97,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Charizard",
+      "Sylveon",
+      "Kingambit",
+      "Basculegion",
+      "Garchomp",
+      "Aerodactyl"
+    ],
+    "uses": 12,
+    "usage": 3.99,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Basculegion",
+      "Garchomp",
+      "Kingambit",
+      "Charizard",
+      "Whimsicott",
+      "Glimmora"
+    ],
+    "uses": 11,
+    "usage": 3.65,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Sinistcha",
+      "Kingambit",
+      "Sneasler",
+      "Eternal Flower Floette",
+      "Delphox",
+      "Incineroar"
+    ],
+    "uses": 10,
+    "usage": 3.32,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Whimsicott",
+      "Charizard",
+      "Basculegion",
+      "Kingambit",
+      "Garchomp",
+      "Dragonite"
+    ],
+    "uses": 8,
+    "usage": 2.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Garchomp",
+      "Sneasler",
+      "Basculegion",
+      "Kingambit",
+      "Whimsicott",
+      "Charizard"
+    ],
+    "uses": 7,
+    "usage": 2.33,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Aerodactyl",
+      "Garchomp",
+      "Farigiraf",
+      "Charizard",
+      "Incineroar",
+      "Sylveon"
+    ],
+    "uses": 6,
+    "usage": 1.99,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Eternal Flower Floette",
+      "Charizard",
+      "Sneasler",
+      "Sinistcha",
+      "Incineroar",
+      "Kingambit"
+    ],
+    "uses": 6,
+    "usage": 1.99,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Charizard",
+      "Garchomp",
+      "Sylveon",
+      "Farigiraf",
+      "Kingambit",
+      "Aerodactyl"
+    ],
+    "uses": 5,
+    "usage": 1.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Eternal Flower Floette",
+      "Charizard",
+      "Venusaur",
+      "Sinistcha",
+      "Garchomp",
+      "Incineroar"
+    ],
+    "uses": 5,
+    "usage": 1.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Alolan Ninetales",
+      "Incineroar",
+      "Kingambit",
+      "Dragonite",
+      "Gengar",
+      "Sneasler"
+    ],
+    "uses": 4,
+    "usage": 1.33,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Dragonite",
+      "Basculegion",
+      "Sneasler",
+      "Froslass",
+      "Kingambit",
+      "Incineroar"
+    ],
+    "uses": 4,
+    "usage": 1.33,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Incineroar",
+      "Palafin",
+      "Kingambit",
+      "Eternal Flower Floette",
+      "Sneasler",
+      "Aerodactyl"
+    ],
+    "uses": 4,
+    "usage": 1.33,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Torkoal",
+      "Blastoise",
+      "Basculegion",
+      "Farigiraf",
+      "Vivillon",
+      "Kangaskhan"
+    ],
+    "uses": 4,
+    "usage": 1.33,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Aegislash",
+      "Sinistcha",
+      "Incineroar",
+      "Eternal Flower Floette",
+      "Garchomp",
+      "Charizard"
+    ],
+    "uses": 3,
+    "usage": 1,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Garchomp",
+      "Kingambit",
+      "Talonflame",
+      "Basculegion",
+      "Gardevoir",
+      "Maushold"
+    ],
+    "uses": 3,
+    "usage": 1,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Pelipper",
+      "Kingambit",
+      "Basculegion",
+      "Sneasler",
+      "Dragonite",
+      "Archaludon"
+    ],
+    "uses": 3,
+    "usage": 1,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Scovillain",
+      "Sneasler",
+      "Espathra",
+      "Archaludon",
+      "Politoed",
+      "Dragonite"
+    ],
+    "uses": 3,
+    "usage": 1,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Sneasler",
+      "Kingambit",
+      "Blastoise",
+      "Incineroar",
+      "Sinistcha",
+      "Eternal Flower Floette"
+    ],
+    "uses": 3,
+    "usage": 1,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Sneasler",
+      "Whimsicott",
+      "Kingambit",
+      "Hisuian Arcanine",
+      "Basculegion",
+      "Froslass"
+    ],
+    "uses": 3,
+    "usage": 1,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Wash Rotom",
+      "Corviknight",
+      "Excadrill",
+      "Mimikyu",
+      "Tyranitar",
+      "Hydreigon"
+    ],
+    "uses": 3,
+    "usage": 1,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Basculegion",
+      "Eternal Flower Floette",
+      "Maushold",
+      "Delphox",
+      "Sinistcha",
+      "Incineroar"
+    ],
+    "uses": 2,
+    "usage": 0.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Basculegion",
+      "Scizor",
+      "Pelipper",
+      "Archaludon",
+      "Dragonite",
+      "Sneasler"
+    ],
+    "uses": 2,
+    "usage": 0.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Basculegion",
+      "Whimsicott",
+      "Kingambit",
+      "Sneasler",
+      "Kleavor",
+      "Froslass"
+    ],
+    "uses": 2,
+    "usage": 0.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Ceruledge",
+      "Eternal Flower Floette",
+      "Vivillon",
+      "Milotic",
+      "Incineroar",
+      "Sinistcha"
+    ],
+    "uses": 2,
+    "usage": 0.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Dragonite",
+      "Sneasler",
+      "Incineroar",
+      "Eternal Flower Floette",
+      "Basculegion",
+      "Kingambit"
+    ],
+    "uses": 2,
+    "usage": 0.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Espathra",
+      "Basculegion",
+      "Archaludon",
+      "Aegislash",
+      "Pelipper",
+      "Eternal Flower Floette"
+    ],
+    "uses": 2,
+    "usage": 0.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Farigiraf",
+      "Eternal Flower Floette",
+      "Camerupt",
+      "Vivillon",
+      "Incineroar",
+      "Kingambit"
+    ],
+    "uses": 2,
+    "usage": 0.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Farigiraf",
+      "Kangaskhan",
+      "Garchomp",
+      "Kingambit",
+      "Sylveon",
+      "Vivillon"
+    ],
+    "uses": 2,
+    "usage": 0.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Garchomp",
+      "Basculegion",
+      "Aerodactyl",
+      "Sylveon",
+      "Scovillain",
+      "Kingambit"
+    ],
+    "uses": 2,
+    "usage": 0.66,
+    "winRate": null
+  }
+]

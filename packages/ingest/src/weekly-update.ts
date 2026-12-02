@@ -78,15 +78,73 @@ function isDateInRange(
   return true;
 }
 
-async function readExistingSnapshot(filePath: string): Promise<RegulationSnapshot | null> {
+async function readExistingSnapshot(regDir: string): Promise<RegulationSnapshot | null> {
   try {
-    const raw = await fs.readFile(filePath, "utf8");
-    return JSON.parse(raw) as RegulationSnapshot;
+    const [metaRaw, pokemonRaw, coresRaw, teamsRaw] = await Promise.all([
+      fs.readFile(path.join(regDir, "meta.json"), "utf8"),
+      fs.readFile(path.join(regDir, "pokemon.json"), "utf8"),
+      fs.readFile(path.join(regDir, "cores.json"), "utf8"),
+      fs.readFile(path.join(regDir, "teams.json"), "utf8"),
+    ]);
+    return {
+      meta: JSON.parse(metaRaw) as RegulationSnapshot["meta"],
+      pokemon: JSON.parse(pokemonRaw) as RegulationSnapshot["pokemon"],
+      cores: JSON.parse(coresRaw) as RegulationSnapshot["cores"],
+      teams: JSON.parse(teamsRaw) as RegulationSnapshot["teams"],
+    };
   } catch (err) {
     const code = (err as NodeJS.ErrnoException).code;
     if (code === "ENOENT") return null;
     throw err;
   }
+}
+
+function computeFallbackCoresFromTeams(
+  teams: readonly { pokemon?: readonly { name?: string | null; id?: string | null }[] }[],
+  maxCores = 30
+): TeamCore[] {
+  if (!teams.length) return [];
+  const rosterCounts = new Map<string, { pokemon: string[]; uses: number }>();
+
+  for (const team of teams) {
+    const mons = (team.pokemon ?? [])
+      .map((p) => (p.name ?? p.id ?? "").trim())
+      .filter(Boolean);
+    const uniqueMons = Array.from(new Set(mons)).slice(0, 6);
+    if (uniqueMons.length < 6) continue;
+
+    const sortedKey = [...uniqueMons].sort((a, b) => a.localeCompare(b)).join("||");
+    const prev = rosterCounts.get(sortedKey);
+    if (prev) {
+      prev.uses += 1;
+    } else {
+      rosterCounts.set(sortedKey, { pokemon: uniqueMons, uses: 1 });
+    }
+  }
+
+  const totalTeams = teams.length || 1;
+  return Array.from(rosterCounts.values())
+    .sort((a, b) => b.uses - a.uses || a.pokemon.join(" ").localeCompare(b.pokemon.join(" ")))
+    .slice(0, maxCores)
+    .map((c) => ({
+      pokemon: c.pokemon,
+      uses: c.uses,
+      usage: Number(((c.uses / totalTeams) * 100).toFixed(2)),
+      winRate: null,
+    }));
+}
+
+async function writeRegulationSnapshotFiles(
+  regDir: string,
+  snapshot: RegulationSnapshot
+): Promise<void> {
+  await fs.mkdir(regDir, { recursive: true });
+  await Promise.all([
+    fs.writeFile(path.join(regDir, "meta.json"), JSON.stringify(snapshot.meta, null, 2) + "\n", "utf8"),
+    fs.writeFile(path.join(regDir, "pokemon.json"), JSON.stringify(snapshot.pokemon, null, 2) + "\n", "utf8"),
+    fs.writeFile(path.join(regDir, "cores.json"), JSON.stringify(snapshot.cores, null, 2) + "\n", "utf8"),
+    fs.writeFile(path.join(regDir, "teams.json"), JSON.stringify(snapshot.teams, null, 2) + "\n", "utf8"),
+  ]);
 }
 
 function buildPokemonStats(
@@ -229,12 +287,12 @@ async function main() {
   const effectiveNonMajorMax =
     reg.endDate && reg.endDate < asOfDate ? reg.endDate : asOfDate;
 
-  const outPath = path.join(
+  const regDir = path.join(
     REPO_ROOT,
     "apps/web/public/data/regulations",
-    reg.snapshotFile
+    reg.snapshotDir
   );
-  const existingSnapshot = await readExistingSnapshot(outPath);
+  const existingSnapshot = await readExistingSnapshot(regDir);
 
   console.log(`Actualización semanal para regulación activa ${reg.code} (${reg.name})`);
   console.log(`  Fecha de referencia (UTC): ${asOfDate}`);
@@ -341,7 +399,11 @@ async function main() {
   }
 
   const pikaMap = await fetchPikalyticsRoster(reg.pikalyticsFormat, speciesForPika);
-  const pokemon = buildPokemonStats(finalTeams, teamUsage, pikaMap);
+  const resolvedCores = (reg.code === "M-D" && teamUsage.sampleTeams === 0)
+    ? []
+    : (teamUsage.cores.length > 0 ? teamUsage.cores : computeFallbackCoresFromTeams(finalTeams));
+  const effectiveTeamUsage = { ...teamUsage, cores: resolvedCores };
+  const pokemon = buildPokemonStats(finalTeams, effectiveTeamUsage, pikaMap);
 
   const uniqueTournamentIds = new Set(
     finalTeams
@@ -363,17 +425,16 @@ async function main() {
       },
     },
     pokemon,
-    cores: teamUsage.cores,
+    cores: resolvedCores,
     teams: finalTeams,
   };
 
-  await fs.mkdir(path.dirname(outPath), { recursive: true });
-  await fs.writeFile(outPath, JSON.stringify(snapshot, null, 2) + "\n", "utf8");
+    await writeRegulationSnapshotFiles(regDir, snapshot);
 
-  console.log(`\nSnapshot semanal guardado en ${outPath}`);
+  console.log(`\nSnapshot semanal guardado en ${regDir}`);
   console.log(`  Majors conservados/añadidos: ${mergedMajors.length} (${newlyExtractedMajorTeams.length} equipos nuevos)`);
   console.log(`  Equipos no-major (última semana): ${recentNonMajorTeams.length}`);
-  console.log(`  Total equipos en snapshot: ${finalTeams.length} | Pokémon: ${pokemon.length} | Cores: ${teamUsage.cores.length}`);
+  console.log(`  Total equipos en snapshot: ${finalTeams.length} | Pokémon: ${pokemon.length} | Cores: ${snapshot.cores.length}`);
 }
 
 main().catch((err) => {

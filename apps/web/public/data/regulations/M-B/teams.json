@@ -1,0 +1,3947 @@
+[
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "takuma yamazaki",
+    "playerDisplayName": "Takuma Yamazaki",
+    "country": "JP",
+    "placing": 1,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": "Floettite",
+        "ability": "Flower Veil",
+        "nature": "Timid",
+        "moves": [
+          "Moonblast",
+          "Dazzling Gleam",
+          "Light of Ruin",
+          "Protect"
+        ]
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": "Life Orb",
+        "ability": "Adaptability",
+        "nature": "Adamant",
+        "moves": [
+          "Wave Crash",
+          "Last Respects",
+          "Aqua Jet",
+          "Protect"
+        ]
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": "Chople Berry",
+        "ability": "Defiant",
+        "nature": "Adamant",
+        "moves": [
+          "Sucker Punch",
+          "Kowtow Cleave",
+          "Low Kick",
+          "Iron Head"
+        ]
+      },
+      {
+        "id": "dragonite",
+        "name": "Dragonite",
+        "item": "Dragoninite",
+        "ability": "Multiscale",
+        "nature": "Modest",
+        "moves": [
+          "Dragon Pulse",
+          "Heat Wave",
+          "Extreme Speed",
+          "Protect"
+        ]
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": "Choice Scarf",
+        "ability": "Rough Skin",
+        "nature": "Adamant",
+        "moves": [
+          "Dragon Claw",
+          "Stomping Tantrum",
+          "Earthquake",
+          "Rock Slide"
+        ]
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": "Focus Sash",
+        "ability": "Poison Touch",
+        "nature": "Jolly",
+        "moves": [
+          "Close Combat",
+          "Dire Claw",
+          "Fake Out",
+          "Feint"
+        ]
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "hiroshi onishi",
+    "playerDisplayName": "Hiroshi Onishi",
+    "country": "JP",
+    "placing": 2,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": "Occa Berry",
+        "ability": "Defiant",
+        "nature": "Adamant",
+        "moves": [
+          "Kowtow Cleave",
+          "Sucker Punch",
+          "Iron Head",
+          "Low Kick"
+        ]
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": "Life Orb",
+        "ability": "Adaptability",
+        "nature": "Adamant",
+        "moves": [
+          "Wave Crash",
+          "Last Respects",
+          "Aqua Jet",
+          "Protect"
+        ]
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": "Sitrus Berry",
+        "ability": "Rough Skin",
+        "nature": "Jolly",
+        "moves": [
+          "Dragon Claw",
+          "Earthquake",
+          "Rock Slide",
+          "Protect"
+        ]
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": "Charizardite Y",
+        "ability": "Blaze",
+        "nature": "Timid",
+        "moves": [
+          "Heat Wave",
+          "Weather Ball",
+          "Ancient Power",
+          "Protect"
+        ]
+      },
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": "Focus Sash",
+        "ability": "Prankster",
+        "nature": "Timid",
+        "moves": [
+          "Moonblast",
+          "Tailwind",
+          "Encore",
+          "Protect"
+        ]
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": "Floettite",
+        "ability": "Flower Veil",
+        "nature": "Modest",
+        "moves": [
+          "Moonblast",
+          "Dazzling Gleam",
+          "Light of Ruin",
+          "Protect"
+        ]
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "zachary weed",
+    "playerDisplayName": "Zachary Weed",
+    "country": "US",
+    "placing": 3,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "froslass",
+        "name": "Froslass",
+        "item": "Froslassite",
+        "ability": "Cursed Body",
+        "nature": "Timid",
+        "moves": [
+          "Blizzard",
+          "Shadow Ball",
+          "Aurora Veil",
+          "Protect"
+        ]
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": "White Herb",
+        "ability": "Unburden",
+        "nature": "Adamant",
+        "moves": [
+          "Close Combat",
+          "Gunk Shot",
+          "Fake Out",
+          "Protect"
+        ]
+      },
+      {
+        "id": "lycanroc-dusk",
+        "name": "Lycanroc Dusk",
+        "item": "Focus Sash",
+        "ability": "Tough Claws",
+        "nature": "Adamant",
+        "moves": [
+          "Rock Slide",
+          "Close Combat",
+          "Accelerock",
+          "Protect"
+        ]
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": "Life Orb",
+        "ability": "Adaptability",
+        "nature": "Jolly",
+        "moves": [
+          "Wave Crash",
+          "Last Respects",
+          "Aqua Jet",
+          "Protect"
+        ]
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": "Black Glasses",
+        "ability": "Defiant",
+        "nature": "Adamant",
+        "moves": [
+          "Kowtow Cleave",
+          "Sucker Punch",
+          "Swords Dance",
+          "Protect"
+        ]
+      },
+      {
+        "id": "scovillain",
+        "name": "Scovillain",
+        "item": "Scovillainite",
+        "ability": "Moody",
+        "nature": "Bold",
+        "moves": [
+          "Overheat",
+          "Giga Drain",
+          "Rage Powder",
+          "Protect"
+        ]
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "joão felipe leite",
+    "playerDisplayName": "João Felipe Leite",
+    "country": "BR",
+    "placing": 4,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "froslass",
+        "name": "Froslass",
+        "item": "Froslassite",
+        "ability": "Cursed Body",
+        "nature": "Timid",
+        "moves": [
+          "Blizzard",
+          "Shadow Ball",
+          "Aurora Veil",
+          "Protect"
+        ]
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": "Black Glasses",
+        "ability": "Defiant",
+        "nature": "Adamant",
+        "moves": [
+          "Kowtow Cleave",
+          "Sucker Punch",
+          "Swords Dance",
+          "Protect"
+        ]
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": "White Herb",
+        "ability": "Unburden",
+        "nature": "Adamant",
+        "moves": [
+          "Fake Out",
+          "Close Combat",
+          "Dire Claw",
+          "Protect"
+        ]
+      },
+      {
+        "id": "lycanroc-dusk",
+        "name": "Lycanroc Dusk",
+        "item": "Focus Sash",
+        "ability": "Tough Claws",
+        "nature": "Adamant",
+        "moves": [
+          "Accelerock",
+          "Close Combat",
+          "Rock Slide",
+          "Protect"
+        ]
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": "Life Orb",
+        "ability": "Adaptability",
+        "nature": "Adamant",
+        "moves": [
+          "Wave Crash",
+          "Last Respects",
+          "Aqua Jet",
+          "Protect"
+        ]
+      },
+      {
+        "id": "scovillain",
+        "name": "Scovillain",
+        "item": "Scovillainite",
+        "ability": "Moody",
+        "nature": "Bold",
+        "moves": [
+          "Overheat",
+          "Giga Drain",
+          "Rage Powder",
+          "Protect"
+        ]
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "antonio sánchez",
+    "playerDisplayName": "Antonio Sánchez",
+    "country": "ES",
+    "placing": 5,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": "Sitrus Berry",
+        "ability": "Intimidate",
+        "nature": "Impish",
+        "moves": [
+          "Fake Out",
+          "Parting Shot",
+          "Flare Blitz",
+          "Protect"
+        ]
+      },
+      {
+        "id": "toxapex",
+        "name": "Toxapex",
+        "item": "Leftovers",
+        "ability": "Regenerator",
+        "nature": "Relaxed",
+        "moves": [
+          "Baneful Bunker",
+          "Infestation",
+          "Toxic",
+          "Wide Guard"
+        ]
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": "Choice Scarf",
+        "ability": "Rough Skin",
+        "nature": "Adamant",
+        "moves": [
+          "Stomping Tantrum",
+          "Earthquake",
+          "Dragon Claw",
+          "Rock Slide"
+        ]
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": "Charizardite Y",
+        "ability": "Blaze",
+        "nature": "Timid",
+        "moves": [
+          "Protect",
+          "Heat Wave",
+          "Solar Beam",
+          "Weather Ball"
+        ]
+      },
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": "Focus Sash",
+        "ability": "Chlorophyll",
+        "nature": "Modest",
+        "moves": [
+          "Protect",
+          "Sludge Bomb",
+          "Earth Power",
+          "Sleep Powder"
+        ]
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": "Fairy Feather",
+        "ability": "Pixilate",
+        "nature": "Quiet",
+        "moves": [
+          "Detect",
+          "Hyper Voice",
+          "Quick Attack",
+          "Yawn"
+        ]
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "yuya wakasugi",
+    "playerDisplayName": "YUYA WAKASUGI",
+    "country": "JP",
+    "placing": 6,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": "Focus Sash",
+        "ability": "Prankster",
+        "nature": "Timid",
+        "moves": [
+          "Moonblast",
+          "Tailwind",
+          "Encore",
+          "Protect"
+        ]
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": "Life Orb",
+        "ability": "Adaptability",
+        "nature": "Adamant",
+        "moves": [
+          "Wave Crash",
+          "Last Respects",
+          "Aqua Jet",
+          "Protect"
+        ]
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": "Floettite",
+        "ability": "Flower Veil",
+        "nature": "Timid",
+        "moves": [
+          "Moonblast",
+          "Dazzling Gleam",
+          "Light of Ruin",
+          "Protect"
+        ]
+      },
+      {
+        "id": "dragonite",
+        "name": "Dragonite",
+        "item": "Dragoninite",
+        "ability": "Inner Focus",
+        "nature": "Modest",
+        "moves": [
+          "Dragon Pulse",
+          "Heat Wave",
+          "Thunderbolt",
+          "Protect"
+        ]
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": "White Herb",
+        "ability": "Unburden",
+        "nature": "Jolly",
+        "moves": [
+          "Dire Claw",
+          "Close Combat",
+          "Rock Slide",
+          "Fake Out"
+        ]
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": "Chople Berry",
+        "ability": "Defiant",
+        "nature": "Adamant",
+        "moves": [
+          "Kowtow Cleave",
+          "Iron Head",
+          "Low Kick",
+          "Sucker Punch"
+        ]
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "stefano greppi",
+    "playerDisplayName": "Stefano Greppi",
+    "country": "IT",
+    "placing": 7,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": "Fairy Feather",
+        "ability": "Pixilate",
+        "nature": "Modest",
+        "moves": [
+          "Hyper Voice",
+          "Hyper Beam",
+          "Quick Attack",
+          "Protect"
+        ]
+      },
+      {
+        "id": "aerodactyl",
+        "name": "Aerodactyl",
+        "item": "Aerodactylite",
+        "ability": "Unnerve",
+        "nature": "Jolly",
+        "moves": [
+          "Rock Slide",
+          "Dual Wingbeat",
+          "Tailwind",
+          "Ice Fang"
+        ]
+      },
+      {
+        "id": "farigiraf",
+        "name": "Farigiraf",
+        "item": "Sitrus Berry",
+        "ability": "Armor Tail",
+        "nature": "Bold",
+        "moves": [
+          "Psychic",
+          "Thunderbolt",
+          "Trick Room",
+          "Protect"
+        ]
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": "Life Orb",
+        "ability": "Rough Skin",
+        "nature": "Jolly",
+        "moves": [
+          "Earthquake",
+          "Rock Tomb",
+          "Dragon Claw",
+          "Protect"
+        ]
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": "Focus Sash",
+        "ability": "Defiant",
+        "nature": "Adamant",
+        "moves": [
+          "Kowtow Cleave",
+          "Sucker Punch",
+          "Iron Head",
+          "Low Kick"
+        ]
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": "Charizardite Y",
+        "ability": "Blaze",
+        "nature": "Modest",
+        "moves": [
+          "Heat Wave",
+          "Weather Ball",
+          "Solar Beam",
+          "Protect"
+        ]
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "giovanni piscitelli",
+    "playerDisplayName": "Giovanni Piscitelli",
+    "country": "IT",
+    "placing": 8,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": "Life Orb",
+        "ability": "Rough Skin",
+        "nature": "Jolly",
+        "moves": [
+          "Earthquake",
+          "Dragon Claw",
+          "Rock Slide",
+          "Protect"
+        ]
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": "Chople Berry",
+        "ability": "Defiant",
+        "nature": "Adamant",
+        "moves": [
+          "Kowtow Cleave",
+          "Iron Head",
+          "Sucker Punch",
+          "Low Kick"
+        ]
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": "Charizardite Y",
+        "ability": "Blaze",
+        "nature": "Modest",
+        "moves": [
+          "Heat Wave",
+          "Weather Ball",
+          "Ancient Power",
+          "Protect"
+        ]
+      },
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": "Focus Sash",
+        "ability": "Prankster",
+        "nature": "Timid",
+        "moves": [
+          "Moonblast",
+          "Encore",
+          "Tailwind",
+          "Protect"
+        ]
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": "Mystic Water",
+        "ability": "Adaptability",
+        "nature": "Adamant",
+        "moves": [
+          "Wave Crash",
+          "Last Respects",
+          "Aqua Jet",
+          "Protect"
+        ]
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": "Floettite",
+        "ability": "Flower Veil",
+        "nature": "Modest",
+        "moves": [
+          "Moonblast",
+          "Dazzling Gleam",
+          "Light of Ruin",
+          "Protect"
+        ]
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "shohei kimura",
+    "playerDisplayName": "Shohei Kimura",
+    "country": "JP",
+    "placing": 9,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "carson st denis",
+    "playerDisplayName": "Carson St Denis",
+    "country": "US",
+    "placing": 10,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "cary d&#039;ortona",
+    "playerDisplayName": "Cary D&#039;Ortona",
+    "country": "US",
+    "placing": 11,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "farigiraf",
+        "name": "Farigiraf",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "hisuian-arcanine",
+        "name": "Hisuian Arcanine",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "raichu",
+        "name": "Raichu",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "emilio forbes",
+    "playerDisplayName": "Emilio Forbes",
+    "country": "US",
+    "placing": 12,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "aerodactyl",
+        "name": "Aerodactyl",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "raichu",
+        "name": "Raichu",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "tsareena",
+        "name": "Tsareena",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "navjit joshi",
+    "playerDisplayName": "Navjit Joshi",
+    "country": "CA",
+    "placing": 13,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "hisuian-arcanine",
+        "name": "Hisuian Arcanine",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "raichu",
+        "name": "Raichu",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "justin tang",
+    "playerDisplayName": "Justin Tang",
+    "country": "US",
+    "placing": 14,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sinistcha",
+        "name": "Sinistcha",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "blastoise",
+        "name": "Blastoise",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "delphox",
+        "name": "Delphox",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "filip woźniak",
+    "playerDisplayName": "Filip Woźniak",
+    "country": "PL",
+    "placing": 15,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "primarina",
+        "name": "Primarina",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "farigiraf",
+        "name": "Farigiraf",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "torkoal",
+        "name": "Torkoal",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "blaziken",
+        "name": "Blaziken",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "chloe bourke",
+    "playerDisplayName": "Chloe Bourke",
+    "country": "AU",
+    "placing": 16,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kleavor",
+        "name": "Kleavor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "metagross",
+        "name": "Metagross",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "raichu",
+        "name": "Raichu",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "narawitch naenna",
+    "playerDisplayName": "Narawitch Naenna",
+    "country": "TH",
+    "placing": 17,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "pelipper",
+        "name": "Pelipper",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "archaludon",
+        "name": "Archaludon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "grimmsnarl",
+        "name": "Grimmsnarl",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "swampert",
+        "name": "Swampert",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "nikolaj høj nielsen",
+    "playerDisplayName": "Nikolaj Høj Nielsen",
+    "country": "DK",
+    "placing": 18,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "camerupt",
+        "name": "Camerupt",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kangaskhan",
+        "name": "Kangaskhan",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "farigiraf",
+        "name": "Farigiraf",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "aerodactyl",
+        "name": "Aerodactyl",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "taran birdee",
+    "playerDisplayName": "Taran Birdee",
+    "country": "GB",
+    "placing": 19,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "raghav malaviya",
+    "playerDisplayName": "Raghav Malaviya",
+    "country": "US",
+    "placing": 20,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "swampert",
+        "name": "Swampert",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "grimmsnarl",
+        "name": "Grimmsnarl",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "archaludon",
+        "name": "Archaludon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "pelipper",
+        "name": "Pelipper",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "alexander canseco salas",
+    "playerDisplayName": "alexander canseco salas",
+    "country": "MX",
+    "placing": 21,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "farigiraf",
+        "name": "Farigiraf",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "simone sanvito",
+    "playerDisplayName": "Simone Sanvito",
+    "country": "IT",
+    "placing": 22,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "excadrill",
+        "name": "Excadrill",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sinistcha",
+        "name": "Sinistcha",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "milotic",
+        "name": "Milotic",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "gholdengo",
+        "name": "Gholdengo",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "tyranitar",
+        "name": "Tyranitar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "william brown",
+    "playerDisplayName": "William Brown",
+    "country": "US",
+    "placing": 23,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "swampert",
+        "name": "Swampert",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "grimmsnarl",
+        "name": "Grimmsnarl",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "pelipper",
+        "name": "Pelipper",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "archaludon",
+        "name": "Archaludon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "dawei si",
+    "playerDisplayName": "Dawei Si",
+    "country": "CN",
+    "placing": 24,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "sinistcha",
+        "name": "Sinistcha",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "delphox",
+        "name": "Delphox",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "vanilluxe",
+        "name": "Vanilluxe",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "milotic",
+        "name": "Milotic",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "oliver eskolin",
+    "playerDisplayName": "Oliver Eskolin",
+    "country": "FI",
+    "placing": 25,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "tyranitar",
+        "name": "Tyranitar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "milotic",
+        "name": "Milotic",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sinistcha",
+        "name": "Sinistcha",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "gholdengo",
+        "name": "Gholdengo",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "excadrill",
+        "name": "Excadrill",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "justin cerioni",
+    "playerDisplayName": "Justin Cerioni",
+    "country": "IT",
+    "placing": 26,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "aegislash",
+        "name": "Aegislash",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "paul chua",
+    "playerDisplayName": "Paul Chua",
+    "country": "US",
+    "placing": 27,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "toxapex",
+        "name": "Toxapex",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "rahim farzan",
+    "playerDisplayName": "Rahim Farzan",
+    "country": "DE",
+    "placing": 28,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "raichu",
+        "name": "Raichu",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "hisuian-arcanine",
+        "name": "Hisuian Arcanine",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "mattie morgan",
+    "playerDisplayName": "Mattie Morgan",
+    "country": "IE",
+    "placing": 29,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "kiran singh",
+    "playerDisplayName": "Kiran Singh",
+    "country": "AU",
+    "placing": 30,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "gholdengo",
+        "name": "Gholdengo",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "milotic",
+        "name": "Milotic",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "excadrill",
+        "name": "Excadrill",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "tyranitar",
+        "name": "Tyranitar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sinistcha",
+        "name": "Sinistcha",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "jonathan marston",
+    "playerDisplayName": "Jonathan Marston",
+    "country": "GB",
+    "placing": 31,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kleavor",
+        "name": "Kleavor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "maushold",
+        "name": "Maushold",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "yan sym",
+    "playerDisplayName": "Yan Sym",
+    "country": "BR",
+    "placing": 32,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "farigiraf",
+        "name": "Farigiraf",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "hisuian-arcanine",
+        "name": "Hisuian Arcanine",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "raichu",
+        "name": "Raichu",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "alex underhill",
+    "playerDisplayName": "Alex Underhill",
+    "country": "US",
+    "placing": 33,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "grimmsnarl",
+        "name": "Grimmsnarl",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "swampert",
+        "name": "Swampert",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "pelipper",
+        "name": "Pelipper",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "archaludon",
+        "name": "Archaludon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "ryoma okamoto",
+    "playerDisplayName": "Ryoma Okamoto",
+    "country": "JP",
+    "placing": 34,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "aerodactyl",
+        "name": "Aerodactyl",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "nader el bacha",
+    "playerDisplayName": "Nader El bacha",
+    "country": "BR",
+    "placing": 35,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "glimmora",
+        "name": "Glimmora",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "tyranitar",
+        "name": "Tyranitar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "victor jimenez coll",
+    "playerDisplayName": "Victor Jimenez Coll",
+    "country": "ES",
+    "placing": 36,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "glimmora",
+        "name": "Glimmora",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "聡太 嶋谷",
+    "playerDisplayName": "聡太 嶋谷",
+    "country": "JP",
+    "placing": 37,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "hisuian-arcanine",
+        "name": "Hisuian Arcanine",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "raichu",
+        "name": "Raichu",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "farigiraf",
+        "name": "Farigiraf",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "ryan kenrick chua",
+    "playerDisplayName": "Ryan Kenrick Chua",
+    "country": "PH",
+    "placing": 38,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "hisuian-arcanine",
+        "name": "Hisuian Arcanine",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "raichu",
+        "name": "Raichu",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "farigiraf",
+        "name": "Farigiraf",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "kota kawabe",
+    "playerDisplayName": "Kota Kawabe",
+    "country": "JP",
+    "placing": 39,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "delphox",
+        "name": "Delphox",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "caelan brown",
+    "playerDisplayName": "Caelan Brown",
+    "country": "US",
+    "placing": 40,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "dragonite",
+        "name": "Dragonite",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "alolan-ninetales",
+        "name": "Alolan Ninetales",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "swampert",
+        "name": "Swampert",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "gengar",
+        "name": "Gengar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "naoto mizobuchi",
+    "playerDisplayName": "Naoto Mizobuchi",
+    "country": "JP",
+    "placing": 41,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "aerodactyl",
+        "name": "Aerodactyl",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "adrien hurley",
+    "playerDisplayName": "Adrien Hurley",
+    "country": "US",
+    "placing": 42,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "aerodactyl",
+        "name": "Aerodactyl",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "caleb wijesinha",
+    "playerDisplayName": "Caleb Wijesinha",
+    "country": "AU",
+    "placing": 43,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sinistcha",
+        "name": "Sinistcha",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "delphox",
+        "name": "Delphox",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "louis markl",
+    "playerDisplayName": "Louis Markl",
+    "country": "DE",
+    "placing": 44,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sinistcha",
+        "name": "Sinistcha",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "yuya tada",
+    "playerDisplayName": "Yuya Tada",
+    "country": "JP",
+    "placing": 45,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "markus hamann",
+    "playerDisplayName": "Markus Hamann",
+    "country": "DE",
+    "placing": 46,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "hisuian-arcanine",
+        "name": "Hisuian Arcanine",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "raichu",
+        "name": "Raichu",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "hirofumi kimura",
+    "playerDisplayName": "Hirofumi Kimura",
+    "country": "JP",
+    "placing": 47,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sinistcha",
+        "name": "Sinistcha",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "blastoise",
+        "name": "Blastoise",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "delphox",
+        "name": "Delphox",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "behzad muntazir",
+    "playerDisplayName": "Behzad Muntazir",
+    "country": "US",
+    "placing": 48,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "farigiraf",
+        "name": "Farigiraf",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "torkoal",
+        "name": "Torkoal",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "dorian quiñonez",
+    "playerDisplayName": "Dorian Quiñonez",
+    "country": "PE",
+    "placing": 49,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "dragonite",
+        "name": "Dragonite",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "alolan-ninetales",
+        "name": "Alolan Ninetales",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "gengar",
+        "name": "Gengar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "tom winter",
+    "playerDisplayName": "Tom Winter",
+    "country": "GB",
+    "placing": 50,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sneasler",
+        "name": "Sneasler",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "brandon davis",
+    "playerDisplayName": "Brandon Davis",
+    "country": "US",
+    "placing": 51,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "abomasnow",
+        "name": "Abomasnow",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "maushold",
+        "name": "Maushold",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "farigiraf",
+        "name": "Farigiraf",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "camerupt",
+        "name": "Camerupt",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "nils dunlop",
+    "playerDisplayName": "Nils Dunlop",
+    "country": "SE",
+    "placing": 52,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "mudsdale",
+        "name": "Mudsdale",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "farigiraf",
+        "name": "Farigiraf",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "pok yin evan choi",
+    "playerDisplayName": "Pok Yin Evan Choi",
+    "country": "HK",
+    "placing": 53,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "aerodactyl",
+        "name": "Aerodactyl",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "farigiraf",
+        "name": "Farigiraf",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "joji kaieda",
+    "playerDisplayName": "Joji Kaieda",
+    "country": "AU",
+    "placing": 54,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "whimsicott",
+        "name": "Whimsicott",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "garchomp",
+        "name": "Garchomp",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "enrique grimaldo",
+    "playerDisplayName": "Enrique Grimaldo",
+    "country": "US",
+    "placing": 55,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "sinistcha",
+        "name": "Sinistcha",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "archaludon",
+        "name": "Archaludon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "eternal-flower-floette",
+        "name": "Eternal Flower Floette",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "pelipper",
+        "name": "Pelipper",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "incineroar",
+        "name": "Incineroar",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "stefano de maria",
+    "playerDisplayName": "Stefano De Maria",
+    "country": "IT",
+    "placing": 56,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "charizard",
+        "name": "Charizard",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "grimmsnarl",
+        "name": "Grimmsnarl",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "venusaur",
+        "name": "Venusaur",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "swampert",
+        "name": "Swampert",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "archaludon",
+        "name": "Archaludon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "pelipper",
+        "name": "Pelipper",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  },
+  {
+    "tournamentId": "437",
+    "tournamentName": "World Championships 2026",
+    "tournamentCategory": "major",
+    "date": "2026-08-15",
+    "player": "jannik koch",
+    "playerDisplayName": "Jannik Koch",
+    "country": "DE",
+    "placing": 57,
+    "record": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 0
+    },
+    "pokemon": [
+      {
+        "id": "sylveon",
+        "name": "Sylveon",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "hisuian-arcanine",
+        "name": "Hisuian Arcanine",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "kingambit",
+        "name": "Kingambit",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "raichu",
+        "name": "Raichu",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "basculegion",
+        "name": "Basculegion",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      },
+      {
+        "id": "staraptor",
+        "name": "Staraptor",
+        "item": null,
+        "ability": null,
+        "nature": null,
+        "moves": []
+      }
+    ]
+  }
+]

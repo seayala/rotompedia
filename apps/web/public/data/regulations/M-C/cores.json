@@ -1,0 +1,392 @@
+[
+  {
+    "pokemon": [
+      "Sneasler",
+      "Incineroar",
+      "Delphox",
+      "Kingambit",
+      "Eternal Flower Floette",
+      "Sinistcha"
+    ],
+    "uses": 31,
+    "usage": 2.93,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Golisopod",
+      "Female Basculegion",
+      "Sneasler",
+      "Raichu",
+      "Archaludon",
+      "Pelipper"
+    ],
+    "uses": 27,
+    "usage": 2.55,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Pelipper",
+      "Archaludon",
+      "Grimmsnarl",
+      "Charizard",
+      "Garchomp",
+      "Venusaur"
+    ],
+    "uses": 27,
+    "usage": 2.55,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Sylveon",
+      "Aerodactyl",
+      "Farigiraf",
+      "Garchomp",
+      "Kingambit",
+      "Charizard"
+    ],
+    "uses": 27,
+    "usage": 2.55,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Raichu",
+      "Rillaboom",
+      "Staraptor",
+      "Primarina",
+      "Gholdengo",
+      "Hisuian Arcanine"
+    ],
+    "uses": 26,
+    "usage": 2.46,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Sylveon",
+      "Toxapex",
+      "Incineroar",
+      "Venusaur",
+      "Charizard",
+      "Garchomp"
+    ],
+    "uses": 23,
+    "usage": 2.17,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Garchomp",
+      "Basculegion",
+      "Sneasler",
+      "Kingambit",
+      "Charizard",
+      "Whimsicott"
+    ],
+    "uses": 19,
+    "usage": 1.8,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Basculegion",
+      "Eternal Flower Floette",
+      "Incineroar",
+      "Raichu",
+      "Rillaboom",
+      "Volcarona"
+    ],
+    "uses": 18,
+    "usage": 1.7,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Basculegion",
+      "Eternal Flower Floette",
+      "Salamence",
+      "Sneasler",
+      "Incineroar",
+      "Rillaboom"
+    ],
+    "uses": 18,
+    "usage": 1.7,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Tyranitar",
+      "Excadrill",
+      "Milotic",
+      "Sinistcha",
+      "Staraptor",
+      "Gholdengo"
+    ],
+    "uses": 18,
+    "usage": 1.7,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Sylveon",
+      "Hisuian Arcanine",
+      "Gholdengo",
+      "Raichu",
+      "Rillaboom",
+      "Staraptor"
+    ],
+    "uses": 17,
+    "usage": 1.61,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Eternal Flower Floette",
+      "Sneasler",
+      "Rillaboom",
+      "Kingambit",
+      "Basculegion",
+      "Salamence"
+    ],
+    "uses": 13,
+    "usage": 1.23,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Charizard",
+      "Eternal Flower Floette",
+      "Basculegion",
+      "Whimsicott",
+      "Kingambit",
+      "Garchomp"
+    ],
+    "uses": 11,
+    "usage": 1.04,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Froslass",
+      "Sneasler",
+      "Kingambit",
+      "Raichu",
+      "Rillaboom",
+      "Hisuian Arcanine"
+    ],
+    "uses": 11,
+    "usage": 1.04,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Garchomp",
+      "Sneasler",
+      "Eternal Flower Floette",
+      "Incineroar",
+      "Rillaboom",
+      "Kingambit"
+    ],
+    "uses": 11,
+    "usage": 1.04,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Hisuian Arcanine",
+      "Staraptor",
+      "Milotic",
+      "Raichu",
+      "Rillaboom",
+      "Gholdengo"
+    ],
+    "uses": 11,
+    "usage": 1.04,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Gholdengo",
+      "Dragonite",
+      "Eternal Flower Floette",
+      "Sneasler",
+      "Rillaboom",
+      "Incineroar"
+    ],
+    "uses": 10,
+    "usage": 0.95,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Sneasler",
+      "Tyranitar",
+      "Indeedee",
+      "Excadrill",
+      "Salamence",
+      "Corviknight"
+    ],
+    "uses": 10,
+    "usage": 0.95,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Farigiraf",
+      "Golisopod",
+      "Grimmsnarl",
+      "Archaludon",
+      "Charizard",
+      "Politoed"
+    ],
+    "uses": 9,
+    "usage": 0.85,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Rillaboom",
+      "Garchomp",
+      "Volcarona",
+      "Incineroar",
+      "Raichu",
+      "Basculegion"
+    ],
+    "uses": 9,
+    "usage": 0.85,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Rillaboom",
+      "Raichu",
+      "Gholdengo",
+      "Milotic",
+      "Ceruledge",
+      "Staraptor"
+    ],
+    "uses": 9,
+    "usage": 0.85,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Salamence",
+      "Whimsicott",
+      "Charizard",
+      "Kingambit",
+      "Sneasler",
+      "Basculegion"
+    ],
+    "uses": 9,
+    "usage": 0.85,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Farigiraf",
+      "Incineroar",
+      "Charizard",
+      "Sylveon",
+      "Venusaur",
+      "Garchomp"
+    ],
+    "uses": 8,
+    "usage": 0.76,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Garchomp",
+      "Rillaboom",
+      "Volcarona",
+      "Kingambit",
+      "Salamence",
+      "Glimmora"
+    ],
+    "uses": 8,
+    "usage": 0.76,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Grimmsnarl",
+      "Pelipper",
+      "Venusaur",
+      "Archaludon",
+      "Charizard",
+      "Swampert"
+    ],
+    "uses": 8,
+    "usage": 0.76,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Basculegion",
+      "Sneasler",
+      "Kingambit",
+      "Froslass",
+      "Incineroar",
+      "Dragonite"
+    ],
+    "uses": 7,
+    "usage": 0.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Dragonite",
+      "Rillaboom",
+      "Incineroar",
+      "Sneasler",
+      "Eternal Flower Floette",
+      "Basculegion"
+    ],
+    "uses": 7,
+    "usage": 0.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Hippowdon",
+      "Gengar",
+      "Sneasler",
+      "Rillaboom",
+      "Incineroar",
+      "Kingambit"
+    ],
+    "uses": 7,
+    "usage": 0.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Incineroar",
+      "Rillaboom",
+      "Raichu",
+      "Sylveon",
+      "Farigiraf",
+      "Camerupt"
+    ],
+    "uses": 7,
+    "usage": 0.66,
+    "winRate": null
+  },
+  {
+    "pokemon": [
+      "Salamence",
+      "Raichu",
+      "Hisuian Arcanine",
+      "Kingambit",
+      "Sneasler",
+      "Rillaboom"
+    ],
+    "uses": 7,
+    "usage": 0.66,
+    "winRate": null
+  }
+]
