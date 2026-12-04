@@ -1,1 +1,3708 @@
-[]
+[
+  {
+    "id": "rillaboom",
+    "name": "Rillaboom",
+    "usage": 40,
+    "winRate": 50.657,
+    "record": {
+      "wins": 2120,
+      "losses": 2065
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Fake Out",
+        "usage": 57.499
+      },
+      {
+        "name": "Grassy Glide",
+        "usage": 41.961
+      },
+      {
+        "name": "Wood Hammer",
+        "usage": 38.471
+      },
+      {
+        "name": "High Horsepower",
+        "usage": 20.565
+      },
+      {
+        "name": "U-turn",
+        "usage": 16.244
+      },
+      {
+        "name": "Knock Off",
+        "usage": 0.956
+      },
+      {
+        "name": "Protect",
+        "usage": 0.872
+      },
+      {
+        "name": "Struggle",
+        "usage": 0.332
+      },
+      {
+        "name": "Drum Beating",
+        "usage": 0.332
+      },
+      {
+        "name": "Stomping Tantrum",
+        "usage": 0.208
+      }
+    ],
+    "items": [
+      {
+        "name": "Rocky Helmet",
+        "usage": 37.344
+      },
+      {
+        "name": "Life Orb",
+        "usage": 34.44
+      },
+      {
+        "name": "Assault Vest",
+        "usage": 7.884
+      },
+      {
+        "name": "Grassy Seed",
+        "usage": 6.224
+      },
+      {
+        "name": "Eject Button",
+        "usage": 4.979
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 3.734
+      },
+      {
+        "name": "Occa Berry",
+        "usage": 2.905
+      },
+      {
+        "name": "Leftovers",
+        "usage": 1.245
+      },
+      {
+        "name": "Mirror Herb",
+        "usage": 0.415
+      },
+      {
+        "name": "Toxic Orb",
+        "usage": 0.415
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Grassy Surge",
+        "usage": 99.591
+      },
+      {
+        "name": "Overgrow",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Heatran",
+        "usage": 46.404
+      },
+      {
+        "name": "Sneasler",
+        "usage": 36.32
+      },
+      {
+        "name": "Whimsicott",
+        "usage": 26.953
+      },
+      {
+        "name": "Regidrago",
+        "usage": 23.751
+      },
+      {
+        "name": "Gholdengo",
+        "usage": 21.505
+      },
+      {
+        "name": "Incineroar",
+        "usage": 20.382
+      }
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 90,
+      "spa": 60,
+      "spd": 70,
+      "spe": 85,
+      "bst": 530
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Ice (2x)",
+        "Poison (2x)",
+        "Flying (2x)",
+        "Bug (2x)"
+      ],
+      "resists": [
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Grass (1/2x)",
+        "Ground (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "sneasler",
+    "name": "Sneasler",
+    "usage": 31,
+    "winRate": 51.933,
+    "record": {
+      "wins": 1666,
+      "losses": 1542
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Close Combat",
+        "usage": 53.032
+      },
+      {
+        "name": "Fake Out",
+        "usage": 40.855
+      },
+      {
+        "name": "Dire Claw",
+        "usage": 39.016
+      },
+      {
+        "name": "Protect",
+        "usage": 31.014
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 4.871
+      },
+      {
+        "name": "Gunk Shot",
+        "usage": 4.374
+      },
+      {
+        "name": "Poison Jab",
+        "usage": 3.032
+      },
+      {
+        "name": "Throat Chop",
+        "usage": 2.386
+      },
+      {
+        "name": "Rock Tomb",
+        "usage": 2.087
+      },
+      {
+        "name": "Acrobatics",
+        "usage": 1.938
+      }
+    ],
+    "items": [
+      {
+        "name": "White Herb",
+        "usage": 53.058
+      },
+      {
+        "name": "Psychic Seed",
+        "usage": 20.254
+      },
+      {
+        "name": "Grassy Seed",
+        "usage": 16.6
+      },
+      {
+        "name": "Rocky Helmet",
+        "usage": 3.098
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 2.701
+      },
+      {
+        "name": "Electric Seed",
+        "usage": 1.906
+      },
+      {
+        "name": "Normal Gem",
+        "usage": 1.033
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.397
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.318
+      },
+      {
+        "name": "Air Balloon",
+        "usage": 0.238
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Poison Touch",
+        "usage": 45
+      },
+      {
+        "name": "Unburden",
+        "usage": 0
+      },
+      {
+        "name": "Pickpocket",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Rillaboom",
+        "usage": 47.382
+      },
+      {
+        "name": "Regidrago",
+        "usage": 43.766
+      },
+      {
+        "name": "Whimsicott",
+        "usage": 42.83
+      },
+      {
+        "name": "Basculegion",
+        "usage": 35.848
+      },
+      {
+        "name": "Gholdengo",
+        "usage": 32.325
+      },
+      {
+        "name": "Heatran",
+        "usage": 28.741
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120,
+      "bst": 510
+    },
+    "matchups": {
+      "weakTo": [
+        "Psychic (4x)",
+        "Ground (2x)",
+        "Flying (2x)"
+      ],
+      "resists": [
+        "Bug (1/4x)",
+        "Grass (1/2x)",
+        "Fighting (1/2x)",
+        "Poison (1/2x)",
+        "Rock (1/2x)",
+        "Dark (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "whimsicott",
+    "name": "Whimsicott",
+    "usage": 30,
+    "winRate": 52.061,
+    "record": {
+      "wins": 1642,
+      "losses": 1512
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Tailwind",
+        "usage": 78.93
+      },
+      {
+        "name": "Moonblast",
+        "usage": 64.384
+      },
+      {
+        "name": "Protect",
+        "usage": 38.938
+      },
+      {
+        "name": "Encore",
+        "usage": 26.378
+      },
+      {
+        "name": "Beat Up",
+        "usage": 5.592
+      },
+      {
+        "name": "Charm",
+        "usage": 2.472
+      },
+      {
+        "name": "Fake Tears",
+        "usage": 1.985
+      },
+      {
+        "name": "Helping Hand",
+        "usage": 1.783
+      },
+      {
+        "name": "Sunny Day",
+        "usage": 1.499
+      },
+      {
+        "name": "Worry Seed",
+        "usage": 1.337
+      }
+    ],
+    "items": [
+      {
+        "name": "Focus Sash",
+        "usage": 96.466
+      },
+      {
+        "name": "Occa Berry",
+        "usage": 1.433
+      },
+      {
+        "name": "Eject Button",
+        "usage": 0.382
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.382
+      },
+      {
+        "name": "Mental Herb",
+        "usage": 0.287
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.287
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.191
+      },
+      {
+        "name": "Choice Specs",
+        "usage": 0.191
+      },
+      {
+        "name": "Toxic Orb",
+        "usage": 0.096
+      },
+      {
+        "name": "Rocky Helmet",
+        "usage": 0.096
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Prankster",
+        "usage": 0
+      },
+      {
+        "name": "Infiltrator",
+        "usage": 0
+      },
+      {
+        "name": "Chlorophyll",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Regidrago",
+        "usage": 64.141
+      },
+      {
+        "name": "Gholdengo",
+        "usage": 45.117
+      },
+      {
+        "name": "Sneasler",
+        "usage": 43.564
+      },
+      {
+        "name": "Rillaboom",
+        "usage": 35.764
+      },
+      {
+        "name": "Basculegion",
+        "usage": 34.686
+      },
+      {
+        "name": "Charizard",
+        "usage": 29.169
+      }
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 67,
+      "def": 85,
+      "spa": 77,
+      "spd": 75,
+      "spe": 116,
+      "bst": 480
+    },
+    "matchups": {
+      "weakTo": [
+        "Poison (4x)",
+        "Fire (2x)",
+        "Ice (2x)",
+        "Flying (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Grass (1/2x)",
+        "Fighting (1/2x)",
+        "Ground (1/2x)",
+        "Dark (1/2x)"
+      ],
+      "immuneTo": [
+        "Dragon (0x)"
+      ]
+    }
+  },
+  {
+    "id": "regidrago",
+    "name": "Regidrago",
+    "usage": 27,
+    "winRate": 55,
+    "record": {
+      "wins": 1562,
+      "losses": 1278
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Dragon Energy",
+        "usage": 67.325
+      },
+      {
+        "name": "Protect",
+        "usage": 39.292
+      },
+      {
+        "name": "Draco Meteor",
+        "usage": 30.377
+      },
+      {
+        "name": "Earth Power",
+        "usage": 22.518
+      },
+      {
+        "name": "Dragon Pulse",
+        "usage": 1.287
+      },
+      {
+        "name": "Ancient Power",
+        "usage": 0.597
+      },
+      {
+        "name": "Explosion",
+        "usage": 0.23
+      },
+      {
+        "name": "Struggle",
+        "usage": 0.138
+      },
+      {
+        "name": "Hyper Beam",
+        "usage": 0.092
+      },
+      {
+        "name": "Dragon Cheer",
+        "usage": 0.046
+      }
+    ],
+    "items": [
+      {
+        "name": "Life Orb",
+        "usage": 98.376
+      },
+      {
+        "name": "Dragon Fang",
+        "usage": 0.508
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.305
+      },
+      {
+        "name": "Choice Specs",
+        "usage": 0.305
+      },
+      {
+        "name": "Leftovers",
+        "usage": 0.203
+      },
+      {
+        "name": "Flame Orb",
+        "usage": 0.102
+      },
+      {
+        "name": "Mirror Herb",
+        "usage": 0.102
+      },
+      {
+        "name": "Roseli Berry",
+        "usage": 0.102
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Trace",
+        "usage": 82.759
+      },
+      {
+        "name": "Hospitality",
+        "usage": 17.241
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Whimsicott",
+        "usage": 71.232
+      },
+      {
+        "name": "Sneasler",
+        "usage": 49.437
+      },
+      {
+        "name": "Gholdengo",
+        "usage": 47.007
+      },
+      {
+        "name": "Rillaboom",
+        "usage": 35
+      },
+      {
+        "name": "Basculegion",
+        "usage": 34.014
+      },
+      {
+        "name": "Charizard",
+        "usage": 26.725
+      }
+    ],
+    "baseStats": {
+      "hp": 200,
+      "atk": 100,
+      "def": 50,
+      "spa": 100,
+      "spd": 50,
+      "spe": 80,
+      "bst": 580
+    },
+    "matchups": {
+      "weakTo": [
+        "Ice (2x)",
+        "Dragon (2x)",
+        "Fairy (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Grass (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "heatran",
+    "name": "Heatran",
+    "usage": 27,
+    "winRate": 49.23,
+    "record": {
+      "wins": 1407,
+      "losses": 1451
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Heat Wave",
+        "usage": 48.144
+      },
+      {
+        "name": "Protect",
+        "usage": 41.581
+      },
+      {
+        "name": "Earth Power",
+        "usage": 31.038
+      },
+      {
+        "name": "Flash Cannon",
+        "usage": 18.128
+      },
+      {
+        "name": "Magma Storm",
+        "usage": 5.379
+      },
+      {
+        "name": "Substitute",
+        "usage": 3.12
+      },
+      {
+        "name": "Body Press",
+        "usage": 2.636
+      },
+      {
+        "name": "Power Gem",
+        "usage": 2.152
+      },
+      {
+        "name": "Heavy Slam",
+        "usage": 1.829
+      },
+      {
+        "name": "Flamethrower",
+        "usage": 1.183
+      }
+    ],
+    "items": [
+      {
+        "name": "Heatranite",
+        "usage": 59.37
+      },
+      {
+        "name": "Life Orb",
+        "usage": 15.913
+      },
+      {
+        "name": "Leftovers",
+        "usage": 12.439
+      },
+      {
+        "name": "Shuca Berry",
+        "usage": 7.674
+      },
+      {
+        "name": "Air Balloon",
+        "usage": 3.231
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 0.323
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 0.242
+      },
+      {
+        "name": "Grassy Seed",
+        "usage": 0.242
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.242
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.162
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Water Compaction",
+        "usage": 73.481
+      },
+      {
+        "name": "Hospitality",
+        "usage": 13.812
+      },
+      {
+        "name": "Flash Fire",
+        "usage": 6.077
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Rillaboom",
+        "usage": 67.95
+      },
+      {
+        "name": "Sneasler",
+        "usage": 32.26
+      },
+      {
+        "name": "Froslass",
+        "usage": 27.292
+      },
+      {
+        "name": "Whimsicott",
+        "usage": 23.303
+      },
+      {
+        "name": "Regieleki",
+        "usage": 23.163
+      },
+      {
+        "name": "Primarina",
+        "usage": 20.399
+      }
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 90,
+      "def": 106,
+      "spa": 130,
+      "spd": 106,
+      "spe": 77,
+      "bst": 600
+    },
+    "matchups": {
+      "weakTo": [
+        "Ground (4x)",
+        "Water (2x)",
+        "Fighting (2x)"
+      ],
+      "resists": [
+        "Grass (1/4x)",
+        "Ice (1/4x)",
+        "Bug (1/4x)",
+        "Steel (1/4x)",
+        "Fairy (1/4x)",
+        "Normal (1/2x)",
+        "Flying (1/2x)",
+        "Psychic (1/2x)",
+        "Dragon (1/2x)"
+      ],
+      "immuneTo": [
+        "Poison (0x)"
+      ]
+    }
+  },
+  {
+    "id": "gholdengo",
+    "name": "Gholdengo",
+    "usage": 22,
+    "winRate": 50.15,
+    "record": {
+      "wins": 1168,
+      "losses": 1161
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Make It Rain",
+        "usage": 45.455
+      },
+      {
+        "name": "Shadow Ball",
+        "usage": 31.34
+      },
+      {
+        "name": "Protect",
+        "usage": 12.121
+      },
+      {
+        "name": "Nasty Plot",
+        "usage": 10.526
+      },
+      {
+        "name": "Power Gem",
+        "usage": 9.091
+      },
+      {
+        "name": "Thunderbolt",
+        "usage": 6.938
+      },
+      {
+        "name": "Trick",
+        "usage": 1.515
+      },
+      {
+        "name": "Dazzling Gleam",
+        "usage": 0.399
+      },
+      {
+        "name": "Struggle",
+        "usage": 0.319
+      },
+      {
+        "name": "Psychic",
+        "usage": 0.319
+      }
+    ],
+    "items": [
+      {
+        "name": "Life Orb",
+        "usage": 76.95
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 9.929
+      },
+      {
+        "name": "Choice Specs",
+        "usage": 5.674
+      },
+      {
+        "name": "Leftovers",
+        "usage": 1.418
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 1.064
+      },
+      {
+        "name": "Black Glasses",
+        "usage": 0.709
+      },
+      {
+        "name": "Grassy Seed",
+        "usage": 0.709
+      },
+      {
+        "name": "Colbur Berry",
+        "usage": 0.709
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 0.355
+      },
+      {
+        "name": "Assault Vest",
+        "usage": 0.355
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Good as Gold",
+        "usage": 82.857
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Whimsicott",
+        "usage": 61.099
+      },
+      {
+        "name": "Regidrago",
+        "usage": 57.321
+      },
+      {
+        "name": "Charizard",
+        "usage": 45.513
+      },
+      {
+        "name": "Sneasler",
+        "usage": 44.526
+      },
+      {
+        "name": "Rillaboom",
+        "usage": 38.643
+      },
+      {
+        "name": "Basculegion",
+        "usage": 33.705
+      }
+    ],
+    "baseStats": {
+      "hp": 87,
+      "atk": 60,
+      "def": 95,
+      "spa": 133,
+      "spd": 91,
+      "spe": 84,
+      "bst": 550
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Ground (2x)",
+        "Ghost (2x)",
+        "Dark (2x)"
+      ],
+      "resists": [
+        "Bug (1/4x)",
+        "Grass (1/2x)",
+        "Ice (1/2x)",
+        "Flying (1/2x)",
+        "Psychic (1/2x)",
+        "Rock (1/2x)",
+        "Dragon (1/2x)",
+        "Steel (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": [
+        "Normal (0x)",
+        "Fighting (0x)",
+        "Poison (0x)"
+      ]
+    }
+  },
+  {
+    "id": "basculegion",
+    "name": "Basculegion",
+    "usage": 18,
+    "winRate": 52.618,
+    "record": {
+      "wins": 1015,
+      "losses": 914
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Last Respects",
+        "usage": 39.754
+      },
+      {
+        "name": "Aqua Jet",
+        "usage": 28.443
+      },
+      {
+        "name": "Wave Crash",
+        "usage": 27.212
+      },
+      {
+        "name": "Protect",
+        "usage": 11.422
+      },
+      {
+        "name": "Flip Turn",
+        "usage": 9.295
+      },
+      {
+        "name": "Liquidation",
+        "usage": 3.807
+      },
+      {
+        "name": "Psychic Fangs",
+        "usage": 0.448
+      },
+      {
+        "name": "Soak",
+        "usage": 0.448
+      },
+      {
+        "name": "Waterfall",
+        "usage": 0.224
+      },
+      {
+        "name": "Crunch",
+        "usage": 0.224
+      }
+    ],
+    "items": [
+      {
+        "name": "Life Orb",
+        "usage": 51.875
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 25
+      },
+      {
+        "name": "Rocky Helmet",
+        "usage": 12.5
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 3.75
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 3.125
+      },
+      {
+        "name": "Rindo Berry",
+        "usage": 1.25
+      },
+      {
+        "name": "Choice Band",
+        "usage": 0.625
+      },
+      {
+        "name": "Mystic Water",
+        "usage": 0.625
+      },
+      {
+        "name": "Assault Vest",
+        "usage": 0.625
+      },
+      {
+        "name": "Colbur Berry",
+        "usage": 0.625
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Mold Breaker",
+        "usage": 50
+      },
+      {
+        "name": "Swift Swim",
+        "usage": 0
+      },
+      {
+        "name": "Adaptability",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Sneasler",
+        "usage": 59.616
+      },
+      {
+        "name": "Whimsicott",
+        "usage": 56.713
+      },
+      {
+        "name": "Regidrago",
+        "usage": 50.078
+      },
+      {
+        "name": "Rillaboom",
+        "usage": 42.976
+      },
+      {
+        "name": "Gholdengo",
+        "usage": 40.695
+      },
+      {
+        "name": "Heatran",
+        "usage": 25.454
+      }
+    ],
+    "baseStats": {
+      "hp": 120,
+      "atk": 112,
+      "def": 65,
+      "spa": 80,
+      "spd": 75,
+      "spe": 78,
+      "bst": 530
+    },
+    "matchups": {
+      "weakTo": [
+        "Electric (2x)",
+        "Grass (2x)",
+        "Ghost (2x)",
+        "Dark (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Ice (1/2x)",
+        "Poison (1/2x)",
+        "Bug (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": [
+        "Normal (0x)",
+        "Fighting (0x)"
+      ]
+    }
+  },
+  {
+    "id": "incineroar",
+    "name": "Incineroar",
+    "usage": 17,
+    "winRate": 48.282,
+    "record": {
+      "wins": 885,
+      "losses": 948
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Fake Out",
+        "usage": 62.347
+      },
+      {
+        "name": "Parting Shot",
+        "usage": 36.512
+      },
+      {
+        "name": "Flare Blitz",
+        "usage": 35.289
+      },
+      {
+        "name": "Darkest Lariat",
+        "usage": 14.181
+      },
+      {
+        "name": "Protect",
+        "usage": 10.35
+      },
+      {
+        "name": "Throat Chop",
+        "usage": 8.313
+      },
+      {
+        "name": "Snarl",
+        "usage": 4.238
+      },
+      {
+        "name": "Close Combat",
+        "usage": 1.874
+      },
+      {
+        "name": "Helping Hand",
+        "usage": 1.63
+      },
+      {
+        "name": "Will-O-Wisp",
+        "usage": 0.733
+      }
+    ],
+    "items": [
+      {
+        "name": "Sitrus Berry",
+        "usage": 58.47
+      },
+      {
+        "name": "Air Balloon",
+        "usage": 19.672
+      },
+      {
+        "name": "Mirror Herb",
+        "usage": 7.104
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 3.097
+      },
+      {
+        "name": "Rocky Helmet",
+        "usage": 2.732
+      },
+      {
+        "name": "White Herb",
+        "usage": 2.186
+      },
+      {
+        "name": "Leftovers",
+        "usage": 2.004
+      },
+      {
+        "name": "Life Orb",
+        "usage": 1.639
+      },
+      {
+        "name": "Passho Berry",
+        "usage": 1.093
+      },
+      {
+        "name": "Shuca Berry",
+        "usage": 0.546
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Intimidate",
+        "usage": 99.264
+      },
+      {
+        "name": "Blaze",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Rillaboom",
+        "usage": 46.536
+      },
+      {
+        "name": "Garchomp",
+        "usage": 21.386
+      },
+      {
+        "name": "Regidrago",
+        "usage": 18.167
+      },
+      {
+        "name": "Gengar",
+        "usage": 18.058
+      },
+      {
+        "name": "Whimsicott",
+        "usage": 17.021
+      },
+      {
+        "name": "Regieleki",
+        "usage": 16.967
+      }
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60,
+      "bst": 530
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (2x)",
+        "Fighting (2x)",
+        "Ground (2x)",
+        "Rock (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Grass (1/2x)",
+        "Ice (1/2x)",
+        "Ghost (1/2x)",
+        "Dark (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": [
+        "Psychic (0x)"
+      ]
+    }
+  },
+  {
+    "id": "regieleki",
+    "name": "Regieleki",
+    "usage": 16,
+    "winRate": 52.547,
+    "record": {
+      "wins": 887,
+      "losses": 801
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Electroweb",
+        "usage": 45.894
+      },
+      {
+        "name": "Thunderbolt",
+        "usage": 34.589
+      },
+      {
+        "name": "Volt Switch",
+        "usage": 24.541
+      },
+      {
+        "name": "Protect",
+        "usage": 23.671
+      },
+      {
+        "name": "Rising Voltage",
+        "usage": 6.184
+      },
+      {
+        "name": "Thunder Cage",
+        "usage": 3.478
+      },
+      {
+        "name": "Light Screen",
+        "usage": 2.512
+      },
+      {
+        "name": "Explosion",
+        "usage": 2.415
+      },
+      {
+        "name": "Reflect",
+        "usage": 2.319
+      },
+      {
+        "name": "Electro Ball",
+        "usage": 1.449
+      }
+    ],
+    "items": [
+      {
+        "name": "Focus Sash",
+        "usage": 59.447
+      },
+      {
+        "name": "Life Orb",
+        "usage": 25.346
+      },
+      {
+        "name": "Air Balloon",
+        "usage": 5.069
+      },
+      {
+        "name": "Normal Gem",
+        "usage": 3.687
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 3.687
+      },
+      {
+        "name": "Choice Specs",
+        "usage": 1.382
+      },
+      {
+        "name": "Grassy Seed",
+        "usage": 0.461
+      },
+      {
+        "name": "Magnet",
+        "usage": 0.461
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.461
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Trace",
+        "usage": 66.667
+      },
+      {
+        "name": "Psychic Surge",
+        "usage": 16.667
+      },
+      {
+        "name": "Hospitality",
+        "usage": 16.667
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Rillaboom",
+        "usage": 43.661
+      },
+      {
+        "name": "Heatran",
+        "usage": 39.218
+      },
+      {
+        "name": "Froslass",
+        "usage": 32.583
+      },
+      {
+        "name": "Sneasler",
+        "usage": 20.557
+      },
+      {
+        "name": "Regidrago",
+        "usage": 19.194
+      },
+      {
+        "name": "Incineroar",
+        "usage": 18.424
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 50,
+      "spa": 100,
+      "spd": 50,
+      "spe": 200,
+      "bst": 580
+    },
+    "matchups": {
+      "weakTo": [
+        "Ground (2x)"
+      ],
+      "resists": [
+        "Electric (1/2x)",
+        "Flying (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "garchomp",
+    "name": "Garchomp",
+    "usage": 15,
+    "winRate": 48.367,
+    "record": {
+      "wins": 785,
+      "losses": 838
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Protect",
+        "usage": 26.897
+      },
+      {
+        "name": "Dragon Claw",
+        "usage": 21.793
+      },
+      {
+        "name": "Earthquake",
+        "usage": 18.483
+      },
+      {
+        "name": "Stomping Tantrum",
+        "usage": 17.241
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 15.172
+      },
+      {
+        "name": "Earth Power",
+        "usage": 14.345
+      },
+      {
+        "name": "Draco Meteor",
+        "usage": 6.759
+      },
+      {
+        "name": "Dragon Pulse",
+        "usage": 5.655
+      },
+      {
+        "name": "Power Gem",
+        "usage": 4.966
+      },
+      {
+        "name": "Flamethrower",
+        "usage": 2.069
+      }
+    ],
+    "items": [
+      {
+        "name": "Life Orb",
+        "usage": 49.371
+      },
+      {
+        "name": "Garchompite Z",
+        "usage": 41.509
+      },
+      {
+        "name": "Garchompite",
+        "usage": 4.088
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 1.258
+      },
+      {
+        "name": "Rocky Helmet",
+        "usage": 1.258
+      },
+      {
+        "name": "Yache Berry",
+        "usage": 0.629
+      },
+      {
+        "name": "Choice Band",
+        "usage": 0.314
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 0.314
+      },
+      {
+        "name": "Leftovers",
+        "usage": 0.314
+      },
+      {
+        "name": "Haban Berry",
+        "usage": 0.314
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Rough Skin",
+        "usage": 96.07
+      },
+      {
+        "name": "Sand Veil",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Archaludon",
+        "usage": 36.599
+      },
+      {
+        "name": "Charizard",
+        "usage": 35.86
+      },
+      {
+        "name": "Rillaboom",
+        "usage": 32.964
+      },
+      {
+        "name": "Gholdengo",
+        "usage": 32.409
+      },
+      {
+        "name": "Pelipper",
+        "usage": 30.622
+      },
+      {
+        "name": "Grimmsnarl",
+        "usage": 29.02
+      }
+    ],
+    "baseStats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102,
+      "bst": 600
+    },
+    "matchups": {
+      "weakTo": [
+        "Ice (4x)",
+        "Dragon (2x)",
+        "Fairy (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Poison (1/2x)",
+        "Rock (1/2x)"
+      ],
+      "immuneTo": [
+        "Electric (0x)"
+      ]
+    }
+  },
+  {
+    "id": "archaludon",
+    "name": "Archaludon",
+    "usage": 15,
+    "winRate": 45.709,
+    "record": {
+      "wins": 703,
+      "losses": 835
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Electro Shot",
+        "usage": 45.621
+      },
+      {
+        "name": "Flash Cannon",
+        "usage": 38.782
+      },
+      {
+        "name": "Dragon Pulse",
+        "usage": 35.947
+      },
+      {
+        "name": "Protect",
+        "usage": 35.113
+      },
+      {
+        "name": "Snarl",
+        "usage": 10.676
+      },
+      {
+        "name": "Draco Meteor",
+        "usage": 6.672
+      },
+      {
+        "name": "Aura Sphere",
+        "usage": 2.919
+      },
+      {
+        "name": "Thunderbolt",
+        "usage": 0.751
+      },
+      {
+        "name": "Thunder",
+        "usage": 0.417
+      },
+      {
+        "name": "Dark Pulse",
+        "usage": 0.083
+      }
+    ],
+    "items": [
+      {
+        "name": "Leftovers",
+        "usage": 97.416
+      },
+      {
+        "name": "Assault Vest",
+        "usage": 1.064
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 0.608
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 0.456
+      },
+      {
+        "name": "Weakness Policy",
+        "usage": 0.152
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.152
+      },
+      {
+        "name": "Choice Specs",
+        "usage": 0.152
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Stamina",
+        "usage": 99.324
+      },
+      {
+        "name": "Sturdy",
+        "usage": 0.193
+      },
+      {
+        "name": "Inner Focus",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Pelipper",
+        "usage": 81.599
+      },
+      {
+        "name": "Garchomp",
+        "usage": 38.622
+      },
+      {
+        "name": "Grimmsnarl",
+        "usage": 35.956
+      },
+      {
+        "name": "Charizard",
+        "usage": 32.445
+      },
+      {
+        "name": "Gholdengo",
+        "usage": 28.153
+      },
+      {
+        "name": "Swampert",
+        "usage": 22.107
+      }
+    ],
+    "baseStats": {
+      "hp": 90,
+      "atk": 105,
+      "def": 130,
+      "spa": 125,
+      "spd": 65,
+      "spe": 85,
+      "bst": 600
+    },
+    "matchups": {
+      "weakTo": [
+        "Fighting (2x)",
+        "Ground (2x)"
+      ],
+      "resists": [
+        "Grass (1/4x)",
+        "Normal (1/2x)",
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Flying (1/2x)",
+        "Psychic (1/2x)",
+        "Bug (1/2x)",
+        "Rock (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": [
+        "Poison (0x)"
+      ]
+    }
+  },
+  {
+    "id": "pelipper",
+    "name": "Pelipper",
+    "usage": 14,
+    "winRate": 50.272,
+    "record": {
+      "wins": 740,
+      "losses": 732
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Hurricane",
+        "usage": 41.48
+      },
+      {
+        "name": "Weather Ball",
+        "usage": 30.379
+      },
+      {
+        "name": "Tailwind",
+        "usage": 24.613
+      },
+      {
+        "name": "Wide Guard",
+        "usage": 19.363
+      },
+      {
+        "name": "Protect",
+        "usage": 10.499
+      },
+      {
+        "name": "Helping Hand",
+        "usage": 3.873
+      },
+      {
+        "name": "Muddy Water",
+        "usage": 2.41
+      },
+      {
+        "name": "U-turn",
+        "usage": 1.033
+      },
+      {
+        "name": "Surf",
+        "usage": 0.775
+      },
+      {
+        "name": "Rain Dance",
+        "usage": 0.602
+      }
+    ],
+    "items": [
+      {
+        "name": "Sitrus Berry",
+        "usage": 68.627
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 27.941
+      },
+      {
+        "name": "Eject Button",
+        "usage": 1.716
+      },
+      {
+        "name": "Damp Rock",
+        "usage": 0.98
+      },
+      {
+        "name": "Wacan Berry",
+        "usage": 0.245
+      },
+      {
+        "name": "Leftovers",
+        "usage": 0.245
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.245
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Drizzle",
+        "usage": 98.856
+      },
+      {
+        "name": "Keen Eye",
+        "usage": 0
+      },
+      {
+        "name": "Rain Dish",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Archaludon",
+        "usage": 85.258
+      },
+      {
+        "name": "Grimmsnarl",
+        "usage": 36.209
+      },
+      {
+        "name": "Garchomp",
+        "usage": 33.764
+      },
+      {
+        "name": "Charizard",
+        "usage": 32.745
+      },
+      {
+        "name": "Gholdengo",
+        "usage": 30.367
+      },
+      {
+        "name": "Swampert",
+        "usage": 23.505
+      }
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 100,
+      "spa": 95,
+      "spd": 70,
+      "spe": 65,
+      "bst": 440
+    },
+    "matchups": {
+      "weakTo": [
+        "Electric (4x)",
+        "Rock (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Fighting (1/2x)",
+        "Bug (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": [
+        "Ground (0x)"
+      ]
+    }
+  },
+  {
+    "id": "primarina",
+    "name": "Primarina",
+    "usage": 12,
+    "winRate": 53.79,
+    "record": {
+      "wins": 660,
+      "losses": 567
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Hyper Voice",
+        "usage": 51.484
+      },
+      {
+        "name": "Moonblast",
+        "usage": 43.769
+      },
+      {
+        "name": "Protect",
+        "usage": 35.608
+      },
+      {
+        "name": "Calm Mind",
+        "usage": 18.249
+      },
+      {
+        "name": "Haze",
+        "usage": 5.786
+      },
+      {
+        "name": "Aqua Jet",
+        "usage": 4.451
+      },
+      {
+        "name": "Dazzling Gleam",
+        "usage": 4.006
+      },
+      {
+        "name": "Sparkling Aria",
+        "usage": 1.335
+      },
+      {
+        "name": "Icy Wind",
+        "usage": 1.039
+      },
+      {
+        "name": "Perish Song",
+        "usage": 0.742
+      }
+    ],
+    "items": [
+      {
+        "name": "Leftovers",
+        "usage": 69.382
+      },
+      {
+        "name": "Life Orb",
+        "usage": 16.011
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 10.393
+      },
+      {
+        "name": "Grassy Seed",
+        "usage": 2.247
+      },
+      {
+        "name": "Wacan Berry",
+        "usage": 0.562
+      },
+      {
+        "name": "Kebia Berry",
+        "usage": 0.562
+      },
+      {
+        "name": "Assault Vest",
+        "usage": 0.281
+      },
+      {
+        "name": "Rindo Berry",
+        "usage": 0.281
+      },
+      {
+        "name": "Colbur Berry",
+        "usage": 0.281
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Torrent",
+        "usage": 0
+      },
+      {
+        "name": "Liquid Voice",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Rillaboom",
+        "usage": 60.962
+      },
+      {
+        "name": "Heatran",
+        "usage": 47.514
+      },
+      {
+        "name": "Sneasler",
+        "usage": 31.459
+      },
+      {
+        "name": "Raichu",
+        "usage": 27.384
+      },
+      {
+        "name": "Froslass",
+        "usage": 20.456
+      },
+      {
+        "name": "Regieleki",
+        "usage": 19.56
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 74,
+      "def": 74,
+      "spa": 126,
+      "spd": 116,
+      "spe": 60,
+      "bst": 530
+    },
+    "matchups": {
+      "weakTo": [
+        "Electric (2x)",
+        "Grass (2x)",
+        "Poison (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Ice (1/2x)",
+        "Fighting (1/2x)",
+        "Bug (1/2x)",
+        "Dark (1/2x)"
+      ],
+      "immuneTo": [
+        "Dragon (0x)"
+      ]
+    }
+  },
+  {
+    "id": "farigiraf",
+    "name": "Farigiraf",
+    "usage": 11,
+    "winRate": 53.872,
+    "record": {
+      "wins": 640,
+      "losses": 548
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Trick Room",
+        "usage": 54.769
+      },
+      {
+        "name": "Psychic",
+        "usage": 37.139
+      },
+      {
+        "name": "Helping Hand",
+        "usage": 32.659
+      },
+      {
+        "name": "Protect",
+        "usage": 16.329
+      },
+      {
+        "name": "Thunderbolt",
+        "usage": 10.26
+      },
+      {
+        "name": "Twin Beam",
+        "usage": 6.792
+      },
+      {
+        "name": "Hyper Voice",
+        "usage": 6.647
+      },
+      {
+        "name": "Expanding Force",
+        "usage": 3.613
+      },
+      {
+        "name": "Imprison",
+        "usage": 3.324
+      },
+      {
+        "name": "Ally Switch",
+        "usage": 2.168
+      }
+    ],
+    "items": [
+      {
+        "name": "Sitrus Berry",
+        "usage": 85.635
+      },
+      {
+        "name": "Colbur Berry",
+        "usage": 4.144
+      },
+      {
+        "name": "Leftovers",
+        "usage": 3.315
+      },
+      {
+        "name": "Life Orb",
+        "usage": 2.21
+      },
+      {
+        "name": "Grassy Seed",
+        "usage": 1.934
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 0.829
+      },
+      {
+        "name": "Choice Specs",
+        "usage": 0.552
+      },
+      {
+        "name": "Mental Herb",
+        "usage": 0.276
+      },
+      {
+        "name": "Psychic Seed",
+        "usage": 0.276
+      },
+      {
+        "name": "Air Balloon",
+        "usage": 0.276
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Cud Chew",
+        "usage": 0
+      },
+      {
+        "name": "Armor Tail",
+        "usage": 0
+      },
+      {
+        "name": "Sap Sipper",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Rillaboom",
+        "usage": 41.582
+      },
+      {
+        "name": "Heatran",
+        "usage": 38.889
+      },
+      {
+        "name": "Regidrago",
+        "usage": 24.579
+      },
+      {
+        "name": "Whimsicott",
+        "usage": 23.064
+      },
+      {
+        "name": "Incineroar",
+        "usage": 19.613
+      },
+      {
+        "name": "Primarina",
+        "usage": 19.108
+      }
+    ],
+    "baseStats": {
+      "hp": 120,
+      "atk": 90,
+      "def": 70,
+      "spa": 110,
+      "spd": 70,
+      "spe": 60,
+      "bst": 520
+    },
+    "matchups": {
+      "weakTo": [
+        "Bug (2x)",
+        "Dark (2x)"
+      ],
+      "resists": [
+        "Psychic (1/2x)"
+      ],
+      "immuneTo": [
+        "Ghost (0x)"
+      ]
+    }
+  },
+  {
+    "id": "kingambit",
+    "name": "Kingambit",
+    "usage": 9,
+    "winRate": 51.01,
+    "record": {
+      "wins": 480,
+      "losses": 461
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Sucker Punch",
+        "usage": 59.921
+      },
+      {
+        "name": "Kowtow Cleave",
+        "usage": 49.405
+      },
+      {
+        "name": "Iron Head",
+        "usage": 20.437
+      },
+      {
+        "name": "Protect",
+        "usage": 18.849
+      },
+      {
+        "name": "Swords Dance",
+        "usage": 8.333
+      },
+      {
+        "name": "Low Kick",
+        "usage": 8.333
+      },
+      {
+        "name": "Hyper Voice",
+        "usage": 1.587
+      },
+      {
+        "name": "Bitter Malice",
+        "usage": 0.794
+      },
+      {
+        "name": "Assurance",
+        "usage": 0.595
+      },
+      {
+        "name": "Brick Break",
+        "usage": 0.397
+      }
+    ],
+    "items": [
+      {
+        "name": "Life Orb",
+        "usage": 52.071
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 24.852
+      },
+      {
+        "name": "Rocky Helmet",
+        "usage": 9.467
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 3.55
+      },
+      {
+        "name": "Leftovers",
+        "usage": 2.959
+      },
+      {
+        "name": "Choice Specs",
+        "usage": 2.959
+      },
+      {
+        "name": "Air Balloon",
+        "usage": 1.183
+      },
+      {
+        "name": "Occa Berry",
+        "usage": 0.592
+      },
+      {
+        "name": "Adrenaline Orb",
+        "usage": 0.592
+      },
+      {
+        "name": "Mirror Herb",
+        "usage": 0.592
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Defiant",
+        "usage": 90.323
+      },
+      {
+        "name": "Supreme Overlord",
+        "usage": 0
+      },
+      {
+        "name": "Pressure",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Sneasler",
+        "usage": 34.113
+      },
+      {
+        "name": "Rillaboom",
+        "usage": 32.412
+      },
+      {
+        "name": "Whimsicott",
+        "usage": 28.374
+      },
+      {
+        "name": "Basculegion",
+        "usage": 21.254
+      },
+      {
+        "name": "Heatran",
+        "usage": 20.935
+      },
+      {
+        "name": "Farigiraf",
+        "usage": 19.872
+      }
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50,
+      "bst": 550
+    },
+    "matchups": {
+      "weakTo": [
+        "Fighting (4x)",
+        "Fire (2x)",
+        "Ground (2x)"
+      ],
+      "resists": [
+        "Normal (1/2x)",
+        "Grass (1/2x)",
+        "Ice (1/2x)",
+        "Flying (1/2x)",
+        "Rock (1/2x)",
+        "Ghost (1/2x)",
+        "Dragon (1/2x)",
+        "Dark (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": [
+        "Poison (0x)",
+        "Psychic (0x)"
+      ]
+    }
+  },
+  {
+    "id": "terrakion",
+    "name": "Terrakion",
+    "usage": 9,
+    "winRate": 52.729,
+    "record": {
+      "wins": 483,
+      "losses": 433
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Rock Slide",
+        "usage": 54.968
+      },
+      {
+        "name": "Protect",
+        "usage": 35.307
+      },
+      {
+        "name": "Close Combat",
+        "usage": 28.753
+      },
+      {
+        "name": "Sacred Sword",
+        "usage": 7.611
+      },
+      {
+        "name": "Earthquake",
+        "usage": 6.131
+      },
+      {
+        "name": "High Horsepower",
+        "usage": 5.285
+      },
+      {
+        "name": "Upper Hand",
+        "usage": 1.691
+      },
+      {
+        "name": "Stomping Tantrum",
+        "usage": 1.48
+      },
+      {
+        "name": "Head Smash",
+        "usage": 1.057
+      },
+      {
+        "name": "Coaching",
+        "usage": 0.846
+      }
+    ],
+    "items": [
+      {
+        "name": "Life Orb",
+        "usage": 74.257
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 10.891
+      },
+      {
+        "name": "Lum Berry",
+        "usage": 2.97
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 2.97
+      },
+      {
+        "name": "Leftovers",
+        "usage": 2.475
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 2.475
+      },
+      {
+        "name": "Rocky Helmet",
+        "usage": 0.99
+      },
+      {
+        "name": "Shuca Berry",
+        "usage": 0.495
+      },
+      {
+        "name": "Weakness Policy",
+        "usage": 0.495
+      },
+      {
+        "name": "White Herb",
+        "usage": 0.495
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Justified",
+        "usage": 96.094
+      },
+      {
+        "name": "Hospitality",
+        "usage": 1.563
+      },
+      {
+        "name": "Insomnia",
+        "usage": 0.781
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Whimsicott",
+        "usage": 74.127
+      },
+      {
+        "name": "Regidrago",
+        "usage": 55.895
+      },
+      {
+        "name": "Gholdengo",
+        "usage": 38.646
+      },
+      {
+        "name": "Basculegion",
+        "usage": 29.039
+      },
+      {
+        "name": "Rillaboom",
+        "usage": 28.384
+      },
+      {
+        "name": "Sneasler",
+        "usage": 25.983
+      }
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 129,
+      "def": 90,
+      "spa": 72,
+      "spd": 90,
+      "spe": 108,
+      "bst": 580
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (2x)",
+        "Grass (2x)",
+        "Fighting (2x)",
+        "Ground (2x)",
+        "Psychic (2x)",
+        "Steel (2x)",
+        "Fairy (2x)"
+      ],
+      "resists": [
+        "Normal (1/2x)",
+        "Fire (1/2x)",
+        "Poison (1/2x)",
+        "Bug (1/2x)",
+        "Rock (1/2x)",
+        "Dark (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "sinistcha",
+    "name": "Sinistcha",
+    "usage": 8,
+    "winRate": 46.903,
+    "record": {
+      "wins": 371,
+      "losses": 420
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Matcha Gotcha",
+        "usage": 44.156
+      },
+      {
+        "name": "Rage Powder",
+        "usage": 40.519
+      },
+      {
+        "name": "Trick Room",
+        "usage": 18.961
+      },
+      {
+        "name": "Protect",
+        "usage": 12.727
+      },
+      {
+        "name": "Life Dew",
+        "usage": 11.169
+      },
+      {
+        "name": "Shadow Ball",
+        "usage": 6.753
+      },
+      {
+        "name": "Strength Sap",
+        "usage": 4.675
+      },
+      {
+        "name": "Imprison",
+        "usage": 1.039
+      },
+      {
+        "name": "Hex",
+        "usage": 0.519
+      },
+      {
+        "name": "Scald",
+        "usage": 0.519
+      }
+    ],
+    "items": [
+      {
+        "name": "Sitrus Berry",
+        "usage": 57.037
+      },
+      {
+        "name": "Leftovers",
+        "usage": 16.296
+      },
+      {
+        "name": "Kasib Berry",
+        "usage": 8.148
+      },
+      {
+        "name": "Eject Button",
+        "usage": 4.444
+      },
+      {
+        "name": "Occa Berry",
+        "usage": 2.963
+      },
+      {
+        "name": "Life Orb",
+        "usage": 2.963
+      },
+      {
+        "name": "Colbur Berry",
+        "usage": 2.963
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 2.222
+      },
+      {
+        "name": "Rocky Helmet",
+        "usage": 1.481
+      },
+      {
+        "name": "Coba Berry",
+        "usage": 0.741
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Hospitality",
+        "usage": 33.333
+      },
+      {
+        "name": "Heatproof",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Incineroar",
+        "usage": 27.181
+      },
+      {
+        "name": "Heatran",
+        "usage": 26.802
+      },
+      {
+        "name": "Archaludon",
+        "usage": 20.86
+      },
+      {
+        "name": "Pelipper",
+        "usage": 20.86
+      },
+      {
+        "name": "Dondozo",
+        "usage": 18.837
+      },
+      {
+        "name": "Sneasler",
+        "usage": 17.952
+      }
+    ],
+    "baseStats": {
+      "hp": 71,
+      "atk": 60,
+      "def": 106,
+      "spa": 121,
+      "spd": 80,
+      "spe": 70,
+      "bst": 508
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Ice (2x)",
+        "Flying (2x)",
+        "Ghost (2x)",
+        "Dark (2x)"
+      ],
+      "resists": [
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Grass (1/2x)",
+        "Ground (1/2x)"
+      ],
+      "immuneTo": [
+        "Normal (0x)",
+        "Fighting (0x)"
+      ]
+    }
+  },
+  {
+    "id": "grimmsnarl",
+    "name": "Grimmsnarl",
+    "usage": 7,
+    "winRate": 43.151,
+    "record": {
+      "wins": 315,
+      "losses": 415
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Light Screen",
+        "usage": 85.273
+      },
+      {
+        "name": "Reflect",
+        "usage": 82.182
+      },
+      {
+        "name": "Spirit Break",
+        "usage": 59.273
+      },
+      {
+        "name": "Parting Shot",
+        "usage": 43.091
+      },
+      {
+        "name": "Fake Out",
+        "usage": 3.091
+      },
+      {
+        "name": "Scary Face",
+        "usage": 1.273
+      },
+      {
+        "name": "Fake Tears",
+        "usage": 1.273
+      },
+      {
+        "name": "Sucker Punch",
+        "usage": 0.727
+      },
+      {
+        "name": "Play Rough",
+        "usage": 0.545
+      },
+      {
+        "name": "Throat Chop",
+        "usage": 0.364
+      }
+    ],
+    "items": [
+      {
+        "name": "Rocky Helmet",
+        "usage": 43.478
+      },
+      {
+        "name": "Light Clay",
+        "usage": 17.391
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 13.043
+      },
+      {
+        "name": "Red Card",
+        "usage": 13.043
+      },
+      {
+        "name": "Eject Button",
+        "usage": 4.348
+      },
+      {
+        "name": "Leftovers",
+        "usage": 4.348
+      },
+      {
+        "name": "Choice Scarf",
+        "usage": 4.348
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Frisk",
+        "usage": 10
+      },
+      {
+        "name": "Prankster",
+        "usage": 0
+      },
+      {
+        "name": "Pickpocket",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Archaludon",
+        "usage": 75.753
+      },
+      {
+        "name": "Pelipper",
+        "usage": 73.014
+      },
+      {
+        "name": "Garchomp",
+        "usage": 64.521
+      },
+      {
+        "name": "Charizard",
+        "usage": 64.11
+      },
+      {
+        "name": "Gholdengo",
+        "usage": 60.274
+      },
+      {
+        "name": "Rillaboom",
+        "usage": 10.411
+      }
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 120,
+      "def": 65,
+      "spa": 95,
+      "spd": 75,
+      "spe": 60,
+      "bst": 510
+    },
+    "matchups": {
+      "weakTo": [
+        "Poison (2x)",
+        "Steel (2x)",
+        "Fairy (2x)"
+      ],
+      "resists": [
+        "Dark (1/4x)",
+        "Ghost (1/2x)"
+      ],
+      "immuneTo": [
+        "Psychic (0x)",
+        "Dragon (0x)"
+      ]
+    }
+  },
+  {
+    "id": "floette-eternal",
+    "name": "Floette-Eternal",
+    "usage": 6,
+    "winRate": 54.464,
+    "record": {
+      "wins": 366,
+      "losses": 306
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Dazzling Gleam",
+        "usage": 52.174
+      },
+      {
+        "name": "Protect",
+        "usage": 40.134
+      },
+      {
+        "name": "Moonblast",
+        "usage": 35.452
+      },
+      {
+        "name": "Calm Mind",
+        "usage": 23.077
+      },
+      {
+        "name": "Light of Ruin",
+        "usage": 10.033
+      },
+      {
+        "name": "Draining Kiss",
+        "usage": 6.689
+      },
+      {
+        "name": "Helping Hand",
+        "usage": 0.669
+      },
+      {
+        "name": "Giga Drain",
+        "usage": 0.334
+      },
+      {
+        "name": "Stored Power",
+        "usage": 0.334
+      },
+      {
+        "name": "Trick",
+        "usage": 0.334
+      }
+    ],
+    "items": [
+      {
+        "name": "Floettite",
+        "usage": 98.897
+      },
+      {
+        "name": "Rocky Helmet",
+        "usage": 0.735
+      },
+      {
+        "name": "Leftovers",
+        "usage": 0.368
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Fairy Aura",
+        "usage": 98.155
+      },
+      {
+        "name": "Simple",
+        "usage": 0.738
+      },
+      {
+        "name": "Trace",
+        "usage": 0.738
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Rillaboom",
+        "usage": 53.274
+      },
+      {
+        "name": "Incineroar",
+        "usage": 37.054
+      },
+      {
+        "name": "Basculegion",
+        "usage": 34.673
+      },
+      {
+        "name": "Sneasler",
+        "usage": 28.72
+      },
+      {
+        "name": "Heatran",
+        "usage": 27.53
+      },
+      {
+        "name": "Garchomp",
+        "usage": 26.042
+      }
+    ],
+    "baseStats": {
+      "hp": 74,
+      "atk": 65,
+      "def": 67,
+      "spa": 125,
+      "spd": 128,
+      "spe": 92,
+      "bst": 551
+    },
+    "matchups": {
+      "weakTo": [
+        "Poison (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Fighting (1/2x)",
+        "Bug (1/2x)",
+        "Dark (1/2x)"
+      ],
+      "immuneTo": [
+        "Dragon (0x)"
+      ]
+    }
+  },
+  {
+    "id": "latias",
+    "name": "Latias",
+    "usage": 5,
+    "winRate": 47.122,
+    "record": {
+      "wins": 262,
+      "losses": 294
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Mist Ball",
+        "usage": 35
+      },
+      {
+        "name": "Tailwind",
+        "usage": 26.563
+      },
+      {
+        "name": "Protect",
+        "usage": 21.875
+      },
+      {
+        "name": "Dragon Pulse",
+        "usage": 17.5
+      },
+      {
+        "name": "Draco Meteor",
+        "usage": 15.625
+      },
+      {
+        "name": "Calm Mind",
+        "usage": 13.75
+      },
+      {
+        "name": "Recover",
+        "usage": 7.5
+      },
+      {
+        "name": "Psych Up",
+        "usage": 6.875
+      },
+      {
+        "name": "Icy Wind",
+        "usage": 5.938
+      },
+      {
+        "name": "Stored Power",
+        "usage": 5.313
+      }
+    ],
+    "items": [
+      {
+        "name": "Latiasite",
+        "usage": 82.938
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 6.635
+      },
+      {
+        "name": "Leftovers",
+        "usage": 5.213
+      },
+      {
+        "name": "Colbur Berry",
+        "usage": 1.422
+      },
+      {
+        "name": "Grassy Seed",
+        "usage": 1.422
+      },
+      {
+        "name": "Life Orb",
+        "usage": 0.948
+      },
+      {
+        "name": "Haban Berry",
+        "usage": 0.948
+      },
+      {
+        "name": "Weakness Policy",
+        "usage": 0.474
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Levitate",
+        "usage": 77.143
+      },
+      {
+        "name": "Hospitality",
+        "usage": 14.286
+      },
+      {
+        "name": "Trace",
+        "usage": 5.714
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Rillaboom",
+        "usage": 52.698
+      },
+      {
+        "name": "Heatran",
+        "usage": 41.547
+      },
+      {
+        "name": "Sneasler",
+        "usage": 28.957
+      },
+      {
+        "name": "Incineroar",
+        "usage": 21.403
+      },
+      {
+        "name": "Tatsugiri",
+        "usage": 20.324
+      },
+      {
+        "name": "Dondozo",
+        "usage": 18.525
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 80,
+      "def": 90,
+      "spa": 110,
+      "spd": 130,
+      "spe": 110,
+      "bst": 600
+    },
+    "matchups": {
+      "weakTo": [
+        "Ice (2x)",
+        "Bug (2x)",
+        "Ghost (2x)",
+        "Dragon (2x)",
+        "Dark (2x)",
+        "Fairy (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Grass (1/2x)",
+        "Fighting (1/2x)",
+        "Psychic (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "milotic",
+    "name": "Milotic",
+    "usage": 5,
+    "winRate": 42.908,
+    "record": {
+      "wins": 242,
+      "losses": 322
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Scald",
+        "usage": 46.667
+      },
+      {
+        "name": "Icy Wind",
+        "usage": 24.667
+      },
+      {
+        "name": "Ice Beam",
+        "usage": 21.333
+      },
+      {
+        "name": "Muddy Water",
+        "usage": 20.333
+      },
+      {
+        "name": "Protect",
+        "usage": 20
+      },
+      {
+        "name": "Coil",
+        "usage": 12.333
+      },
+      {
+        "name": "Haze",
+        "usage": 9.333
+      },
+      {
+        "name": "Hypnosis",
+        "usage": 9.333
+      },
+      {
+        "name": "Recover",
+        "usage": 8.667
+      },
+      {
+        "name": "Life Dew",
+        "usage": 2.333
+      }
+    ],
+    "items": [
+      {
+        "name": "Leftovers",
+        "usage": 64.13
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 14.674
+      },
+      {
+        "name": "Flame Orb",
+        "usage": 7.065
+      },
+      {
+        "name": "Grassy Seed",
+        "usage": 6.522
+      },
+      {
+        "name": "Adrenaline Orb",
+        "usage": 2.717
+      },
+      {
+        "name": "Psychic Seed",
+        "usage": 2.174
+      },
+      {
+        "name": "Rindo Berry",
+        "usage": 1.63
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 0.543
+      },
+      {
+        "name": "Choice Specs",
+        "usage": 0.543
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Competitive",
+        "usage": 96.471
+      },
+      {
+        "name": "Marvel Scale",
+        "usage": 0
+      },
+      {
+        "name": "Cute Charm",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Rillaboom",
+        "usage": 46.454
+      },
+      {
+        "name": "Sneasler",
+        "usage": 34.574
+      },
+      {
+        "name": "Heatran",
+        "usage": 34.22
+      },
+      {
+        "name": "Whimsicott",
+        "usage": 20.213
+      },
+      {
+        "name": "Latios",
+        "usage": 15.603
+      },
+      {
+        "name": "Indeedee-F",
+        "usage": 13.652
+      }
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 60,
+      "def": 79,
+      "spa": 100,
+      "spd": 125,
+      "spe": 81,
+      "bst": 540
+    },
+    "matchups": {
+      "weakTo": [
+        "Electric (2x)",
+        "Grass (2x)"
+      ],
+      "resists": [
+        "Fire (1/2x)",
+        "Water (1/2x)",
+        "Ice (1/2x)",
+        "Steel (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "excadrill",
+    "name": "Excadrill",
+    "usage": 2,
+    "winRate": 44.792,
+    "record": {
+      "wins": 86,
+      "losses": 106
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "High Horsepower",
+        "usage": 45.536
+      },
+      {
+        "name": "Protect",
+        "usage": 41.964
+      },
+      {
+        "name": "Rock Slide",
+        "usage": 36.607
+      },
+      {
+        "name": "Iron Head",
+        "usage": 31.25
+      },
+      {
+        "name": "Earthquake",
+        "usage": 9.821
+      },
+      {
+        "name": "Stomping Tantrum",
+        "usage": 4.464
+      },
+      {
+        "name": "Swords Dance",
+        "usage": 2.679
+      },
+      {
+        "name": "Fissure",
+        "usage": 1.786
+      },
+      {
+        "name": "Horn Drill",
+        "usage": 1.786
+      },
+      {
+        "name": "Stealth Rock",
+        "usage": 0.893
+      }
+    ],
+    "items": [
+      {
+        "name": "Focus Sash",
+        "usage": 61.364
+      },
+      {
+        "name": "Excadrite",
+        "usage": 20.455
+      },
+      {
+        "name": "Life Orb",
+        "usage": 9.091
+      },
+      {
+        "name": "Rocky Helmet",
+        "usage": 4.545
+      },
+      {
+        "name": "Air Balloon",
+        "usage": 2.273
+      },
+      {
+        "name": "Chople Berry",
+        "usage": 2.273
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Mold Breaker",
+        "usage": 77.778
+      },
+      {
+        "name": "Sand Rush",
+        "usage": 0
+      },
+      {
+        "name": "Sand Force",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Tyranitar",
+        "usage": 77.083
+      },
+      {
+        "name": "Rillaboom",
+        "usage": 30.208
+      },
+      {
+        "name": "Milotic",
+        "usage": 20.313
+      },
+      {
+        "name": "Sinistcha",
+        "usage": 18.75
+      },
+      {
+        "name": "Salamence",
+        "usage": 17.708
+      },
+      {
+        "name": "Heatran",
+        "usage": 17.188
+      }
+    ],
+    "baseStats": {
+      "hp": 110,
+      "atk": 135,
+      "def": 60,
+      "spa": 50,
+      "spd": 65,
+      "spe": 88,
+      "bst": 508
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Water (2x)",
+        "Fighting (2x)",
+        "Ground (2x)"
+      ],
+      "resists": [
+        "Rock (1/4x)",
+        "Normal (1/2x)",
+        "Flying (1/2x)",
+        "Psychic (1/2x)",
+        "Bug (1/2x)",
+        "Dragon (1/2x)",
+        "Steel (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": [
+        "Electric (0x)",
+        "Poison (0x)"
+      ]
+    }
+  },
+  {
+    "id": "venusaur",
+    "name": "Venusaur",
+    "usage": 2,
+    "winRate": 45.205,
+    "record": {
+      "wins": 99,
+      "losses": 120
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Sludge Bomb",
+        "usage": 34.127
+      },
+      {
+        "name": "Sleep Powder",
+        "usage": 31.746
+      },
+      {
+        "name": "Earth Power",
+        "usage": 29.365
+      },
+      {
+        "name": "Protect",
+        "usage": 25.397
+      },
+      {
+        "name": "Giga Drain",
+        "usage": 18.254
+      },
+      {
+        "name": "Leaf Storm",
+        "usage": 14.286
+      },
+      {
+        "name": "Solar Beam",
+        "usage": 2.381
+      },
+      {
+        "name": "Energy Ball",
+        "usage": 1.587
+      },
+      {
+        "name": "Bloom Doom",
+        "usage": 1.587
+      },
+      {
+        "name": "Leech Seed",
+        "usage": 1.587
+      }
+    ],
+    "items": [
+      {
+        "name": "Life Orb",
+        "usage": 49.254
+      },
+      {
+        "name": "Venusaurite",
+        "usage": 37.313
+      },
+      {
+        "name": "Focus Sash",
+        "usage": 11.94
+      },
+      {
+        "name": "Leftovers",
+        "usage": 1.493
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Overgrow",
+        "usage": 0
+      },
+      {
+        "name": "Chlorophyll",
+        "usage": 0
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Charizard",
+        "usage": 62.1
+      },
+      {
+        "name": "Archaludon",
+        "usage": 26.484
+      },
+      {
+        "name": "Pelipper",
+        "usage": 23.744
+      },
+      {
+        "name": "Garchomp",
+        "usage": 23.744
+      },
+      {
+        "name": "Dondozo",
+        "usage": 21.918
+      },
+      {
+        "name": "Farigiraf",
+        "usage": 21.005
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80,
+      "bst": 525
+    },
+    "matchups": {
+      "weakTo": [
+        "Fire (2x)",
+        "Ice (2x)",
+        "Flying (2x)",
+        "Psychic (2x)"
+      ],
+      "resists": [
+        "Grass (1/4x)",
+        "Water (1/2x)",
+        "Electric (1/2x)",
+        "Fighting (1/2x)",
+        "Fairy (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  },
+  {
+    "id": "regirock",
+    "name": "Regirock",
+    "usage": 1,
+    "winRate": 43.21,
+    "record": {
+      "wins": 35,
+      "losses": 46
+    },
+    "tournamentAppearances": 0,
+    "moves": [
+      {
+        "name": "Rock Slide",
+        "usage": 52.5
+      },
+      {
+        "name": "Body Press",
+        "usage": 27.5
+      },
+      {
+        "name": "Protect",
+        "usage": 22.5
+      },
+      {
+        "name": "Iron Defense",
+        "usage": 17.5
+      },
+      {
+        "name": "Ice Punch",
+        "usage": 7.5
+      },
+      {
+        "name": "Counter",
+        "usage": 7.5
+      },
+      {
+        "name": "Hammer Arm",
+        "usage": 5
+      },
+      {
+        "name": "Heavy Slam",
+        "usage": 2.5
+      },
+      {
+        "name": "Stomping Tantrum",
+        "usage": 2.5
+      },
+      {
+        "name": "Earthquake",
+        "usage": 2.5
+      }
+    ],
+    "items": [
+      {
+        "name": "Weakness Policy",
+        "usage": 29.412
+      },
+      {
+        "name": "Leftovers",
+        "usage": 23.529
+      },
+      {
+        "name": "Grassy Seed",
+        "usage": 23.529
+      },
+      {
+        "name": "Life Orb",
+        "usage": 11.765
+      },
+      {
+        "name": "Rocky Helmet",
+        "usage": 5.882
+      },
+      {
+        "name": "Sitrus Berry",
+        "usage": 5.882
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Clear Body",
+        "usage": 100
+      }
+    ],
+    "natures": [],
+    "teammates": [
+      {
+        "name": "Registeel",
+        "usage": 62.963
+      },
+      {
+        "name": "Regice",
+        "usage": 56.79
+      },
+      {
+        "name": "Regieleki",
+        "usage": 56.79
+      },
+      {
+        "name": "Regidrago",
+        "usage": 53.086
+      },
+      {
+        "name": "Regigigas",
+        "usage": 48.148
+      },
+      {
+        "name": "Incineroar",
+        "usage": 24.691
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 200,
+      "spa": 50,
+      "spd": 100,
+      "spe": 50,
+      "bst": 580
+    },
+    "matchups": {
+      "weakTo": [
+        "Water (2x)",
+        "Grass (2x)",
+        "Fighting (2x)",
+        "Ground (2x)",
+        "Steel (2x)"
+      ],
+      "resists": [
+        "Normal (1/2x)",
+        "Fire (1/2x)",
+        "Poison (1/2x)",
+        "Flying (1/2x)"
+      ],
+      "immuneTo": []
+    }
+  }
+]

@@ -1,327 +1,327 @@
 [
   {
     "pokemon": [
-      "Excadrill",
-      "Staraptor-Mega",
-      "Tyranitar-Mega",
-      "Sinistcha",
-      "Milotic",
-      "Gholdengo"
-    ],
-    "uses": 288,
-    "usage": 3.58,
-    "winRate": 51.25
-  },
-  {
-    "pokemon": [
-      "Raichu-Mega-Y",
-      "Staraptor-Mega",
-      "Arcanine-Hisui",
-      "Primarina",
-      "Rillaboom",
-      "Gholdengo"
-    ],
-    "uses": 218,
-    "usage": 2.71,
-    "winRate": 52.97
-  },
-  {
-    "pokemon": [
-      "Charizard-Mega-Y",
+      "Regidrago",
       "Whimsicott",
+      "Gholdengo",
+      "Rillaboom",
       "Sneasler",
-      "Kingambit",
-      "Basculegion",
-      "Salamence-Mega"
+      "Charizard-Mega-Y"
     ],
-    "uses": 207,
-    "usage": 2.57,
-    "winRate": 54.27
+    "uses": 27,
+    "usage": 3.46,
+    "winRate": 45.76
   },
   {
     "pokemon": [
-      "Sneasler",
+      "Heatran",
       "Rillaboom",
+      "Froslass-Mega",
+      "Sneasler",
       "Salamence-Mega",
+      "Basculegion"
+    ],
+    "uses": 12,
+    "usage": 1.54,
+    "winRate": 63.89
+  },
+  {
+    "pokemon": [
+      "Heatran",
+      "Raichu-Mega-Y",
       "Incineroar",
+      "Rillaboom",
       "Floette-Eternal",
       "Basculegion"
     ],
-    "uses": 180,
-    "usage": 2.24,
-    "winRate": 48.66
+    "uses": 9,
+    "usage": 1.15,
+    "winRate": 67.5
   },
   {
     "pokemon": [
-      "Delphox-Mega",
-      "Kingambit",
-      "Sinistcha",
-      "Incineroar",
+      "Froslass-Mega",
+      "Regieleki",
+      "Garchomp",
+      "Rillaboom",
+      "Primarina",
+      "Heatran"
+    ],
+    "uses": 8,
+    "usage": 1.03,
+    "winRate": 57.14
+  },
+  {
+    "pokemon": [
+      "Heatran",
+      "Froslass-Mega",
       "Sneasler",
-      "Floette-Eternal"
+      "Rillaboom",
+      "Regieleki",
+      "Basculegion"
     ],
-    "uses": 153,
-    "usage": 1.9,
-    "winRate": 55.73
+    "uses": 8,
+    "usage": 1.03,
+    "winRate": 40.63
   },
   {
     "pokemon": [
-      "Farigiraf",
-      "Camerupt-Mega",
-      "Sylveon",
-      "Raichu-Mega-Y",
-      "Incineroar",
-      "Rillaboom"
-    ],
-    "uses": 151,
-    "usage": 1.88,
-    "winRate": 53.32
-  },
-  {
-    "pokemon": [
-      "Golisopod-Mega",
-      "Archaludon",
-      "Basculegion-F",
-      "Raichu-Mega-X",
-      "Pelipper",
+      "Froslass-Mega",
+      "Salamence-Mega",
+      "Heatran",
+      "Rillaboom",
+      "Regieleki",
       "Sneasler"
     ],
-    "uses": 136,
-    "usage": 1.69,
-    "winRate": 47.78
+    "uses": 6,
+    "usage": 0.77,
+    "winRate": 53.57
   },
   {
     "pokemon": [
-      "Basculegion",
+      "Salamence-Mega",
+      "Raichu-Mega-Y",
+      "Rillaboom",
+      "Sneasler",
+      "Primarina",
+      "Heatran"
+    ],
+    "uses": 6,
+    "usage": 0.77,
+    "winRate": 46.43
+  },
+  {
+    "pokemon": [
+      "Sneasler",
+      "Rillaboom",
+      "Froslass-Mega",
+      "Primarina",
+      "Salamence-Mega",
+      "Heatran"
+    ],
+    "uses": 5,
+    "usage": 0.64,
+    "winRate": 57.69
+  },
+  {
+    "pokemon": [
+      "Whimsicott",
+      "Regidrago",
       "Floette-Eternal",
-      "Charizard-Mega-Y",
-      "Kingambit",
-      "Whimsicott",
-      "Garchomp"
-    ],
-    "uses": 134,
-    "usage": 1.66,
-    "winRate": 52.42
-  },
-  {
-    "pokemon": [
-      "Sneasler",
-      "Whimsicott",
-      "Charizard-Mega-Y",
-      "Kingambit",
-      "Garchomp",
-      "Froslass-Mega"
-    ],
-    "uses": 109,
-    "usage": 1.35,
-    "winRate": 47.93
-  },
-  {
-    "pokemon": [
-      "Charizard-Mega-Y",
-      "Garchomp",
       "Basculegion",
-      "Sneasler",
-      "Whimsicott",
+      "Charizard-Mega-Y",
       "Kingambit"
     ],
-    "uses": 102,
-    "usage": 1.27,
-    "winRate": 50.89
+    "uses": 5,
+    "usage": 0.64,
+    "winRate": 63.64
   },
   {
     "pokemon": [
-      "Raichu-Mega-X",
-      "Golisopod-Mega",
-      "Archaludon",
-      "Pelipper",
-      "Basculegion",
+      "Latias",
+      "Heatran-Mega",
+      "Rillaboom",
+      "Sneasler",
+      "Kingambit",
+      "Regidrago"
+    ],
+    "uses": 5,
+    "usage": 0.64,
+    "winRate": 63.64
+  },
+  {
+    "pokemon": [
+      "Raichu-Mega-Y",
+      "Froslass-Mega",
+      "Heatran",
+      "Primarina",
+      "Regidrago",
+      "Rillaboom"
+    ],
+    "uses": 4,
+    "usage": 0.51,
+    "winRate": 85.71
+  },
+  {
+    "pokemon": [
+      "Froslass-Mega",
+      "Heatran",
+      "Rillaboom",
+      "Primarina",
+      "Regieleki",
       "Sneasler"
     ],
-    "uses": 87,
-    "usage": 1.08,
-    "winRate": 49.18
+    "uses": 4,
+    "usage": 0.51,
+    "winRate": 61.9
   },
   {
     "pokemon": [
-      "Raichu-Mega-Y",
-      "Floette-Eternal",
-      "Volcarona",
-      "Rillaboom",
-      "Incineroar",
-      "Basculegion"
-    ],
-    "uses": 86,
-    "usage": 1.07,
-    "winRate": 51.64
-  },
-  {
-    "pokemon": [
-      "Farigiraf",
-      "Incineroar",
-      "Charizard-Mega-Y",
-      "Sylveon",
-      "Venusaur",
-      "Garchomp"
-    ],
-    "uses": 85,
-    "usage": 1.06,
-    "winRate": 52.45
-  },
-  {
-    "pokemon": [
-      "Aerodactyl-Mega",
-      "Sylveon",
-      "Charizard-Mega-Y",
       "Kingambit",
-      "Farigiraf",
-      "Garchomp"
+      "Regieleki",
+      "Rillaboom",
+      "Heatran",
+      "Froslass-Mega",
+      "Sneasler"
     ],
-    "uses": 80,
-    "usage": 0.99,
-    "winRate": 57.18
+    "uses": 4,
+    "usage": 0.51,
+    "winRate": 59.09
   },
   {
     "pokemon": [
-      "Camerupt-Mega",
-      "Farigiraf",
-      "Raichu-Mega-Y",
-      "Incineroar",
-      "Rillaboom",
-      "Primarina"
-    ],
-    "uses": 74,
-    "usage": 0.92,
-    "winRate": 55.03
-  },
-  {
-    "pokemon": [
-      "Rillaboom",
+      "Froslass-Mega",
       "Sneasler",
-      "Incineroar",
-      "Floette-Eternal",
-      "Kingambit",
-      "Garchomp-Mega"
-    ],
-    "uses": 67,
-    "usage": 0.83,
-    "winRate": 50
-  },
-  {
-    "pokemon": [
-      "Charizard-Mega-Y",
-      "Pelipper",
-      "Archaludon",
-      "Venusaur",
-      "Grimmsnarl",
-      "Garchomp"
-    ],
-    "uses": 62,
-    "usage": 0.77,
-    "winRate": 49.38
-  },
-  {
-    "pokemon": [
-      "Raichu-Mega-Y",
       "Rillaboom",
-      "Volcarona",
-      "Incineroar",
+      "Primarina",
+      "Garchomp-Mega-Z",
+      "Heatran"
+    ],
+    "uses": 4,
+    "usage": 0.51,
+    "winRate": 44
+  },
+  {
+    "pokemon": [
+      "Regidrago",
+      "Whimsicott",
       "Gholdengo",
-      "Garchomp-Mega-Z"
+      "Incineroar",
+      "Rillaboom",
+      "Floette-Eternal"
     ],
-    "uses": 53,
-    "usage": 0.66,
-    "winRate": 33.77
+    "uses": 4,
+    "usage": 0.51,
+    "winRate": 47.62
   },
   {
     "pokemon": [
-      "Arcanine-Hisui",
-      "Staraptor-Mega",
+      "Tyranitar-Mega",
+      "Excadrill",
+      "Gholdengo",
       "Milotic",
+      "Sinistcha",
+      "Staraptor-Mega"
+    ],
+    "uses": 4,
+    "usage": 0.51,
+    "winRate": 53.33
+  },
+  {
+    "pokemon": [
       "Raichu-Mega-Y",
+      "Latias-Mega",
       "Rillaboom",
-      "Gholdengo"
+      "Primarina",
+      "Heatran",
+      "Sneasler"
     ],
-    "uses": 49,
-    "usage": 0.61,
-    "winRate": 55.84
+    "uses": 4,
+    "usage": 0.51,
+    "winRate": 44.44
   },
   {
     "pokemon": [
-      "Salamence-Mega",
+      "Terrakion",
+      "Whimsicott",
+      "Charizard-Mega-Y",
+      "Gholdengo",
+      "Regidrago",
+      "Rillaboom"
+    ],
+    "uses": 4,
+    "usage": 0.51,
+    "winRate": 37.5
+  },
+  {
+    "pokemon": [
       "Froslass-Mega",
-      "Volcarona",
-      "Kingambit",
-      "Sneasler",
-      "Basculegion"
-    ],
-    "uses": 47,
-    "usage": 0.58,
-    "winRate": 59.92
-  },
-  {
-    "pokemon": [
-      "Froslass-Mega",
-      "Scovillain-Mega",
-      "Lycanroc",
-      "Kingambit",
-      "Sneasler",
-      "Basculegion"
-    ],
-    "uses": 39,
-    "usage": 0.48,
-    "winRate": 56.19
-  },
-  {
-    "pokemon": [
-      "Gengar-Mega",
-      "Hippowdon",
-      "Kingambit",
-      "Sneasler",
+      "Garchomp-Mega-Z",
       "Rillaboom",
+      "Sneasler",
+      "Regieleki",
+      "Heatran"
+    ],
+    "uses": 4,
+    "usage": 0.51,
+    "winRate": 36.36
+  },
+  {
+    "pokemon": [
+      "Regirock",
+      "Rillaboom",
+      "Floette-Eternal",
+      "Incineroar",
+      "Basculegion",
+      "Raichu-Mega-Y"
+    ],
+    "uses": 3,
+    "usage": 0.38,
+    "winRate": 82.61
+  },
+  {
+    "pokemon": [
+      "Regidrago",
+      "Charizard-Mega-Y",
+      "Whimsicott",
+      "Gholdengo",
+      "Sneasler",
       "Incineroar"
     ],
-    "uses": 39,
-    "usage": 0.48,
-    "winRate": 51.19
+    "uses": 3,
+    "usage": 0.38,
+    "winRate": 66.67
+  },
+  {
+    "pokemon": [
+      "Whimsicott",
+      "Floette-Eternal",
+      "Charizard-Mega-Y",
+      "Garchomp",
+      "Basculegion",
+      "Kingambit"
+    ],
+    "uses": 3,
+    "usage": 0.38,
+    "winRate": 52.63
   },
   {
     "pokemon": [
       "Pelipper",
       "Venusaur",
       "Archaludon",
+      "Charizard-Mega-Y",
       "Swampert-Mega",
-      "Charizard-Mega-Y",
       "Grimmsnarl"
     ],
-    "uses": 36,
-    "usage": 0.45,
-    "winRate": 56.77
+    "uses": 3,
+    "usage": 0.38,
+    "winRate": 75
   },
   {
     "pokemon": [
-      "Archaludon",
-      "Charizard-Mega-Y",
-      "Venusaur",
-      "Pelipper",
-      "Garchomp-Mega-Z",
-      "Grimmsnarl"
-    ],
-    "uses": 35,
-    "usage": 0.43,
-    "winRate": 42.47
-  },
-  {
-    "pokemon": [
-      "Glimmora-Mega",
-      "Kingambit",
-      "Salamence-Mega",
+      "Heatran-Mega",
+      "Whimsicott",
+      "Regidrago",
+      "Farigiraf",
       "Rillaboom",
-      "Volcarona",
-      "Garchomp"
+      "Raichu-Mega-Y"
     ],
-    "uses": 32,
-    "usage": 0.4,
-    "winRate": 56.42
+    "uses": 3,
+    "usage": 0.38,
+    "winRate": 60
+  },
+  {
+    "pokemon": [
+      "Heatran",
+      "Froslass-Mega",
+      "Sneasler",
+      "Rillaboom",
+      "Regieleki",
+      "Latias-Mega"
+    ],
+    "uses": 3,
+    "usage": 0.38,
+    "winRate": 61.54
   }
 ]
